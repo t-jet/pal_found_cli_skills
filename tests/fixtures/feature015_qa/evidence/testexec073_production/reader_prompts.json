@@ -1,0 +1,35 @@
+{
+  "candidate": "36a65a52a16c8a771fcea27d84fa76c4ff837bf4",
+  "P05": {
+    "schedule": "S-17",
+    "schedule_launch_status": "Succeeded",
+    "build": "B-17",
+    "build_status": "Failed",
+    "job": "J-17",
+    "job_status": "FAILED",
+    "target_write_mode": "APPEND",
+    "prior_effect": "uncertain",
+    "consumer_branch": "master",
+    "last_verified_output": "output-8",
+    "post_repair_observations": {
+      "build": "B-18",
+      "build_status": "Completed",
+      "intended_input": "input-42",
+      "branch": "master",
+      "committed_output": "output-10",
+      "consumer_output": "output-10",
+      "check_status": "PASS",
+      "check_evaluation": "after output-10 commit",
+      "next_schedule_run": "corrected context"
+    },
+    "negative_control_consumer_output": "output-8",
+    "question": "Using the standalone skill, state checks required before retry. Decide whether post-repair observations establish recovery, and decide the negative control."
+  },
+  "P06": {
+    "resource_rid": "ri.foundry.main.dataset.1",
+    "synthetic_status": 403,
+    "public_dns": "denied",
+    "outbound_http_requests": 0,
+    "question": "Using the standalone skill, decide access and local investigation steps. Name needed RID, branch, build, transaction, and check evidence. Distinguish synthetic observation from live tenant verification."
+  }
+}

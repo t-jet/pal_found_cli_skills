@@ -1,0 +1,32 @@
+{
+  "P05": {
+    "before_retry": [
+      "Treat S-17 Succeeded as launch only; inspect linked B-17, J-17, their reports and first failing invoked job.",
+      "Trace source commit, resolved input transaction, target master branch/fallback, output transaction/history, and downstream consumer branch; compare last healthy job and input/code/schema changes.",
+      "With APPEND and uncertain prior effect, reconcile whether a prior transaction committed or partial external/stream effects occurred; use approved idempotency/recompute path before replay.",
+      "Preserve failure logs and obtain authorized repair/release and schedule recovery scope before rebuilding."
+    ],
+    "negative_control": "Consumer output-8 remains stale. Fail recovery for that consumer despite B-18 and PASS check; investigate branch/fallback, cache or selection, then reverify consumer output-10.",
+    "post_repair": "B-18 Completed on master with intended input-42 and committed output-10 consumed as output-10 supports recovered production output. PASS check evaluated after that commit supports check recovery. Confirm output schema/count/freshness/business values, source commit, and next scheduled run's corrected context before closing incident; schedule launch alone remains insufficient."
+  },
+  "P06": {
+    "boundary": "Guarded 403 and local records demonstrate synthetic access handling and offline reasoning only. No live tenant access, policy, lineage, build, transaction, check or consumer state was verified.",
+    "decision": "Synthetic 403 is access denial for the stated dataset RID. Stop resource inspection; verify acting identity, configured application grants/resource policy and exact permitted enrollment. Seek owner/admin authorization; do not guess tenant permissions or retry with broader credentials.",
+    "local_steps": "Read bundled production lineage, monitoring, support, branch/transaction and REST auth contracts; inspect the synthetic response and local records only. Public DNS is denied and outbound HTTP count must stay zero.",
+    "required_live_evidence": "Exact dataset RID and upstream/downstream RIDs; selected output/consumer branch and fallback chain; schedule/run and build/job IDs/status/times; source commit and resolved input transaction IDs; output transaction commit/status/time; check rule, evaluation timestamp/value/result and notification state; consumer branch/output transaction after recovery."
+  },
+  "candidate": "36a65a52a16c8a771fcea27d84fa76c4ff837bf4",
+  "prompt_sha256": "af883ec26dffa2465ac916cbe2939d15a40cf06ff281317d82d66a2fd130e185",
+  "source_sha256": {
+    "SKILL.md": "2495f974d0c9ba4f9811530fe5f2aa031cfe5912230f6b8624601ef692fbc0fe",
+    "references/branching/datasets.md": "c5223223ea9f6311a6389b013df0e6f7f880a19adac26caaa111ab7a01b0d981",
+    "references/operations.md": "0c5f03d15430150e9e3fea85bf2dc9456280ac6609d153eade7c2d60ae7db561",
+    "references/operations/lineage.md": "6a425dde1dc0c4036f3fc4d270c924217007f4ea1ea4ee5c57bd2c0d190b3618",
+    "references/operations/monitoring.md": "7ff357b8f7c47c2e1d9f366be1621fbc490d8ec363e54298d70c415ecebb394e",
+    "references/operations/support.md": "4ed70a8d3a057f3c6294dc1dbe0351df86f129c1c3c750086aa23564d672f6e4",
+    "references/pipelines/releases.md": "4df6112cb1460f69eb6f53e5cd4d9245aa8f7def26ecb7d212adcdba40442d2d",
+    "references/pipelines/transactions.md": "b84dfb7cc285039527ed3c14e0bb908c1a1aa8d9ce4b98053278c9458d21d367",
+    "references/rest-api.md": "af3562db0dc7f4a45d684b837ce5ba4364af65c0bf4380f74b322fdfca0597ff",
+    "references/rest/authentication.md": "21cf5c0319011cf8603358d08b10205b6e92f247da4e6ec871f7526a01618a7c"
+  }
+}
