@@ -633,8 +633,8 @@
       "owner": "M",
       "authored": true,
       "acceptance": "accepted",
-      "sha256": "10d343b940761a4a89090deb13e5912075a621eb73f04ec5ed93230d60d9586b",
-      "lines": 78,
+      "sha256": "7ff357b8f7c47c2e1d9f366be1621fbc490d8ec363e54298d70c415ecebb394e",
+      "lines": 80,
       "heading_matches": true,
       "source_urls": [
         "https://www.palantir.com/docs/foundry/health-checks/check-evaluation",
@@ -643,7 +643,7 @@
         "https://www.palantir.com/docs/foundry/health-checks/overview",
         "https://www.palantir.com/docs/foundry/health-checks/watching-checks"
       ],
-      "review_evidence": "Independent whole-page source/semantic review by /root/feature015_topics24_28_independent_qa; PASS at SHA-256 10d343b940761a4a89090deb13e5912075a621eb73f04ec5ed93230d60d9586b. Per-page checks, reviewed candidate, official sources and limits: maintainer/development-topic-review-33-36.json. Current integrated page bytes match the independently reviewed bytes. No live tenant execution or release approval."
+      "review_evidence": "Full-page source and semantic review of the prior revision is retained in maintainer/development-topic-review-33-36.json. The architect reviewed the changed freshness example at 65a18d25bf33c62c14292a90234158026f1b765b in BUG-SUB-036 comment 20261129-213658-@architect. The Tech Lead verified P04 in TESTEXEC-073 comment 20261129-101347-@tech-lead. The merged guide has the reviewed bytes. The checks cover offline guide interpretation."
     },
     {
       "topic": "T36",
