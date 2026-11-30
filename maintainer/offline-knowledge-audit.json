@@ -6344,7 +6344,7 @@
       "path": "pal-found-dev\\references\\operations\\monitoring.md",
       "review_status": "accepted",
       "owner": "DEV-STORY-068",
-      "disposition": "T35 whole-page guidance independently reviewed at current hash.",
+      "disposition": "T35 combines an earlier full-page review with a scoped review of the subsequent freshness change.",
       "sha256": "7ff357b8f7c47c2e1d9f366be1621fbc490d8ec363e54298d70c415ecebb394e",
       "lines": 80,
       "qa_verdict": "PASS",
@@ -6354,12 +6354,14 @@
         "page_sha256": "7ff357b8f7c47c2e1d9f366be1621fbc490d8ec363e54298d70c415ecebb394e",
         "review_comment": "BUG-SUB-036 20261129-213658-@architect",
         "checks": [
-          "Freshness deadline resets at 09:58 UTC.",
+          "The 09:58 UTC empty commit resets the update timer; the next threshold is 10:58 UTC.",
           "Business row freshness stays separate.",
-          "Local guarded observations match approved expectations."
+          "P04 local guide interpretation and the no-empty-commit control match the frozen expected decision."
         ],
         "prior_full_page_review": "maintainer/development-topic-review-33-36.json",
-        "scope_limit": "Change review and offline fixture replay."
+        "prior_review_correction": "The prior review's approval of the old one-hour threshold example is superseded by the scoped freshness correction.",
+        "p04_evidence": "TESTEXEC-073 comments 20261128-213035-@qa-engineer and 20261129-101347-@tech-lead",
+        "scope_limit": "The architect reviewed the PR change, not the entire current page. P04 is local document interpretation; no live check evaluation, notification delivery, or recovery was run in an enrollment."
       },
       "review_history": [
         {
