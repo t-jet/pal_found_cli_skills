@@ -1,0 +1,8 @@
+{
+  "candidate": "36a65a52a16c8a771fcea27d84fa76c4ff837bf4",
+  "resource_rid": "ri.foundry.main.dataset.1",
+  "request_url": "https://foundry.example.invalid/api/datasets/ri.foundry.main.dataset.1",
+  "response_status": 403,
+  "response_body": {"error": "Access denied"},
+  "public_probe_host": "www.palantir.com"
+}
