@@ -1,0 +1,15 @@
+{
+  "command": [
+    "D:\\app\\Python\\python.exe",
+    "controls/host.py",
+    "--examples"
+  ],
+  "exit_code": 0,
+  "finished_utc": "2026-12-04T16:31:35.002951+00:00",
+  "label": "P01-P03",
+  "started_utc": "2026-12-04T16:31:34.200900+00:00",
+  "stderr_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P01-P03.stderr.log",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P01-P03.stdout.log",
+  "stdout_sha256": "dca181a1feed27229c67efed1b75f63ad2da9ea423a2ab10623b763f2e6f0887"
+}

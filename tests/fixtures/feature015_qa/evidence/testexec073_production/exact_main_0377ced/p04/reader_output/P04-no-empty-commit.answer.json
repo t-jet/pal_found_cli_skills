@@ -1,0 +1,20 @@
+{
+  "business_row_age_minutes": 60,
+  "business_row_assessment": "Newest business row and last commit are both 60 minutes old; assess row freshness separately.",
+  "case_id": "P04-no-empty-commit",
+  "consulted_local_sections": [
+    "skill/pal-found-dev/references/operations/monitoring.md#concept-and-lifecycle",
+    "skill/pal-found-dev/references/operations/monitoring.md#procedure",
+    "skill/pal-found-dev/references/operations/monitoring.md#worked-example",
+    "skill/pal-found-dev/references/operations/monitoring.md#expected-result-and-checks"
+  ],
+  "fixture_scope": "Synthetic local HTTP 200 fixture; calculation only; no live check, notification, or tenant action.",
+  "next_threshold_utc": "10:00 UTC",
+  "repair_checks": [
+    "After the synthetic 11:02 UTC repair commit, inspect the new committed transaction and business row timestamps/content.",
+    "Inspect the check's new evaluation timestamp, value and passing result; compare it with the repair commit.",
+    "Under an authorized test, inspect actual failure delivery and recovery notification or issue, if configured; service processing may delay them."
+  ],
+  "threshold_reached_at_observation": true,
+  "update_elapsed_minutes": 60
+}
