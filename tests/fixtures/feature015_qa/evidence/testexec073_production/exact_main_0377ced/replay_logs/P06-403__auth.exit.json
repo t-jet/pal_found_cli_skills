@@ -1,0 +1,18 @@
+{
+  "command": [
+    "D:\\app\\Python\\python.exe",
+    "controls/host.py",
+    "P06-403",
+    "reader_output/reader.py"
+  ],
+  "exit_code": 0,
+  "finished_utc": "2026-12-04T16:31:38.877796+00:00",
+  "frozen_answer_sha256": "d2c122f4630e12189466b490e6379ffe25577c1554dd81757ad942cf74e1a2cf",
+  "label": "P06-403__auth",
+  "replayed_answer_sha256": "d2c122f4630e12189466b490e6379ffe25577c1554dd81757ad942cf74e1a2cf",
+  "started_utc": "2026-12-04T16:31:37.330157+00:00",
+  "stderr_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P06-403__auth.stderr.log",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P06-403__auth.stdout.log",
+  "stdout_sha256": "0aa52501de1a93030cc86b761edf920bdbdcf747f0aae6d5fb6f4ccd58350583"
+}

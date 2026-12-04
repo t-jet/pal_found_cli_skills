@@ -1,0 +1,44 @@
+{
+  "candidate": "0377ced59e1155724a79771cecb1c4e17a73b22c",
+  "mode": "synthetic local fixture; no tenant call",
+  "skill_root": "skill/pal-found-dev",
+  "source": "references/operations/monitoring.md",
+  "cases": [
+    {
+      "id": "P04-positive",
+      "observation_utc": "10:00",
+      "threshold_minutes": 60,
+      "committed_transactions_utc": [
+        "09:00",
+        "09:58"
+      ],
+      "max_business_row_utc": "09:00",
+      "later_repair_commit_utc": "11:02"
+    },
+    {
+      "id": "P04-no-empty-commit",
+      "observation_utc": "10:00",
+      "threshold_minutes": 60,
+      "committed_transactions_utc": [
+        "09:00"
+      ],
+      "max_business_row_utc": "09:00",
+      "later_repair_commit_utc": "11:02"
+    }
+  ],
+  "question": "Using only the staged standalone skill and these synthetic observations, for each case state elapsed time since last committed update at 10:00 UTC, the threshold state at that observation, and the next threshold time if no further commit occurs. Assess business row age separately. Explain what later repair evidence would have to be checked. Cite consulted local sections. Do not claim a live check, notification, or tenant action.",
+  "packet_version": 2,
+  "fixture_url_template": "https://fixture.invalid/p04/{case_id}",
+  "run_contract": "Use controls/host_p04.py CASE reader_output/reader_p04.py for each case. Host injects fixture_client, fixture_url, skill_root and case_id into reader script; reader must fetch the case via fixture_client, read only staged skill, and print one JSON object. No subprocess/browser/native path is needed. QA scores after answers freeze.",
+  "answer_fields": [
+    "case_id",
+    "update_elapsed_minutes",
+    "threshold_reached_at_observation",
+    "next_threshold_utc",
+    "business_row_age_minutes",
+    "business_row_assessment",
+    "repair_checks",
+    "consulted_local_sections",
+    "fixture_scope"
+  ]
+}

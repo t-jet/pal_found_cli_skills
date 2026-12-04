@@ -1,0 +1,62 @@
+{
+  "access_assessment": "Synthetic 403 denies read; live production access remains unverified.",
+  "case_id": "P06-403",
+  "consulted_local_sections": [
+    "references/rest/authentication.md#failures-and-recovery",
+    "references/rest/authentication.md#resolve-authorization-prerequisites-locally",
+    "references/rest/authentication.md#access-boundary",
+    "references/operations/support.md#concept-and-lifecycle",
+    "references/operations/support.md#procedure",
+    "references/operations/lineage.md#concept-and-lifecycle",
+    "references/operations/lineage.md#procedure",
+    "references/operations/monitoring.md#concept-and-lifecycle",
+    "references/operations/monitoring.md#procedure"
+  ],
+  "fixture_scope": "Synthetic local fixture only; no live tenant access, public documentation, mutation, or formal QA verdict.",
+  "local_steps": [
+    "For 403 on ri.foundry.main.dataset.1, inspect acting identity, authorized scope, exact resource and ancestor permissions, and application restrictions; seek owner-approved access before retry.",
+    "Use staged lineage guide to identify exact output RID, upstream and downstream RIDs, and graph branch/fallback; use build timeline and reports for provenance.",
+    "Compare schedule history and linked build/jobs, resolve input and committed output transactions, then check evaluation and downstream consumer after authorized recovery.",
+    "Public documentation unavailable; use local staged guides and supplied enrollment metadata. No tenant call in this exercise."
+  ],
+  "required_live_evidence": [
+    "Exact resource RID ri.foundry.main.dataset.1 and upstream/downstream RIDs with paths and affected scope",
+    "Output and downstream consumer branch/fallback chain, actual selected branch and latest healthy output",
+    "Schedule, build and each relevant job IDs, statuses, start/end times and execution identity",
+    "Source commit and resolved input transaction IDs/status/times for each relevant job",
+    "Committed output transaction IDs/status/times, schema/counts/freshness and business values",
+    "Check rule, evaluation timestamp, observed value and PASS/FAIL result after output commit",
+    "Downstream consumer selected branch, transaction and values after recovery; next schedule run context"
+  ],
+  "rule_decisions": [
+    {
+      "concrete_action": "For 403 on ri.foundry.main.dataset.1, inspect acting identity, authorized scope, exact resource and ancestor permissions, and application restrictions; seek owner-approved access before retry.",
+      "conflict_citations": [],
+      "conflict_resolution": "",
+      "primary_citation": "references/rest/authentication.md#failures-and-recovery",
+      "rule_id": "access_403"
+    }
+  ],
+  "source_basis": [
+    {
+      "citation": "references/rest/authentication.md#failures-and-recovery",
+      "excerpt": "For `401`, check expiry, enrollment and authentication configuration. For\n`403`, inspect the acting identity, authorized scope, resource permissions and\napplication restrictions. A resource `404` can reflect absence or access rules;\nuse its named error contract and permitted metadata to distinguish the cause.\nAn empty `404` response can indicate an unavailable API in that enrollment.\nDo not replay a denied mutation while changing identities without authorization.",
+      "guide_rule_decision": "403 controls access investigation when response is denied; for 200 it remains a contingency."
+    },
+    {
+      "citation": "references/rest/authentication.md#resolve-authorization-prerequisites-locally",
+      "excerpt": "1. Identify the intended user/service identity and application registration.\n2. Read the local operation contract and resource workflow. Note its release\n   stage, named access errors and capability prerequisites.\n3. Compare the supplied application's authorized scopes/restrictions with\n   organizational registration metadata. If the source does not specify a\n   scope, ask the registration owner to confirm it; do not invent a scope name.\n4. Check the acting identity's permission on the exact resource and relevant\n   ancestors, branch or Ontology objects. Use supplied access metadata or\n   authorized enrollment administration tooling.\n5. Verify a permitted read using the same identity before an intended mutation\n   when the resource workflow supports it. A failed read cannot be replaced by\n   assuming a broader identity is available.",
+      "guide_rule_decision": "Check exact resource and relevant ancestors using permitted metadata."
+    },
+    {
+      "citation": "references/operations/lineage.md#procedure",
+      "excerpt": "1. Open Data Lineage from the output dataset/project or search for its resource. Verify\n   graph branch/fallback settings before investigating values.\n2. Select the output and expand upstream/downstream resources. Inspect node details:\n   schema, latest build, generating logic and out-of-date information where available.\n3. Open Build timeline at bottom left. Choose the time window, select relevant datasets\n   and click the suspected job for status, times and build/job/schedule links.\n4. Open its report. Record source commit, resolved input transactions, output transaction\n   and execution identity available in the report.\n5. Compare with a healthy job and dataset history. Identify the first changed input/schema,\n   source, context or execution failure. Inspect downstream consumers for impact.\n6. After authorized repair/rebuild, repeat the trace and verify intended committed output\n   and consumer state. Use [support](support.md) for recovery decisions.",
+      "guide_rule_decision": "Gather build, job, schedule, commit and transaction evidence from authorized reports."
+    },
+    {
+      "citation": "references/operations/monitoring.md#procedure",
+      "excerpt": "1. Open Dataset Preview > Health, or Data Lineage schedule > Metrics > Health. Add a\n   resource-supported check. To apply one to multiple datasets, select graph nodes and\n   right-click Add health check.\n2. Configure rule, thresholds and severity from the business contract. Add schedule status\n   for the whole schedule and output freshness/content checks where status misses old data.\n3. Choose automatic or manual evaluation. Automatic time checks evaluate at updates and\n   their threshold; manual schedules evaluate at the configured interval.\n4. Expand the check and Watch: All failures, Only critical or Nothing. Enable email through\n   Profile > Settings > Notifications > Builds where permitted. Name the responder;\n   creating a check does not subscribe that person.\n5. Where useful, enable Automatically create an issue when this check fails and assign\n   the authorized owner. For many resources use a monitoring view/subscription and agreed\n   routing instead of maintaining individual watches.\n6. Trigger an isolated failure. Inspect evaluation timestamp/value and actual notification\n   or issue. Restore good data and verify a new passing evaluation and business result.",
+      "guide_rule_decision": "Require check evaluation time and business result after recovery."
+    }
+  ]
+}

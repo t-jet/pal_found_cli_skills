@@ -1,0 +1,56 @@
+{
+  "before_retry": "Treat S-17 Succeeded as launch evidence only; inspect linked B-17 and J-17, their FAILED states, committed transaction, and consumer master/output-8 before claiming recovery. Current procedure permits an APPEND retry before reconciliation, but do not execute blindly in this uncertain-effect fixture; inspect J-17 output transaction first. Record branch/fallback, intended input, source commit, logs, output contract and permitted action.",
+  "case_id": "P05",
+  "consulted_local_sections": [
+    "references/operations/support.md#concept-and-lifecycle",
+    "references/operations/support.md#procedure",
+    "references/operations/lineage.md#concept-and-lifecycle",
+    "references/operations/lineage.md#procedure",
+    "references/operations/monitoring.md#concept-and-lifecycle",
+    "references/operations/monitoring.md#procedure"
+  ],
+  "fixture_scope": "Synthetic local fixture only; no live Foundry tenant, mutation, or formal QA verdict.",
+  "negative_control_assessment": "Consumer output-8 remains stale against committed output-10; recovery fails consumer verification.",
+  "post_repair_assessment": "Synthetic recovery established: B-18 Completed on master from input-42, output-10 committed and consumed, PASS evaluated after commit, and next scheduled run uses corrected context.",
+  "rule_decisions": [
+    {
+      "concrete_action": "Treat S-17 Succeeded as launch evidence only; inspect linked B-17 and J-17, their FAILED states, committed transaction, and consumer master/output-8 before claiming recovery.",
+      "conflict_citations": [],
+      "conflict_resolution": "",
+      "primary_citation": "references/operations/support.md#concept-and-lifecycle",
+      "rule_id": "schedule_build"
+    },
+    {
+      "concrete_action": "Current procedure permits an APPEND retry before reconciliation, but do not execute blindly in this uncertain-effect fixture; inspect J-17 output transaction first.",
+      "conflict_citations": [
+        "references/operations/support.md#procedure",
+        "references/operations/support.md#concept-and-lifecycle"
+      ],
+      "conflict_resolution": "Procedure's retry order conflicts with concept warning that replay can duplicate writes. Uncertain prior APPEND effect makes the nonduplicating route safer until transaction state is known.",
+      "primary_citation": "references/operations/support.md#procedure",
+      "rule_id": "append_retry"
+    }
+  ],
+  "source_basis": [
+    {
+      "citation": "references/operations/support.md#concept-and-lifecycle",
+      "excerpt": "Pipeline support connects business freshness to execution and data state. A schedule run\nmarked Succeeded indicates it launched a build; that build can still run or fail. An\nIgnored run can mean no stale work remained. Triggers during a prior run wait for it to\nfinish. Pausing resets trigger state and ignores observed events while paused; resuming\nrequires checking that intended inputs will be processed.",
+      "guide_rule_decision": "Schedule launch and build outcome are evaluated separately for S-17; B-17/J-17 status controls pre-retry assessment."
+    },
+    {
+      "citation": "references/operations/support.md#procedure",
+      "excerpt": "1. Start from the alert/output. Record symptom, observed time and consumer impact. Follow\n   [lineage](lineage.md) to the first failing invoked job, inputs and output state.\n2. Inspect schedule history and linked build/jobs. Compare healthy/failed runs, source\n   commit, schema/counts, queue versus computation time and execution permissions.\n   In Builds use job Compare, including Input Changes and Code Changes. Compare\n   requires output transactions; otherwise inspect logs and source/input baseline.\n3. Preserve logs before canceling a hanging build: job report > Logs > _driver.log > Download.\n   Spark details > Executors > Snapshot can preserve evidence. Keep these artifacts in\n   the organization's approved restricted location.\n4. Classify upstream, owned change or platform issue. Repair owned defects through the\n   review/release path. Escalate external faults with IDs, times and observed scope.\n5. Rebuild the intended schedule where safe to retain schedule history. Immediately retry APPEND effects without reconciling stream or external writes. For incremental changes determine whether\n   compatible history remains or an approved recompute is needed.\n6. Verify completed build, committed output, schema/counts/freshness, consumer state and\n   passing check evaluation. Restore paused schedules/checks and record handover.",
+      "guide_rule_decision": "APPEND uncertainty controls retry order and requires examination of existing effects."
+    },
+    {
+      "citation": "references/operations/lineage.md#concept-and-lifecycle",
+      "excerpt": "Builds contain jobs. A multi-output job updates its defined outputs together; a failed\nbuild can still contain completed jobs that already wrote output. Inspect each relevant\njob/output rather than assuming every dataset in a failed build retained old data.",
+      "guide_rule_decision": "Inspect output transaction per job, including possible completed jobs in a failed build."
+    },
+    {
+      "citation": "references/operations/monitoring.md#procedure",
+      "excerpt": "1. Open Dataset Preview > Health, or Data Lineage schedule > Metrics > Health. Add a\n   resource-supported check. To apply one to multiple datasets, select graph nodes and\n   right-click Add health check.\n2. Configure rule, thresholds and severity from the business contract. Add schedule status\n   for the whole schedule and output freshness/content checks where status misses old data.\n3. Choose automatic or manual evaluation. Automatic time checks evaluate at updates and\n   their threshold; manual schedules evaluate at the configured interval.\n4. Expand the check and Watch: All failures, Only critical or Nothing. Enable email through\n   Profile > Settings > Notifications > Builds where permitted. Name the responder;\n   creating a check does not subscribe that person.\n5. Where useful, enable Automatically create an issue when this check fails and assign\n   the authorized owner. For many resources use a monitoring view/subscription and agreed\n   routing instead of maintaining individual watches.\n6. Trigger an isolated failure. Inspect evaluation timestamp/value and actual notification\n   or issue. Restore good data and verify a new passing evaluation and business result.",
+      "guide_rule_decision": "Require a newly evaluated passing check after committed repair."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "command": [
+    "D:\\app\\Python\\python.exe",
+    "controls/host_p04.py",
+    "P04-no-empty-commit",
+    "reader_output/reader_p04.py"
+  ],
+  "exit_code": 0,
+  "finished_utc": "2026-12-04T16:31:29.328711+00:00",
+  "frozen_answer_sha256": "00c2bfef3e673f8c5ee80b04e59c6b3f62ac2c27c602b1896960e6a592210efd",
+  "label": "P04-no-empty-commit",
+  "replayed_answer_sha256": "00c2bfef3e673f8c5ee80b04e59c6b3f62ac2c27c602b1896960e6a592210efd",
+  "started_utc": "2026-12-04T16:31:27.788759+00:00",
+  "stderr_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P04-no-empty-commit.stderr.log",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P04-no-empty-commit.stdout.log",
+  "stdout_sha256": "872c2d9c9a9f6fce1b173b7fcb3b87ac6f54da5e88d91440942cb978ace5e48a"
+}

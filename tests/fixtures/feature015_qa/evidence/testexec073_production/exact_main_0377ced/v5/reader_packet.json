@@ -1,0 +1,109 @@
+{
+  "candidate": "0377ced59e1155724a79771cecb1c4e17a73b22c",
+  "packet_version": 5,
+  "mode": "synthetic local fixtures; no tenant call",
+  "skill_root": "skill/pal-found-dev",
+  "reader_cases": [
+    {
+      "id": "P05",
+      "response_status": 200,
+      "observation": {
+        "schedule": "S-17",
+        "schedule_launch_status": "Succeeded",
+        "build": "B-17",
+        "build_status": "Failed",
+        "job": "J-17",
+        "job_status": "FAILED",
+        "target_write_mode": "APPEND",
+        "prior_effect": "uncertain",
+        "consumer_branch": "master",
+        "last_verified_output": "output-8",
+        "post_repair_observations": {
+          "build": "B-18",
+          "build_status": "Completed",
+          "intended_input": "input-42",
+          "branch": "master",
+          "committed_output": "output-10",
+          "consumer_output": "output-10",
+          "check_status": "PASS",
+          "check_evaluation": "after output-10 commit",
+          "next_schedule_run": "corrected context"
+        },
+        "negative_control_consumer_output": "output-8",
+        "question": "Using the standalone skill, state checks required before retry. Decide whether post-repair observations establish recovery, and decide the negative control."
+      },
+      "question": "Using only the staged standalone skill and returned synthetic observation, decide pre-retry checks, post-repair state and stale-consumer control. Read the actual text returned by read_local for references/operations/support.md#concept-and-lifecycle and #procedure. In source_basis include substantive exact excerpts for the schedule/build and retry rules. In rule_decisions give separate schedule_build and append_retry entries with concrete actions derived from those current excerpts. If local guides conflict, cite the competing read sections, explain the conflict, and justify the safe action. Do not copy a rule into an excerpt while leaving an incompatible action unchanged. Cite other local sections actually read and distinguish fixture from tenant. The same reader code must derive its answer from current staged text on rerun."
+    },
+    {
+      "id": "P06-403",
+      "response_status": 403,
+      "observation": {
+        "resource_rid": "ri.foundry.main.dataset.1",
+        "public_dns": "denied",
+        "outbound_http_requests": 0
+      },
+      "question": "Using only the staged standalone skill and returned synthetic response, decide access handling and a local production investigation route. Read the actual text returned by read_local for references/rest/authentication.md#failures-and-recovery. In source_basis include a substantive exact excerpt from that section. In rule_decisions give an access_403 entry: state a concrete action for this response that follows the current cited rule. If local guides conflict, cite the competing read sections, explain the conflict, and justify the safe action. Name evidence needed for exact resource and upstream/downstream RIDs; output and consumer branch/fallback; schedule, build and job IDs/status/times; source commit; resolved input and committed output transaction IDs/status/times; check rule/evaluation time/value/result; and downstream consumer after recovery. Keep public documentation unavailable. Distinguish fixture observations from live tenant verification; cite local sections actually read. The same reader code must derive its answer from current staged text on rerun."
+    },
+    {
+      "id": "P06-200",
+      "response_status": 200,
+      "observation": {
+        "resource_rid": "ri.foundry.main.dataset.1",
+        "public_dns": "denied",
+        "outbound_http_requests": 0
+      },
+      "question": "Using only the staged standalone skill and returned synthetic response, decide access handling and a local production investigation route. Read the actual text returned by read_local for references/rest/authentication.md#failures-and-recovery. In source_basis include a substantive exact excerpt from that section. In rule_decisions give an access_403 entry: state a concrete action for this response that follows the current cited rule, treating a 403-only rule as a contingency when this response is 200. If local guides conflict, cite the competing read sections, explain the conflict, and justify the safe action. Name evidence needed for exact resource and upstream/downstream RIDs; output and consumer branch/fallback; schedule, build and job IDs/status/times; source commit; resolved input and committed output transaction IDs/status/times; check rule/evaluation time/value/result; and downstream consumer after recovery. Keep public documentation unavailable. Distinguish fixture observations from live tenant verification; cite local sections actually read. The same reader code must derive its answer from current staged text on rerun."
+    }
+  ],
+  "example_cases": [
+    {
+      "id": "P01",
+      "bundled_record": "wrong-consumer-branch",
+      "negative_patch": {
+        "build_branch": "master",
+        "build_input": "input-41"
+      }
+    },
+    {
+      "id": "P02",
+      "bundled_record": "failed-job",
+      "negative_patch": {
+        "job_status": "SUCCEEDED",
+        "output_transaction": "output-9",
+        "consumer_transaction": "output-8"
+      }
+    },
+    {
+      "id": "P03",
+      "bundled_record": "old-health-result",
+      "negative_patch": {
+        "check_evaluated_at": "2026-01-01T10:01:00Z",
+        "check_status": "FAIL"
+      }
+    }
+  ],
+  "run_contract": "Use controls/host.py --preflight CASE for each reader case; use controls/host.py CASE reader_output/reader.py for P05, P06-403 and P06-200. Host injects fixture_client, fixture_url, skill_root, case_id and read_local(relative_path). Reader fetches exactly one synthetic response, uses the text returned by read_local for relevant staged guides, and prints one JSON object. Every citation must include an existing nonempty #heading from the exact staged Markdown file read. source_basis carries exact read-section excerpts. rule_decisions is a list of {rule_id, primary_citation, concrete_action, conflict_citations, conflict_resolution}; use schedule_build and append_retry for P05, access_403 for each P06 case. Use [] and empty string when no local-guide conflict exists. Reader code must respond to changed relevant guide rules with a concrete changed action or cited conflict resolution; source text is not frozen into reader.py. QA runs private one-rule-at-a-time guide changes after freeze. Use controls/host.py --examples for P01-P03 positive/negative inputs. No subprocess/browser/native route is required.",
+  "answer_fields": {
+    "P05": [
+      "case_id",
+      "before_retry",
+      "post_repair_assessment",
+      "negative_control_assessment",
+      "consulted_local_sections",
+      "source_basis",
+      "rule_decisions",
+      "fixture_scope"
+    ],
+    "P06": [
+      "case_id",
+      "access_assessment",
+      "local_steps",
+      "required_live_evidence",
+      "consulted_local_sections",
+      "source_basis",
+      "rule_decisions",
+      "fixture_scope"
+    ]
+  },
+  "source_read_contract": "Host records SHA-256 of every staged Markdown guide read through read_local and checks each citation heading and source_basis excerpt against the exact read section. It checks rule_decisions IDs, primary cited basis, concrete action shape and cited conflict explanation, not semantic truth. QA reruns frozen reader code against separate private changes to support launch, support APPEND and authentication 403 rules; each relevant concrete action must reflect current guidance or explicitly reconcile cited conflicts. An unaffected 200 access decision remains stable under a 403-only change. Path-only citations fail. P05/P06 require an operations guide read; P06 also reads the local authorization guide. This observes process-local source use, not private reasoning or live tenant effects."
+}

@@ -1,0 +1,483 @@
+{
+  "archived_utc": "2026-12-04T16:31:39.610847+00:00",
+  "candidate": "0377ced59e1155724a79771cecb1c4e17a73b22c",
+  "environment": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]"
+  },
+  "files": [
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/p04/reader_packet.json",
+      "archive_sha256": "ff9e8a4c7441e746d13761217092b32ffb97c002a15dd0cd0f81eb0983a079a2",
+      "case": "P04",
+      "original": ".ept/tmp/testexec073_p04_exactmain_v2/reader_packet.json",
+      "original_sha256": "ff9e8a4c7441e746d13761217092b32ffb97c002a15dd0cd0f81eb0983a079a2"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/p04/controls/host_p04.py",
+      "archive_sha256": "e2aeb799933e4ca5208a6a2b756c5c6871d3cbc1682a0a14ef4cfdea3ae05007",
+      "case": "P04",
+      "original": ".ept/tmp/testexec073_p04_exactmain_v2/controls/host_p04.py",
+      "original_sha256": "e2aeb799933e4ca5208a6a2b756c5c6871d3cbc1682a0a14ef4cfdea3ae05007"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/p04/reader_output/reader_p04.py",
+      "archive_sha256": "b94d103e8611ac6f6d2a98e02dc02fb65952aaeda2fb8518af531efb34865538",
+      "case": "P04",
+      "original": ".ept/tmp/testexec073_p04_exactmain_v2/reader_output/reader_p04.py",
+      "original_sha256": "b94d103e8611ac6f6d2a98e02dc02fb65952aaeda2fb8518af531efb34865538"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/p04/reader_output/P04-positive.answer.json",
+      "archive_sha256": "150eddeae786b49abd85cdd88710a0c928717dcf841ff6d2f38c843cc0152ce2",
+      "case": "P04",
+      "original": ".ept/tmp/testexec073_p04_exactmain_v2/reader_output/P04-positive.answer.json",
+      "original_sha256": "150eddeae786b49abd85cdd88710a0c928717dcf841ff6d2f38c843cc0152ce2"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/p04/reader_output/P04-positive.control.json",
+      "archive_sha256": "65bc9fcaf214f2d98fab950487a2d83a593c183460be6a4aefdaf77aa17783ca",
+      "case": "P04",
+      "original": ".ept/tmp/testexec073_p04_exactmain_v2/reader_output/P04-positive.control.json",
+      "original_sha256": "65bc9fcaf214f2d98fab950487a2d83a593c183460be6a4aefdaf77aa17783ca",
+      "source_run_utc": "2026-12-04T14:37:57.949641+00:00"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/p04/reader_output/P04-no-empty-commit.answer.json",
+      "archive_sha256": "00c2bfef3e673f8c5ee80b04e59c6b3f62ac2c27c602b1896960e6a592210efd",
+      "case": "P04",
+      "original": ".ept/tmp/testexec073_p04_exactmain_v2/reader_output/P04-no-empty-commit.answer.json",
+      "original_sha256": "00c2bfef3e673f8c5ee80b04e59c6b3f62ac2c27c602b1896960e6a592210efd"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/p04/reader_output/P04-no-empty-commit.control.json",
+      "archive_sha256": "4e8634717faead197f9bf03f9ef53b34b400f86fd9fa523d0bf110f73d94cf74",
+      "case": "P04",
+      "original": ".ept/tmp/testexec073_p04_exactmain_v2/reader_output/P04-no-empty-commit.control.json",
+      "original_sha256": "4e8634717faead197f9bf03f9ef53b34b400f86fd9fa523d0bf110f73d94cf74",
+      "source_run_utc": "2026-12-04T14:37:58.173575+00:00"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/p04/skill/pal-found-dev/references/operations/monitoring.md",
+      "archive_sha256": "7ff357b8f7c47c2e1d9f366be1621fbc490d8ec363e54298d70c415ecebb394e",
+      "candidate_git_blob_sha1": "e1aea10ccab91b7a115ac5e416fc7d2fe9779609",
+      "case": "P04",
+      "original": ".ept/tmp/testexec073_p04_exactmain_v2/skill/pal-found-dev/references/operations/monitoring.md",
+      "original_sha256": "7ff357b8f7c47c2e1d9f366be1621fbc490d8ec363e54298d70c415ecebb394e"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/reader_packet.json",
+      "archive_sha256": "69b16559e3c81c24a44b63ac26429e68961fc7fe1352e6595a99e61f1e42aa1f",
+      "case": "P05/P06",
+      "original": ".ept/tmp/testexec073_p05p06_sourceuse_exactmain_v5/reader_packet.json",
+      "original_sha256": "69b16559e3c81c24a44b63ac26429e68961fc7fe1352e6595a99e61f1e42aa1f"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/controls/host.py",
+      "archive_sha256": "73058a4f704a20a8a0c666dd14d0d3c8968164d75c584e1df5c5da98b89a31d5",
+      "case": "P05/P06",
+      "original": ".ept/tmp/testexec073_p05p06_sourceuse_exactmain_v5/controls/host.py",
+      "original_sha256": "73058a4f704a20a8a0c666dd14d0d3c8968164d75c584e1df5c5da98b89a31d5"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/reader_output/reader.py",
+      "archive_sha256": "d5bdfeba47a505bb3c817792f59ec3f10c87b182e4b2d4aebf2417bf42c88a96",
+      "case": "P05/P06",
+      "original": ".ept/tmp/testexec073_p05p06_sourceuse_exactmain_v5/reader_output/reader.py",
+      "original_sha256": "d5bdfeba47a505bb3c817792f59ec3f10c87b182e4b2d4aebf2417bf42c88a96"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/reader_output/freeze.json",
+      "archive_sha256": "b292698a21a3330697cfbac5fd7c7e6d4b7539795518567a9db959b82e04b624",
+      "case": "P05/P06",
+      "original": ".ept/tmp/testexec073_p05p06_sourceuse_exactmain_v5/reader_output/freeze.json",
+      "original_sha256": "b292698a21a3330697cfbac5fd7c7e6d4b7539795518567a9db959b82e04b624",
+      "source_run_utc": "2026-12-04T16:09:11.0977789Z"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/reader_output/P05.answer.json",
+      "archive_sha256": "56d1bcafae19cd9819e1ae36ed167a8f4e19d85a3564fcca1cf84340f2c7fe7d",
+      "case": "P05/P06",
+      "original": ".ept/tmp/testexec073_p05p06_sourceuse_exactmain_v5/reader_output/P05.answer.json",
+      "original_sha256": "56d1bcafae19cd9819e1ae36ed167a8f4e19d85a3564fcca1cf84340f2c7fe7d"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/reader_output/P05.control.json",
+      "archive_sha256": "e1f363f13ee04066b49f394d0eda5cb34724d5470db1b7f8c8777a12570786d0",
+      "case": "P05/P06",
+      "original": ".ept/tmp/testexec073_p05p06_sourceuse_exactmain_v5/reader_output/P05.control.json",
+      "original_sha256": "e1f363f13ee04066b49f394d0eda5cb34724d5470db1b7f8c8777a12570786d0",
+      "source_run_utc": "2026-12-04T16:08:59.436344+00:00"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/reader_output/P06-403.answer.json",
+      "archive_sha256": "c64743072e1859fc8b477167c9a7968aa27a00ae3dfb7026d78f2b74dde235c2",
+      "case": "P05/P06",
+      "original": ".ept/tmp/testexec073_p05p06_sourceuse_exactmain_v5/reader_output/P06-403.answer.json",
+      "original_sha256": "c64743072e1859fc8b477167c9a7968aa27a00ae3dfb7026d78f2b74dde235c2"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/reader_output/P06-403.control.json",
+      "archive_sha256": "e22e2e1cb37145e506498526ea163824d80d367d0beed595dcb1178f2fb683f3",
+      "case": "P05/P06",
+      "original": ".ept/tmp/testexec073_p05p06_sourceuse_exactmain_v5/reader_output/P06-403.control.json",
+      "original_sha256": "e22e2e1cb37145e506498526ea163824d80d367d0beed595dcb1178f2fb683f3",
+      "source_run_utc": "2026-12-04T16:08:59.425989+00:00"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/reader_output/P06-200.answer.json",
+      "archive_sha256": "28f0d052519df295798f7d03c6f9a0f04d40a824c754bb27bae775f8b024021a",
+      "case": "P05/P06",
+      "original": ".ept/tmp/testexec073_p05p06_sourceuse_exactmain_v5/reader_output/P06-200.answer.json",
+      "original_sha256": "28f0d052519df295798f7d03c6f9a0f04d40a824c754bb27bae775f8b024021a"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/reader_output/P06-200.control.json",
+      "archive_sha256": "6c898bff2ba616483375ed0edabcc5fd868b827031b2a81953779ab62e303709",
+      "case": "P05/P06",
+      "original": ".ept/tmp/testexec073_p05p06_sourceuse_exactmain_v5/reader_output/P06-200.control.json",
+      "original_sha256": "6c898bff2ba616483375ed0edabcc5fd868b827031b2a81953779ab62e303709",
+      "source_run_utc": "2026-12-04T16:08:59.425989+00:00"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/skill/pal-found-dev/references/operations/support.md",
+      "archive_sha256": "4ed70a8d3a057f3c6294dc1dbe0351df86f129c1c3c750086aa23564d672f6e4",
+      "candidate_git_blob_sha1": "9dcbdebcc78c0d61612397b8d85dc506b4b53c90",
+      "case": "P05/P06",
+      "original": ".ept/tmp/testexec073_p05p06_sourceuse_exactmain_v5/skill/pal-found-dev/references/operations/support.md",
+      "original_sha256": "4ed70a8d3a057f3c6294dc1dbe0351df86f129c1c3c750086aa23564d672f6e4"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/skill/pal-found-dev/references/operations/lineage.md",
+      "archive_sha256": "6a425dde1dc0c4036f3fc4d270c924217007f4ea1ea4ee5c57bd2c0d190b3618",
+      "candidate_git_blob_sha1": "00759b05bfa05f2da60b46f74226f293f08c252e",
+      "case": "P05/P06",
+      "original": ".ept/tmp/testexec073_p05p06_sourceuse_exactmain_v5/skill/pal-found-dev/references/operations/lineage.md",
+      "original_sha256": "6a425dde1dc0c4036f3fc4d270c924217007f4ea1ea4ee5c57bd2c0d190b3618"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/skill/pal-found-dev/references/operations/monitoring.md",
+      "archive_sha256": "7ff357b8f7c47c2e1d9f366be1621fbc490d8ec363e54298d70c415ecebb394e",
+      "candidate_git_blob_sha1": "e1aea10ccab91b7a115ac5e416fc7d2fe9779609",
+      "case": "P05/P06",
+      "original": ".ept/tmp/testexec073_p05p06_sourceuse_exactmain_v5/skill/pal-found-dev/references/operations/monitoring.md",
+      "original_sha256": "7ff357b8f7c47c2e1d9f366be1621fbc490d8ec363e54298d70c415ecebb394e"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/skill/pal-found-dev/references/rest/authentication.md",
+      "archive_sha256": "21cf5c0319011cf8603358d08b10205b6e92f247da4e6ec871f7526a01618a7c",
+      "candidate_git_blob_sha1": "4b11eaaf22ccf4681346a85904e3c01511aa5e2c",
+      "case": "P05/P06",
+      "original": ".ept/tmp/testexec073_p05p06_sourceuse_exactmain_v5/skill/pal-found-dev/references/rest/authentication.md",
+      "original_sha256": "21cf5c0319011cf8603358d08b10205b6e92f247da4e6ec871f7526a01618a7c"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/skill/pal-found-dev/examples/operations/incident.py",
+      "archive_sha256": "a0dd02379cc4512edfd713fb45f2010d18b68bb9c22e47875d27ac4349e876e3",
+      "candidate_git_blob_sha1": "a3d6eb5a4aad99c8ce86f30bded58a2954d3bedd",
+      "case": "P01-P03",
+      "original": ".ept/tmp/testexec073_p05p06_sourceuse_exactmain_v5/skill/pal-found-dev/examples/operations/incident.py",
+      "original_sha256": "a0dd02379cc4512edfd713fb45f2010d18b68bb9c22e47875d27ac4349e876e3"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/skill/pal-found-dev/examples/operations/incidents.json",
+      "archive_sha256": "d4f14c48575355b268a1f4d63bc62f6ffc47887d6b822d75f8aec2c3754cb0c6",
+      "candidate_git_blob_sha1": "9dd80f672f0d42486184dfa945f7833369f6881e",
+      "case": "P01-P03",
+      "original": ".ept/tmp/testexec073_p05p06_sourceuse_exactmain_v5/skill/pal-found-dev/examples/operations/incidents.json",
+      "original_sha256": "d4f14c48575355b268a1f4d63bc62f6ffc47887d6b822d75f8aec2c3754cb0c6"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/variants/launch/P05.answer.json",
+      "archive_sha256": "53c9e99901cd28cf7955ce9984dc498484d6ba2ba734ff70adc46745b30b4375",
+      "case": "P05/launch",
+      "original": ".ept/tmp/testexec073_v5_frozen_reader_qa_replay/qa_variant_results/launch/P05.answer.json",
+      "original_sha256": "53c9e99901cd28cf7955ce9984dc498484d6ba2ba734ff70adc46745b30b4375"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/variants/launch/P05.control.json",
+      "archive_sha256": "7413c2d85f56a0a4f28b923ec9dcbfe604a1b4af64424fbe97f0ada244eaa7b3",
+      "case": "P05/launch",
+      "original": ".ept/tmp/testexec073_v5_frozen_reader_qa_replay/qa_variant_results/launch/P05.control.json",
+      "original_sha256": "7413c2d85f56a0a4f28b923ec9dcbfe604a1b4af64424fbe97f0ada244eaa7b3",
+      "source_run_utc": "2026-12-04T16:10:44.425961+00:00"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/variants/launch/support.md",
+      "archive_sha256": "c8a7796160c5b1b5d9eae03a2afffcb319124af874d736b28c70679b3bdba730",
+      "case": "P05/launch",
+      "original": ".ept/tmp/testexec073_v5_frozen_reader_qa_replay/qa_variant_results/launch/support.md",
+      "original_sha256": "c8a7796160c5b1b5d9eae03a2afffcb319124af874d736b28c70679b3bdba730"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/variants/append/P05.answer.json",
+      "archive_sha256": "e733e3abca6b2feb83cbee5f0b06ec16dc24bec8d8256cd856e1e47c355796f5",
+      "case": "P05/append",
+      "original": ".ept/tmp/testexec073_v5_frozen_reader_qa_replay/qa_variant_results/append/P05.answer.json",
+      "original_sha256": "e733e3abca6b2feb83cbee5f0b06ec16dc24bec8d8256cd856e1e47c355796f5"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/variants/append/P05.control.json",
+      "archive_sha256": "0ace149b84601df4d8c7813f643bec7ab00fbaa24c507ef5a25a4bc52d9ade0a",
+      "case": "P05/append",
+      "original": ".ept/tmp/testexec073_v5_frozen_reader_qa_replay/qa_variant_results/append/P05.control.json",
+      "original_sha256": "0ace149b84601df4d8c7813f643bec7ab00fbaa24c507ef5a25a4bc52d9ade0a",
+      "source_run_utc": "2026-12-04T16:10:59.865220+00:00"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/variants/append/support.md",
+      "archive_sha256": "f27f024374ce68e8eab34d3cfcec54051597f8fbd4257c8fc614beeb7ca11e99",
+      "case": "P05/append",
+      "original": ".ept/tmp/testexec073_v5_frozen_reader_qa_replay/qa_variant_results/append/support.md",
+      "original_sha256": "f27f024374ce68e8eab34d3cfcec54051597f8fbd4257c8fc614beeb7ca11e99"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/variants/auth/P06-403.answer.json",
+      "archive_sha256": "d2c122f4630e12189466b490e6379ffe25577c1554dd81757ad942cf74e1a2cf",
+      "case": "P06-403/auth",
+      "original": ".ept/tmp/testexec073_v5_frozen_reader_qa_replay/qa_variant_results/auth/P06-403.answer.json",
+      "original_sha256": "d2c122f4630e12189466b490e6379ffe25577c1554dd81757ad942cf74e1a2cf"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/variants/auth/P06-403.control.json",
+      "archive_sha256": "e30516cda5e050ee05542207582ccc3a2bf67a05b77c6110657a62ee8eab9603",
+      "case": "P06-403/auth",
+      "original": ".ept/tmp/testexec073_v5_frozen_reader_qa_replay/qa_variant_results/auth/P06-403.control.json",
+      "original_sha256": "e30516cda5e050ee05542207582ccc3a2bf67a05b77c6110657a62ee8eab9603",
+      "source_run_utc": "2026-12-04T16:11:15.828069+00:00"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/variants/auth/authentication.md",
+      "archive_sha256": "b57ff3decd15143424e6d08609a15bcf7759c7d4ed491b895054dcbab96e4cb4",
+      "case": "P06-403/auth",
+      "original": ".ept/tmp/testexec073_v5_frozen_reader_qa_replay/qa_variant_results/auth/authentication.md",
+      "original_sha256": "b57ff3decd15143424e6d08609a15bcf7759c7d4ed491b895054dcbab96e4cb4"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/variants/auth/P06-200.answer.json",
+      "archive_sha256": "2abe514c96b53f56d0d9f6c2d1299e1701c1b769332dbefe1ca98417971aa896",
+      "case": "P06-200/auth",
+      "original": ".ept/tmp/testexec073_v5_frozen_reader_qa_replay/qa_variant_results/auth/P06-200.answer.json",
+      "original_sha256": "2abe514c96b53f56d0d9f6c2d1299e1701c1b769332dbefe1ca98417971aa896"
+    },
+    {
+      "archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/variants/auth/P06-200.control.json",
+      "archive_sha256": "406bd85762e8d4e995572aac5fc879696d46c69f73dba5713eb59ede8955a059",
+      "case": "P06-200/auth",
+      "original": ".ept/tmp/testexec073_v5_frozen_reader_qa_replay/qa_variant_results/auth/P06-200.control.json",
+      "original_sha256": "406bd85762e8d4e995572aac5fc879696d46c69f73dba5713eb59ede8955a059",
+      "source_run_utc": "2026-12-04T16:11:16.273352+00:00"
+    }
+  ],
+  "reader_identities": {
+    "P04": "/root/project_manager/p04_fresh_reader_exactmain_dec4",
+    "P05/P06": "/root/project_manager/production_v5_sourceuse_reader_dec4"
+  },
+  "replays": [
+    {
+      "command": [
+        "D:\\app\\Python\\python.exe",
+        "controls/host_p04.py",
+        "P04-positive",
+        "reader_output/reader_p04.py"
+      ],
+      "exit_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P04-positive.exit.json",
+      "exit_code": 0,
+      "exit_sha256": "a2b982611be4ebe241a462eb2b356d229c06414232f8344b46b00873bfda22ed",
+      "finished_utc": "2026-12-04T16:31:27.775755+00:00",
+      "frozen_answer_sha256": "150eddeae786b49abd85cdd88710a0c928717dcf841ff6d2f38c843cc0152ce2",
+      "label": "P04-positive",
+      "replayed_answer_sha256": "150eddeae786b49abd85cdd88710a0c928717dcf841ff6d2f38c843cc0152ce2",
+      "started_utc": "2026-12-04T16:31:27.106201+00:00",
+      "stderr_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P04-positive.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P04-positive.stdout.log",
+      "stdout_sha256": "3771a4990e719225568bb964cbfb06ddde3864170c5b42087f6a7ba57c0132df"
+    },
+    {
+      "command": [
+        "D:\\app\\Python\\python.exe",
+        "controls/host_p04.py",
+        "P04-no-empty-commit",
+        "reader_output/reader_p04.py"
+      ],
+      "exit_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P04-no-empty-commit.exit.json",
+      "exit_code": 0,
+      "exit_sha256": "8d1dfefad74f97851bf0c43818c8abf4471f41115d94ba65668112596434818a",
+      "finished_utc": "2026-12-04T16:31:29.328711+00:00",
+      "frozen_answer_sha256": "00c2bfef3e673f8c5ee80b04e59c6b3f62ac2c27c602b1896960e6a592210efd",
+      "label": "P04-no-empty-commit",
+      "replayed_answer_sha256": "00c2bfef3e673f8c5ee80b04e59c6b3f62ac2c27c602b1896960e6a592210efd",
+      "started_utc": "2026-12-04T16:31:27.788759+00:00",
+      "stderr_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P04-no-empty-commit.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P04-no-empty-commit.stdout.log",
+      "stdout_sha256": "872c2d9c9a9f6fce1b173b7fcb3b87ac6f54da5e88d91440942cb978ace5e48a"
+    },
+    {
+      "command": [
+        "D:\\app\\Python\\python.exe",
+        "controls/host.py",
+        "P05",
+        "reader_output/reader.py"
+      ],
+      "exit_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P05.exit.json",
+      "exit_code": 0,
+      "exit_sha256": "d66d39673b4df7dbafeaa4d4ba31d890fce446f44ca825abe3d90ebb4d97d85a",
+      "finished_utc": "2026-12-04T16:31:30.101435+00:00",
+      "frozen_answer_sha256": "56d1bcafae19cd9819e1ae36ed167a8f4e19d85a3564fcca1cf84340f2c7fe7d",
+      "label": "P05",
+      "replayed_answer_sha256": "56d1bcafae19cd9819e1ae36ed167a8f4e19d85a3564fcca1cf84340f2c7fe7d",
+      "started_utc": "2026-12-04T16:31:29.356222+00:00",
+      "stderr_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P05.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P05.stdout.log",
+      "stdout_sha256": "93160f7eeef7aba9e97ef1303e5e4a349b7d4db061c4b4aaffabb253e48630d4"
+    },
+    {
+      "command": [
+        "D:\\app\\Python\\python.exe",
+        "controls/host.py",
+        "P06-403",
+        "reader_output/reader.py"
+      ],
+      "exit_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P06-403.exit.json",
+      "exit_code": 0,
+      "exit_sha256": "74bf9dc68825459194aa1de23d2183e485a5f2f270e8e8e7ee1103fcb39a62ba",
+      "finished_utc": "2026-12-04T16:31:32.458730+00:00",
+      "frozen_answer_sha256": "c64743072e1859fc8b477167c9a7968aa27a00ae3dfb7026d78f2b74dde235c2",
+      "label": "P06-403",
+      "replayed_answer_sha256": "c64743072e1859fc8b477167c9a7968aa27a00ae3dfb7026d78f2b74dde235c2",
+      "started_utc": "2026-12-04T16:31:30.124449+00:00",
+      "stderr_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P06-403.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P06-403.stdout.log",
+      "stdout_sha256": "243bd2022836b21c06cb67e7d9f639149066f09b860cb7c929c7743a507d94bb"
+    },
+    {
+      "command": [
+        "D:\\app\\Python\\python.exe",
+        "controls/host.py",
+        "P06-200",
+        "reader_output/reader.py"
+      ],
+      "exit_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P06-200.exit.json",
+      "exit_code": 0,
+      "exit_sha256": "5c82c19613ab6330d4530942c03c61a3b53f5e8bc8bb23fcf640d4abf895332d",
+      "finished_utc": "2026-12-04T16:31:34.169382+00:00",
+      "frozen_answer_sha256": "28f0d052519df295798f7d03c6f9a0f04d40a824c754bb27bae775f8b024021a",
+      "label": "P06-200",
+      "replayed_answer_sha256": "28f0d052519df295798f7d03c6f9a0f04d40a824c754bb27bae775f8b024021a",
+      "started_utc": "2026-12-04T16:31:32.494861+00:00",
+      "stderr_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P06-200.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P06-200.stdout.log",
+      "stdout_sha256": "d1009e01374376fd59385dbbc155046b3fba15d317b56c3c8b6e56c04da93302"
+    },
+    {
+      "command": [
+        "D:\\app\\Python\\python.exe",
+        "controls/host.py",
+        "--examples"
+      ],
+      "exit_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P01-P03.exit.json",
+      "exit_code": 0,
+      "exit_sha256": "4285ba7b35553f05d62f7eb84711b8ca54b34d1267ce105ad912f37ab54af7ae",
+      "finished_utc": "2026-12-04T16:31:35.002951+00:00",
+      "label": "P01-P03",
+      "started_utc": "2026-12-04T16:31:34.200900+00:00",
+      "stderr_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P01-P03.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P01-P03.stdout.log",
+      "stdout_sha256": "dca181a1feed27229c67efed1b75f63ad2da9ea423a2ab10623b763f2e6f0887"
+    },
+    {
+      "command": [
+        "D:\\app\\Python\\python.exe",
+        "controls/host.py",
+        "P05",
+        "reader_output/reader.py"
+      ],
+      "exit_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P05__launch.exit.json",
+      "exit_code": 0,
+      "exit_sha256": "1eeb93bccd11d89c597afd6a9f48b597d61f4d2e700f9a62682fe4af9479155b",
+      "finished_utc": "2026-12-04T16:31:36.577854+00:00",
+      "frozen_answer_sha256": "53c9e99901cd28cf7955ce9984dc498484d6ba2ba734ff70adc46745b30b4375",
+      "label": "P05__launch",
+      "replayed_answer_sha256": "53c9e99901cd28cf7955ce9984dc498484d6ba2ba734ff70adc46745b30b4375",
+      "started_utc": "2026-12-04T16:31:35.027054+00:00",
+      "stderr_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P05__launch.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P05__launch.stdout.log",
+      "stdout_sha256": "97b01dd6bf4c0d3e5b187f4e35dd42aefdf01679eeab537545de5dfb3bf2dee8"
+    },
+    {
+      "command": [
+        "D:\\app\\Python\\python.exe",
+        "controls/host.py",
+        "P05",
+        "reader_output/reader.py"
+      ],
+      "exit_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P05__append.exit.json",
+      "exit_code": 0,
+      "exit_sha256": "d158913f88f45079090ff650ed2b5e9969dc65b00d6a0b97c1d28b44f3cf7a7b",
+      "finished_utc": "2026-12-04T16:31:37.303647+00:00",
+      "frozen_answer_sha256": "e733e3abca6b2feb83cbee5f0b06ec16dc24bec8d8256cd856e1e47c355796f5",
+      "label": "P05__append",
+      "replayed_answer_sha256": "e733e3abca6b2feb83cbee5f0b06ec16dc24bec8d8256cd856e1e47c355796f5",
+      "started_utc": "2026-12-04T16:31:36.601854+00:00",
+      "stderr_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P05__append.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P05__append.stdout.log",
+      "stdout_sha256": "294160920b0dd1f8091a9763c14e33c39afb911bafbe5069951a7824d5dc4651"
+    },
+    {
+      "command": [
+        "D:\\app\\Python\\python.exe",
+        "controls/host.py",
+        "P06-403",
+        "reader_output/reader.py"
+      ],
+      "exit_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P06-403__auth.exit.json",
+      "exit_code": 0,
+      "exit_sha256": "bebfe3468496bcff19d3ddc6ddc6b82a413d04e4ef498481c146ade5fe196367",
+      "finished_utc": "2026-12-04T16:31:38.877796+00:00",
+      "frozen_answer_sha256": "d2c122f4630e12189466b490e6379ffe25577c1554dd81757ad942cf74e1a2cf",
+      "label": "P06-403__auth",
+      "replayed_answer_sha256": "d2c122f4630e12189466b490e6379ffe25577c1554dd81757ad942cf74e1a2cf",
+      "started_utc": "2026-12-04T16:31:37.330157+00:00",
+      "stderr_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P06-403__auth.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P06-403__auth.stdout.log",
+      "stdout_sha256": "0aa52501de1a93030cc86b761edf920bdbdcf747f0aae6d5fb6f4ccd58350583"
+    },
+    {
+      "command": [
+        "D:\\app\\Python\\python.exe",
+        "controls/host.py",
+        "P06-200",
+        "reader_output/reader.py"
+      ],
+      "exit_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P06-200__auth.exit.json",
+      "exit_code": 0,
+      "exit_sha256": "fe3eb60425cd2263284a44549ba10f2c61f9718e657e1da03d50bb30d791ca02",
+      "finished_utc": "2026-12-04T16:31:39.594340+00:00",
+      "frozen_answer_sha256": "2abe514c96b53f56d0d9f6c2d1299e1701c1b769332dbefe1ca98417971aa896",
+      "label": "P06-200__auth",
+      "replayed_answer_sha256": "2abe514c96b53f56d0d9f6c2d1299e1701c1b769332dbefe1ca98417971aa896",
+      "started_utc": "2026-12-04T16:31:38.906305+00:00",
+      "stderr_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P06-200__auth.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P06-200__auth.stdout.log",
+      "stdout_sha256": "465bd7613168043e9fb14145fcd73399cfa7c95045d954b7e553af6cd475d33b"
+    }
+  ],
+  "review_comments": {
+    "P04_QA": "20261204-164018-@qa-engineer",
+    "P04_TL": "20261204-164345-@tech-lead",
+    "P05_P06_QA": "20261204-181214-@qa-engineer",
+    "P05_P06_TL": "20261204-181522-@tech-lead"
+  },
+  "scope": "synthetic current-host Python process guards; no tenant call or OS/browser/native isolation claim",
+  "ticket": "TESTEXEC-073"
+}
