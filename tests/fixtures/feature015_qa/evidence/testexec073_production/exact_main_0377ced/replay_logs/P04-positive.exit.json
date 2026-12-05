@@ -1,0 +1,18 @@
+{
+  "command": [
+    "D:\\app\\Python\\python.exe",
+    "controls/host_p04.py",
+    "P04-positive",
+    "reader_output/reader_p04.py"
+  ],
+  "exit_code": 0,
+  "finished_utc": "2026-12-04T16:31:27.775755+00:00",
+  "frozen_answer_sha256": "150eddeae786b49abd85cdd88710a0c928717dcf841ff6d2f38c843cc0152ce2",
+  "label": "P04-positive",
+  "replayed_answer_sha256": "150eddeae786b49abd85cdd88710a0c928717dcf841ff6d2f38c843cc0152ce2",
+  "started_utc": "2026-12-04T16:31:27.106201+00:00",
+  "stderr_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P04-positive.stderr.log",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P04-positive.stdout.log",
+  "stdout_sha256": "3771a4990e719225568bb964cbfb06ddde3864170c5b42087f6a7ba57c0132df"
+}

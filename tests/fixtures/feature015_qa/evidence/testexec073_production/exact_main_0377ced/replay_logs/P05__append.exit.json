@@ -1,0 +1,18 @@
+{
+  "command": [
+    "D:\\app\\Python\\python.exe",
+    "controls/host.py",
+    "P05",
+    "reader_output/reader.py"
+  ],
+  "exit_code": 0,
+  "finished_utc": "2026-12-04T16:31:37.303647+00:00",
+  "frozen_answer_sha256": "e733e3abca6b2feb83cbee5f0b06ec16dc24bec8d8256cd856e1e47c355796f5",
+  "label": "P05__append",
+  "replayed_answer_sha256": "e733e3abca6b2feb83cbee5f0b06ec16dc24bec8d8256cd856e1e47c355796f5",
+  "started_utc": "2026-12-04T16:31:36.601854+00:00",
+  "stderr_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P05__append.stderr.log",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P05__append.stdout.log",
+  "stdout_sha256": "294160920b0dd1f8091a9763c14e33c39afb911bafbe5069951a7824d5dc4651"
+}

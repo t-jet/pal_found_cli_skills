@@ -1,0 +1,18 @@
+{
+  "command": [
+    "D:\\app\\Python\\python.exe",
+    "controls/host.py",
+    "P06-200",
+    "reader_output/reader.py"
+  ],
+  "exit_code": 0,
+  "finished_utc": "2026-12-04T16:31:34.169382+00:00",
+  "frozen_answer_sha256": "28f0d052519df295798f7d03c6f9a0f04d40a824c754bb27bae775f8b024021a",
+  "label": "P06-200",
+  "replayed_answer_sha256": "28f0d052519df295798f7d03c6f9a0f04d40a824c754bb27bae775f8b024021a",
+  "started_utc": "2026-12-04T16:31:32.494861+00:00",
+  "stderr_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P06-200.stderr.log",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_archive": "tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/replay_logs/P06-200.stdout.log",
+  "stdout_sha256": "d1009e01374376fd59385dbbc155046b3fba15d317b56c3c8b6e56c04da93302"
+}
