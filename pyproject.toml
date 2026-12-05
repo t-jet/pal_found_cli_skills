@@ -4,3 +4,8 @@ testpaths = ["tests"]
 [tool.ruff.lint]
 select = ["E", "F"]
 ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+# Frozen reader outputs receive these names from the guarded QA host.
+"tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/p04/reader_output/reader_p04.py" = ["F821"]
+"tests/fixtures/feature015_qa/evidence/testexec073_production/exact_main_0377ced/v5/reader_output/reader.py" = ["F821"]
