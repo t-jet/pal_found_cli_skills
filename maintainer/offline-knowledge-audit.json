@@ -1669,25 +1669,45 @@
     },
     {
       "path": "pal-found-dev\\references\\pipelines.md",
-      "sha256": "0127579f50191ab5899b8948875ae5d2fece3ce8613e815e89f5059f1286ea55",
+      "sha256": "f5a922b4ad6c7db6aec1a1e375458aaa1c7b8727884053709745b8bef39148a3",
       "lines": 75,
-      "review_status": "author context review; independent semantic review pending",
+      "review_status": "current link bytes reanchored; independent semantic review pending",
       "owner": "DEV-STORY-062",
       "disposition": "Preserve existing local resource/operation guidance; assess semantic completeness independently.",
       "qa_verdict": "UNCERTAIN",
       "review_evidence": {
         "reviewer": "qa-engineer",
-        "candidate_sha": "f30c97242c8fef553b72984bdaf02b3fe52d34db",
-        "page_sha256": "0127579f50191ab5899b8948875ae5d2fece3ce8613e815e89f5059f1286ea55",
+        "candidate": "b7db666b3283f21a7ef6ca240a24ba11ff3133fb",
+        "page_sha256": "f5a922b4ad6c7db6aec1a1e375458aaa1c7b8727884053709745b8bef39148a3",
         "checks": [
-          "inventory hash and line count",
-          "direct Markdown links resolved in owning skill: 14",
-          "reachable from owning SKILL.md"
+          "Exact reviewed URL byte at line 73; current-candidate audit and source review pending"
         ],
-        "url_contexts_in_current_audit": 3,
-        "pending": "Independent topic and source review against task fixtures",
-        "scope_limit": "Structural checks and public URL triage do not prove semantic completeness."
-      }
+        "scope_limit": "Historical BUG-SUB-121 source readback; no new semantic or release credit."
+      },
+      "review_history": [
+        {
+          "path": "pal-found-dev\\references\\pipelines.md",
+          "sha256": "0127579f50191ab5899b8948875ae5d2fece3ce8613e815e89f5059f1286ea55",
+          "lines": 75,
+          "review_status": "author context review; independent semantic review pending",
+          "owner": "DEV-STORY-062",
+          "disposition": "Preserve existing local resource/operation guidance; assess semantic completeness independently.",
+          "qa_verdict": "UNCERTAIN",
+          "review_evidence": {
+            "reviewer": "qa-engineer",
+            "candidate_sha": "f30c97242c8fef553b72984bdaf02b3fe52d34db",
+            "page_sha256": "0127579f50191ab5899b8948875ae5d2fece3ce8613e815e89f5059f1286ea55",
+            "checks": [
+              "inventory hash and line count",
+              "direct Markdown links resolved in owning skill: 14",
+              "reachable from owning SKILL.md"
+            ],
+            "url_contexts_in_current_audit": 3,
+            "pending": "Independent topic and source review against task fixtures",
+            "scope_limit": "Structural checks and public URL triage do not prove semantic completeness."
+          }
+        }
+      ]
     },
     {
       "path": "pal-found-dev\\references\\rest-api.md",
@@ -6082,24 +6102,21 @@
       "path": "pal-found-dev\\references\\pipelines\\testing.md",
       "review_status": "accepted",
       "owner": "DEV-STORY-062",
-      "disposition": "T05 testing and data quality guidance independently reviewed at current page hash.",
-      "sha256": "4d1fe1911d9da0a55562211c8c307a71f992c5b10168fc744471f91b2464b64c",
-      "lines": 117,
+      "disposition": "T05 testing guide wording and new build-expectation source independently reviewed at current page hash; tenant execution and full topic credit remain pending.",
+      "sha256": "5c6b7296ddc53674229eb68065ff204a3b38166624433a0130710629b1b942b3",
+      "lines": 120,
       "qa_verdict": "PASS",
       "review_evidence": {
         "reviewer": "qa-engineer",
-        "candidate_sha": "07222c6ba7dbab865502d480cbb344fe9337ca4e",
-        "page_sha256": "4d1fe1911d9da0a55562211c8c307a71f992c5b10168fc744471f91b2464b64c",
+        "candidate_sha": "b227e222bef8a27a9eebe55582c653c24236973b",
+        "page_sha256": "5c6b7296ddc53674229eb68065ff204a3b38166624433a0130710629b1b942b3",
         "checks": [
-          "full T05 page read",
-          "three Palantir sources compared",
-          "adapted pytest example passed",
+          "exact T05 guide source wording and citation independently reviewed: BUG-SUB-131 comments 20261216-154847-@tech-lead and 20261216-154926-@qa-engineer",
+          "canonical official response same-body review: BUG-SUB-131 comments 20261216-154544-@tech-lead and 20261216-154545-@qa-engineer",
           "offline pipeline fixture passed",
-          "eight offline topic tests passed",
-          "registered heading and seven component anchors resolve",
-          "three URL contexts have nonblocking triage"
+          "historic seven component anchors and other page content unchanged"
         ],
-        "scope_limit": "Page/T05 only; live Foundry checks, other topics, journeys and release approval remain unverified."
+        "scope_limit": "T05 guide/source wording only; current QA topic fixture, live Foundry checks, journeys and release approval remain unverified."
       },
       "review_history": [
         {
@@ -10396,7 +10413,7 @@
   },
   "current_url_audit": {
     "scanned_utc": "2026-10-16T12:04:51.686487+00:00",
-    "source_tree_sha256": "b7f0aa3e61e3ca60da9508ce3b41ab24f893d462a8e9851977219573c2a3754f",
+    "source_tree_sha256": "230534300644ef83548b6f9a38cf8981cd017f37a324863bb4e0300bba576c5b",
     "scan_scope": "HTTP URLs in unfenced Markdown prose across every distributed skill; includes external documentation and illustrative endpoints",
     "occurrences": [
       {
@@ -12130,7 +12147,7 @@
       },
       {
         "path": "pal-found-dev/references/pipelines/testing.md",
-        "line": 115,
+        "line": 117,
         "url": "https://www.palantir.com/docs/foundry/transforms-python/unit-tests",
         "context": "Optional sources: [Python unit tests](https://www.palantir.com/docs/foundry/transforms-python/unit-tests),",
         "skill": "pal-found-dev",
@@ -12142,7 +12159,7 @@
       },
       {
         "path": "pal-found-dev/references/pipelines/testing.md",
-        "line": 116,
+        "line": 118,
         "url": "https://www.palantir.com/docs/foundry/transforms-python/data-expectations-getting-started",
         "context": "[expectations](https://www.palantir.com/docs/foundry/transforms-python/data-expectations-getting-started),",
         "skill": "pal-found-dev",
@@ -12154,15 +12171,27 @@
       },
       {
         "path": "pal-found-dev/references/pipelines/testing.md",
-        "line": 117,
+        "line": 119,
         "url": "https://www.palantir.com/docs/foundry/code-repositories/preview-transforms",
-        "context": "[preview behavior](https://www.palantir.com/docs/foundry/code-repositories/preview-transforms).",
+        "context": "[preview behavior](https://www.palantir.com/docs/foundry/code-repositories/preview-transforms),",
         "skill": "pal-found-dev",
         "qa_disposition": "optional_provenance_local_page",
         "acceptance_blocking": false,
         "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
         "qa_reviewer": "qa-engineer",
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/testing.md",
+        "line": 120,
+        "url": "https://www.palantir.com/docs/foundry/maintaining-pipelines/define-data-expectations",
+        "context": "[build expectation results](https://www.palantir.com/docs/foundry/maintaining-pipelines/define-data-expectations).",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Canonical same-body source review supports Builds and Job timeline check-result wording; T05.procedure.C05 and tenant execution remain pending.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "BUG-SUB-131 QA 20261216-154545-@qa-engineer and 20261216-154926-@qa-engineer; independent Tech Lead 20261216-154544-@tech-lead and 20261216-154847-@tech-lead; official response SHA-256 6cd3e9316c3648e0f313fe2859f0126c2c46cfb6d25f35d0ba360dabb1655708; source/guide wording only"
       },
       {
         "path": "pal-found-dev/references/pipelines/transactions.md",
@@ -12251,14 +12280,14 @@
       {
         "path": "pal-found-dev/references/pipelines.md",
         "line": 73,
-        "url": "https://www.palantir.com/docs/foundry/building-pipelines/types-of-pipelines",
-        "context": "Optional provenance: [pipeline types](https://www.palantir.com/docs/foundry/building-pipelines/types-of-pipelines),",
+        "url": "https://www.palantir.com/docs/foundry/building-pipelines/pipeline-types",
+        "context": "Optional provenance: [pipeline types](https://www.palantir.com/docs/foundry/building-pipelines/pipeline-types),",
         "skill": "pal-found-dev",
         "qa_disposition": "optional_provenance_local_page",
         "acceptance_blocking": false,
         "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
         "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+        "review_scope": "BUG-SUB-121 official source and URL triage carried from exact guide bytes; current candidate review pending; reader and whole-page semantics separate"
       },
       {
         "path": "pal-found-dev/references/pipelines.md",
@@ -12900,7 +12929,7 @@
     "disposition_counts": {
       "documented_service_endpoint": 1,
       "illustrative_address": 7,
-      "optional_provenance_local_page": 194
+      "optional_provenance_local_page": 195
     },
     "skill_counts": {
       "pal-found": 4,
@@ -12911,7 +12940,7 @@
       "pal-found-connectivity": 5,
       "pal-found-data-health": 5,
       "pal-found-datasets": 8,
-      "pal-found-dev": 136,
+      "pal-found-dev": 137,
       "pal-found-filesystem": 6,
       "pal-found-functions": 2,
       "pal-found-language-models": 2,
@@ -12924,8 +12953,13 @@
       "pal-found-third-party-applications": 1,
       "pal-found-widgets": 3
     },
-    "independent_acceptance": "pending; URL triage does not replace per-topic, per-operation or reader-task review",
-    "source_tree_hash_method": "SHA-256 of sorted path:SHA-256 lines for all pal-found Markdown files"
+    "independent_acceptance": "pending current-candidate QA/Architect readback; no topic, reader or release credit",
+    "source_tree_hash_method": "SHA-256 of sorted POSIX path:raw-file-SHA-256 lines with final LF across all pal-found Markdown files",
+    "previous_source_tree_sha256": "b7f0aa3e61e3ca60da9508ce3b41ab24f893d462a8e9851977219573c2a3754f",
+    "preexisting_unregistered_generated_rest_urls": 14,
+    "candidate_commit": "ec9b0920a5ac7ab903c14e583ff7bfe502fc9e32",
+    "reanchored_utc": "2026-12-16T13:40:05.314605+00:00",
+    "reanchor_scope": "Pipeline overview SHA-256 and line 73 optional URL; testing guide SHA-256 and line 120 optional source URL. Historical rows and dispositions retained."
   },
   "independent_reviewer": "qa-engineer",
   "independent_review_counts": {
