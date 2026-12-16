@@ -70,6 +70,6 @@ For exact version-specific direct-write inputs and statuses, use the
 commit/abort reconciliation. Repeating a timed-out write without inspecting its
 known transaction can duplicate effects.
 
-Optional provenance: [pipeline types](https://www.palantir.com/docs/foundry/building-pipelines/types-of-pipelines),
+Optional provenance: [pipeline types](https://www.palantir.com/docs/foundry/building-pipelines/pipeline-types),
 [Pipeline Builder concepts](https://www.palantir.com/docs/foundry/pipeline-builder/core-concepts),
 [tool comparison](https://www.palantir.com/docs/foundry/building-pipelines/considerations-pb-cr).

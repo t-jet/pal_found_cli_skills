@@ -87,15 +87,16 @@
       "owner": "P",
       "authored": true,
       "acceptance": "accepted",
-      "sha256": "4d1fe1911d9da0a55562211c8c307a71f992c5b10168fc744471f91b2464b64c",
-      "lines": 117,
+      "sha256": "5c6b7296ddc53674229eb68065ff204a3b38166624433a0130710629b1b942b3",
+      "lines": 120,
       "heading_matches": true,
       "source_urls": [
         "https://www.palantir.com/docs/foundry/code-repositories/preview-transforms",
+        "https://www.palantir.com/docs/foundry/maintaining-pipelines/define-data-expectations",
         "https://www.palantir.com/docs/foundry/transforms-python/data-expectations-getting-started",
         "https://www.palantir.com/docs/foundry/transforms-python/unit-tests"
       ],
-      "review_evidence": "2026-10-18 qa-engineer review at skills 07222c6, T05 only: page SHA-256 4d1fe1911d9da0a55562211c8c307a71f992c5b10168fc744471f91b2464b64c; root heading and seven component anchors resolve; eight offline topic tests pass. The adapted pytest example and python -B examples/pipelines/fixture_run.py pass. Three recorded Palantir sources support the unit-test, expectation and preview guidance. Live Foundry checks, other topics, journeys and release approval remain unverified."
+      "review_evidence": "2026-12-16 scoped T05 guide review at skills b227e22: page SHA-256 5c6b7296ddc53674229eb68065ff204a3b38166624433a0130710629b1b942b3; canonical source QA 20261216-154545-@qa-engineer and Tech Lead 20261216-154544-@tech-lead, guide QA 20261216-154926-@qa-engineer and Tech Lead 20261216-154847-@tech-lead. Builds and Job timeline result wording supported; no tenant build, current QA fixture approval, full T05 verdict or release approval claimed. Historical 2026-10-18 page review remains in tracker evidence."
     },
     {
       "topic": "T06",

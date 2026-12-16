@@ -98,10 +98,12 @@ affected tests and build; verify the new expectation and output results.
 ## Expected result and checks
 
 Tests assert the exact joined record and intended failure behavior. Repository
-checks reference the tested commit. The build report identifies the evaluated
-expectations, their severity and outcome; its output contents/schema match the
-contract. Preview evidence is labeled sample execution and cannot establish
-passing checks, materialized data or committed production state.
+checks reference the tested commit. In a supported build, failed expectations
+appear in Builds and dataset History. Open the Job timeline's Expectations
+indicator for check results and their breakdown. After a successful build,
+compare the output contents and schema with the contract. Preview evidence is
+labeled sample execution and cannot establish passing checks, materialized
+data or committed production state.
 
 ## Failures and recovery
 
@@ -114,4 +116,5 @@ real compute helper provides no evidence about that transform's logic.
 
 Optional sources: [Python unit tests](https://www.palantir.com/docs/foundry/transforms-python/unit-tests),
 [expectations](https://www.palantir.com/docs/foundry/transforms-python/data-expectations-getting-started),
-[preview behavior](https://www.palantir.com/docs/foundry/code-repositories/preview-transforms).
+[preview behavior](https://www.palantir.com/docs/foundry/code-repositories/preview-transforms),
+[build expectation results](https://www.palantir.com/docs/foundry/maintaining-pipelines/define-data-expectations).
