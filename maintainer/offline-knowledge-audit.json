@@ -1669,8 +1669,8 @@
     },
     {
       "path": "pal-found-dev\\references\\pipelines.md",
-      "sha256": "f5a922b4ad6c7db6aec1a1e375458aaa1c7b8727884053709745b8bef39148a3",
-      "lines": 75,
+      "sha256": "6ab5b666ba2a5ac35f4bb8ac1f93cfbdfc841289275206bc643919ea298b49aa",
+      "lines": 79,
       "review_status": "current link bytes reanchored; independent semantic review pending",
       "owner": "DEV-STORY-062",
       "disposition": "Preserve existing local resource/operation guidance; assess semantic completeness independently.",
@@ -1707,7 +1707,11 @@
             "scope_limit": "Structural checks and public URL triage do not prove semantic completeness."
           }
         }
-      ]
+      ],
+      "metadata_refresh": {
+        "candidate": "46aa9b9d178a93b7250f4eefabcd852a88c4cd12",
+        "scope": "Navigation links for T38-T41 and three existing official URL contexts reanchored at lines 77-79; prior semantic verdict retained."
+      }
     },
     {
       "path": "pal-found-dev\\references\\rest-api.md",
@@ -5885,6 +5889,25 @@
       ]
     },
     {
+      "path": "pal-found-dev\\references\\pipelines\\advanced-python-transforms.md",
+      "sha256": "0909c4db42f03625744f75d4dfe06d5ea98fd9febd1ae05fcd0b66ef81dce956",
+      "lines": 97,
+      "review_status": "inventory added; independent semantic review pending",
+      "owner": "DEV-STORY-095",
+      "disposition": "Current guide bytes and official URL contexts registered; independent semantic and reader review remain pending.",
+      "qa_verdict": "UNCERTAIN",
+      "review_evidence": {
+        "candidate_sha": "46aa9b9d178a93b7250f4eefabcd852a88c4cd12",
+        "page_sha256": "0909c4db42f03625744f75d4dfe06d5ea98fd9febd1ae05fcd0b66ef81dce956",
+        "checks": [
+          "Exact current page SHA-256 and line count",
+          "Owned guide appears in phase-1 navigation"
+        ],
+        "pending": "Independent source, semantic and role-neutral reader review against exact candidate",
+        "scope_limit": "Audit inventory only; no topic, reader or release credit."
+      }
+    },
+    {
       "path": "pal-found-dev\\references\\pipelines\\local-development.md",
       "review_status": "accepted",
       "owner": "DEV-STORY-062",
@@ -5926,6 +5949,25 @@
           }
         }
       ]
+    },
+    {
+      "path": "pal-found-dev\\references\\pipelines\\python-libraries.md",
+      "sha256": "a65c6f1d961e35136df832ec4fb00372afd748d70b55b2e562e3b6cb28458fb5",
+      "lines": 92,
+      "review_status": "inventory added; independent semantic review pending",
+      "owner": "DEV-STORY-094",
+      "disposition": "Current guide bytes and official URL contexts registered; independent semantic and reader review remain pending.",
+      "qa_verdict": "UNCERTAIN",
+      "review_evidence": {
+        "candidate_sha": "46aa9b9d178a93b7250f4eefabcd852a88c4cd12",
+        "page_sha256": "a65c6f1d961e35136df832ec4fb00372afd748d70b55b2e562e3b6cb28458fb5",
+        "checks": [
+          "Exact current page SHA-256 and line count",
+          "Owned guide appears in phase-1 navigation"
+        ],
+        "pending": "Independent source, semantic and role-neutral reader review against exact candidate",
+        "scope_limit": "Audit inventory only; no topic, reader or release credit."
+      }
     },
     {
       "path": "pal-found-dev\\references\\pipelines\\python-transforms.md",
@@ -6057,6 +6099,25 @@
       ]
     },
     {
+      "path": "pal-found-dev\\references\\pipelines\\spark-output-metadata.md",
+      "sha256": "01fc9712b685e4e93ad9e43a58c015f69a8a65f8a30141193cf776039fbb6560",
+      "lines": 59,
+      "review_status": "inventory added; independent semantic review pending",
+      "owner": "DEV-STORY-095",
+      "disposition": "Current guide bytes and official URL contexts registered; independent semantic and reader review remain pending.",
+      "qa_verdict": "UNCERTAIN",
+      "review_evidence": {
+        "candidate_sha": "46aa9b9d178a93b7250f4eefabcd852a88c4cd12",
+        "page_sha256": "01fc9712b685e4e93ad9e43a58c015f69a8a65f8a30141193cf776039fbb6560",
+        "checks": [
+          "Exact current page SHA-256 and line count",
+          "Owned guide appears in phase-1 navigation"
+        ],
+        "pending": "Independent source, semantic and role-neutral reader review against exact candidate",
+        "scope_limit": "Audit inventory only; no topic, reader or release credit."
+      }
+    },
+    {
       "path": "pal-found-dev\\references\\pipelines\\sql.md",
       "review_status": "accepted",
       "owner": "DEV-STORY-062",
@@ -6180,6 +6241,25 @@
           }
         }
       ]
+    },
+    {
+      "path": "pal-found-dev\\references\\pipelines\\virtual-tables.md",
+      "sha256": "a31651575cec28398d614c87bbb061943a71eea53f8a8a3576b43566f3c0da06",
+      "lines": 194,
+      "review_status": "inventory added; independent semantic review pending",
+      "owner": "DEV-STORY-096",
+      "disposition": "Current guide bytes and official URL contexts registered; independent semantic and reader review remain pending.",
+      "qa_verdict": "UNCERTAIN",
+      "review_evidence": {
+        "candidate_sha": "46aa9b9d178a93b7250f4eefabcd852a88c4cd12",
+        "page_sha256": "a31651575cec28398d614c87bbb061943a71eea53f8a8a3576b43566f3c0da06",
+        "checks": [
+          "Exact current page SHA-256 and line count",
+          "Owned guide appears in phase-1 navigation"
+        ],
+        "pending": "Independent source, semantic and role-neutral reader review against exact candidate",
+        "scope_limit": "Audit inventory only; no topic, reader or release credit."
+      }
     },
     {
       "path": "pal-found-dev\\references\\pipelines\\workspaces.md",
@@ -10396,7 +10476,7 @@
   "baseline_commit": "bb26037813cda6dab5f51c03af9a0b08162a5f7e",
   "scope": {
     "skills": 20,
-    "markdown_files": 192,
+    "markdown_files": 196,
     "url_occurrences": 255,
     "cli_operations": 351,
     "markdown_inventory": "All Markdown in the 20 distributed skills except generated pal-found-dev/references/rest pages."
@@ -10413,9 +10493,177 @@
   },
   "current_url_audit": {
     "scanned_utc": "2026-10-16T12:04:51.686487+00:00",
-    "source_tree_sha256": "230534300644ef83548b6f9a38cf8981cd017f37a324863bb4e0300bba576c5b",
+    "source_tree_sha256": "775bbce44622f7617c85e25ce997b86a216a3e9cbbe79ad940c5bbe3547fcfa6",
     "scan_scope": "HTTP URLs in unfenced Markdown prose across every distributed skill; includes external documentation and illustrative endpoints",
     "occurrences": [
+      {
+        "path": "pal-found-dev/references/pipelines/advanced-python-transforms.md",
+        "line": 95,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/advanced-compute/",
+        "context": "- [Advanced single-node compute options](https://www.palantir.com/docs/foundry/transforms-python/advanced-compute/)",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Compute choice, DataFusion and GPU constraints are local in sections 5–39.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "f62f5ab580bf42ede0c0c57cb57c3d033bba04e3e194abcb32adfedaf50953a6",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/advanced-python-transforms.md",
+        "line": 96,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/bring-container/",
+        "context": "- [Bring your own container workflows](https://www.palantir.com/docs/foundry/transforms-python/bring-container/)",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Image, permission, with_container and build limits are local in sections 41–60.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "124b3515d2eb1dde52b981b01aaa075717c0c2bd914f5673b46f8a4e27b37a36",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/advanced-python-transforms.md",
+        "line": 97,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/file-processing/",
+        "context": "- [File processing workflows](https://www.palantir.com/docs/foundry/transforms-python/file-processing/)",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Filesystem input, empty and malformed file handling are local in sections 62–91.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "5ba05058d5ae163675db832bb9e58000c1647f020c43bbe1892906e9ae1b07e9",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/python-libraries.md",
+        "line": 91,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/use-python-libraries/",
+        "context": "Optional source provenance: [discover and use Python libraries](https://www.palantir.com/docs/foundry/transforms-python/use-python-libraries/),",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Dependency selection and recovery are local in sections 27–52.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "b0e72494fb778f3b13ab080ab00ecd4eee9b07172fbd5830caaabf5326fc7f08",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/python-libraries.md",
+        "line": 92,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/share-python-libraries/",
+        "context": "[share Python libraries](https://www.palantir.com/docs/foundry/transforms-python/share-python-libraries/).",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Producer tag, checks, access and consumer steps are local in sections 54–80.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "8881ad38cf76eb228a19a5e9fe543fbddc68d57ad43d5dccb4607a367e9e7927",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/spark-output-metadata.md",
+        "line": 59,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python-spark/output-column-metadata/",
+        "context": "[Spark output column metadata](https://www.palantir.com/docs/foundry/transforms-python-spark/output-column-metadata/). The requested `transforms-python/output-column-metadata/` URL redirects to this Spark page; record both URLs when checking source provenance.",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Spark write_dataframe fields, limits and recovery are local in sections 5–55.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "f6bc2eefea89f9f55bc34d391c2a7c7f5a484a0a68bbd07b2d031c8133a493c0",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/virtual-tables.md",
+        "line": 189,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/tables-overview/",
+        "context": "[overview](https://www.palantir.com/docs/foundry/transforms-python/tables-overview/),",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Overview and prerequisites are local in sections 5–44.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "a387cacec50a0cab051ac3ff2695c9a42314b368bfa35a3bfc721f466135a03b",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/virtual-tables.md",
+        "line": 190,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/tables-api/",
+        "context": "[API](https://www.palantir.com/docs/foundry/transforms-python/tables-api/),",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "TableInput and TableOutput examples and registration guidance are local in sections 25–73.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "09b3fb26a2d5bd0ebe00a2912e99f367063c4e137312cd76e9bc23618d9fdc0e",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/virtual-tables.md",
+        "line": 191,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/tables-compute-pushdown/",
+        "context": "[pushdown](https://www.palantir.com/docs/foundry/transforms-python/tables-compute-pushdown/),",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Same-source pushdown rule and unsupported combinations are local in sections 5–24,177–187.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "09d0b57414ad237ecbaf24f7a35131a520f26c04a7a7476a953df556c697c5f9",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/virtual-tables.md",
+        "line": 192,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/tables-bigquery/",
+        "context": "[BigQuery](https://www.palantir.com/docs/foundry/transforms-python/tables-bigquery/),",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "BigQuery Ibis example and checks are local in sections 75–101.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "c806f56dc34626d0ef49bccf1d6ee093382bb21210bd0a4b54da0699f54fef50",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/virtual-tables.md",
+        "line": 193,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/tables-databricks/",
+        "context": "[Databricks](https://www.palantir.com/docs/foundry/transforms-python/tables-databricks/),",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Databricks Connect example and runtime limits are local in sections 103–137.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "b8eb801bdc371f342a43c5615224f3767f06fd32b5441a8997cabc68f667acc9",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/virtual-tables.md",
+        "line": 194,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/tables-snowflake/",
+        "context": "and [Snowflake](https://www.palantir.com/docs/foundry/transforms-python/tables-snowflake/).",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Snowflake example, warehouse and grants checks are local in sections 139–175.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "c6d69f6cc10a7d07aa132723d0e15d73cbcfd220f214eb69ab2857ce5f0448",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+      },
       {
         "path": "pal-found/references/01-platform-concepts.md",
         "line": 22,
@@ -12279,7 +12527,7 @@
       },
       {
         "path": "pal-found-dev/references/pipelines.md",
-        "line": 73,
+        "line": 77,
         "url": "https://www.palantir.com/docs/foundry/building-pipelines/pipeline-types",
         "context": "Optional provenance: [pipeline types](https://www.palantir.com/docs/foundry/building-pipelines/pipeline-types),",
         "skill": "pal-found-dev",
@@ -12291,7 +12539,7 @@
       },
       {
         "path": "pal-found-dev/references/pipelines.md",
-        "line": 74,
+        "line": 78,
         "url": "https://www.palantir.com/docs/foundry/pipeline-builder/core-concepts",
         "context": "[Pipeline Builder concepts](https://www.palantir.com/docs/foundry/pipeline-builder/core-concepts),",
         "skill": "pal-found-dev",
@@ -12303,7 +12551,7 @@
       },
       {
         "path": "pal-found-dev/references/pipelines.md",
-        "line": 75,
+        "line": 79,
         "url": "https://www.palantir.com/docs/foundry/building-pipelines/considerations-pb-cr",
         "context": "[tool comparison](https://www.palantir.com/docs/foundry/building-pipelines/considerations-pb-cr).",
         "skill": "pal-found-dev",
@@ -12929,7 +13177,7 @@
     "disposition_counts": {
       "documented_service_endpoint": 1,
       "illustrative_address": 7,
-      "optional_provenance_local_page": 195
+      "optional_provenance_local_page": 207
     },
     "skill_counts": {
       "pal-found": 4,
@@ -12940,7 +13188,7 @@
       "pal-found-connectivity": 5,
       "pal-found-data-health": 5,
       "pal-found-datasets": 8,
-      "pal-found-dev": 137,
+      "pal-found-dev": 149,
       "pal-found-filesystem": 6,
       "pal-found-functions": 2,
       "pal-found-language-models": 2,
@@ -12953,17 +13201,17 @@
       "pal-found-third-party-applications": 1,
       "pal-found-widgets": 3
     },
-    "independent_acceptance": "pending current-candidate QA/Architect readback; no topic, reader or release credit",
+    "independent_acceptance": "pending current-candidate QA/Architect readback and separate semantic review; no topic, reader or release credit",
     "source_tree_hash_method": "SHA-256 of sorted POSIX path:raw-file-SHA-256 lines with final LF across all pal-found Markdown files",
-    "previous_source_tree_sha256": "b7f0aa3e61e3ca60da9508ce3b41ab24f893d462a8e9851977219573c2a3754f",
+    "previous_source_tree_sha256": "230534300644ef83548b6f9a38cf8981cd017f37a324863bb4e0300bba576c5b",
     "preexisting_unregistered_generated_rest_urls": 14,
-    "candidate_commit": "ec9b0920a5ac7ab903c14e583ff7bfe502fc9e32",
-    "reanchored_utc": "2026-12-16T13:40:05.314605+00:00",
-    "reanchor_scope": "Pipeline overview SHA-256 and line 73 optional URL; testing guide SHA-256 and line 120 optional source URL. Historical rows and dispositions retained."
+    "candidate_commit": "46aa9b9d178a93b7250f4eefabcd852a88c4cd12",
+    "reanchored_utc": "2026-12-20T10:45:24.859676+00:00",
+    "reanchor_scope": "Four phase-1 pipeline guide inventories and 12 official URL contexts with bounded QA URL triage; pipelines.md current hash and three retained URLs reanchored to lines 77-79. Other dispositions unchanged."
   },
   "independent_reviewer": "qa-engineer",
   "independent_review_counts": {
     "PASS": 129,
-    "UNCERTAIN": 63
+    "UNCERTAIN": 67
   }
 }
