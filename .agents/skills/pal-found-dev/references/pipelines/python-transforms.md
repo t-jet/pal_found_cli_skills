@@ -47,6 +47,30 @@ also requires administrator enablement and input download permissions.
    and follow [release](releases.md). Decide incremental behavior separately
    using [transactions](transactions.md).
 
+## Diagnose preview and build failures
+
+Keep the failing run, branch, transform, engine and input snapshot together.
+Read a Python traceback from its final exception upward to the first relevant
+source line. Confirm the exception message and resolved input before changing
+the transform. Use the debugger in the prepared VS Code or Code Repositories
+environment to pause execution and inspect variables or DataFrames when a
+preview can reproduce the failure. A local fixture can test business logic,
+but it cannot reproduce a tenant build on its own.
+
+| Observation | Next check | Evidence to keep |
+| --- | --- | --- |
+| Preview raises a Python exception | Read traceback and inspect the failing line and input in a debugger. | Exception type/message, source line, selected input and branch. |
+| Preview succeeds, build fails | Open the failed build job and its logs. Compare build input context, dependencies, permissions and engine with preview. | Job status, failing stage, log excerpt and resolved build inputs. |
+| Build is slow or runs out of memory | Open the job's Telemetry > Metrics view and inspect CPU and memory against allocated resources. | Job identity, time interval, CPU/memory pattern and resource limit. |
+
+For single-node transforms, a small `print` can aid diagnosis. Use Python
+`logging` for both single-node and Spark transforms; only `INFO` and higher
+levels are saved. Find logs in VS Code Output or Builds > Actions > View logs.
+Avoid logging credentials, personal data or full input rows. A successful
+preview does not establish a successful build: inspect the build job and
+output checks separately. If the job, logs or selected input are unavailable,
+request that evidence and leave the build diagnosis pending.
+
 ## Worked example
 
 Illustrative small tables:
