@@ -214,3 +214,53 @@ def test_schemaless_two_files_and_malformed(monkeypatch: pytest.MonkeyPatch) -> 
     payloads["b.csv"] = b"\xff"
     with pytest.raises(ValueError, match="b.csv"):
         func(types.SimpleNamespace(filesystem=lambda: fs), result)
+
+
+def test_datafusion_example_writes_filtered_arrow(monkeypatch: pytest.MonkeyPatch) -> None:
+    """The DataFusion path reads input and sends filtered table to output."""
+    events: list[tuple[str, object]] = []
+    module = types.ModuleType("datafusion")
+    functions = types.ModuleType("datafusion.functions")
+
+    class Expr:
+        def __gt__(self, value):
+            return ("gt", value)
+
+    functions.col = lambda name: Expr()
+    module.lit = lambda value: value
+
+    class Table:
+        def filter(self, expression):
+            events.append(("filter", expression))
+            return self
+
+        def to_arrow_table(self):
+            return ["positive-row"]
+
+    class Context:
+        def read_parquet(self, path):
+            events.append(("read", path))
+            return Table()
+
+    module.SessionContext = Context
+    monkeypatch.setitem(sys.modules, "datafusion", module)
+    monkeypatch.setitem(sys.modules, "datafusion.functions", functions)
+    func = example("advanced-python-transforms.md", "filter_rows", monkeypatch)
+    result = types.SimpleNamespace(write_table=lambda value: events.append(("write", value)))
+    func(types.SimpleNamespace(path=lambda: "/prepared/input"), result)
+    assert events[0] == ("read", "/prepared/input")
+    assert events[1] == ("filter", ("gt", 0))
+    assert events[2] == ("write", ["positive-row"])
+
+
+def test_container_example_uses_fixed_checked_command(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Container example invokes a fixed argv without a shell."""
+    calls = []
+    monkeypatch.setattr("subprocess.run", lambda *args, **kwargs: calls.append((args, kwargs)))
+    pandas = types.ModuleType("pandas")
+    pandas.read_csv = lambda path, **_kwargs: path
+    func = example("advanced-python-transforms.md", "compute", monkeypatch, pandas)
+    result = types.SimpleNamespace(write_table=lambda value: calls.append(("write", value)))
+    func(result)
+    assert calls[0] == (((["/opt/tools/make_csv", "/tmp/result.csv"]),), {"check": True})
+    assert calls[1] == ("write", "/tmp/result.csv")
