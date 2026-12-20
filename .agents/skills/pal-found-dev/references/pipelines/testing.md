@@ -29,6 +29,33 @@ execution. Keep recorded platform check results distinct from fixture output.
 
 ## Procedure
 
+Choose the test route from the repository type and language before using a
+runtime command. Code Repositories can discover and run unit tests through an
+integrated helper for most languages and repository types. That helper starts
+the relevant language test workflow; it does not make a Python fixture a Java
+test or turn a preview into a passing check. In the repository, inspect the
+configured test task and its check result for the selected commit. A missing
+test task or unavailable runtime is a setup gap, not a passed test.
+
+For a Java transforms subproject, apply
+`com.palantir.transforms.lang.java-defaults` and place test classes under
+`src/test/java` for Gradle discovery. The plugin supplies JUnit, Mockito and
+AssertJ test dependencies. Use the prepared Java/Gradle environment and its
+configured test task; inspect the CI check's test result and failing class.
+Java transform unit tests cover batch pipelines only. Streaming pipelines and
+interactive Java debugging are outside this test route. A Java Spark test can
+request a managed session with the JUnit5 `SparkSessionExtension`; the older
+JUnit4 `SparkSessionResource` can be a `ClassRule` shared across a class.
+Restore any changed session configuration before another test uses it.
+
+For Python batch tests, keep the configured pytest plugin and `.maestro`
+route below. When a transform depends on a tabular input, store a small input
+fixture and an expected output fixture under `src/test/resources`; compare
+the selected rows and schema, including an empty or rejected case. A passing
+pure-function test establishes that function's result, while a test of the
+decorated transform needs its prepared engine fixture. The repository test
+output and a later build check are separate observations.
+
 Repository pytest checks need the testing plugin in the Python subproject's
 `build.gradle` (library repositories use their root project):
 
