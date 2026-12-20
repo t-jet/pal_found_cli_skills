@@ -34,6 +34,9 @@ declared inputs, outputs and dependencies rather than hidden notebook state.
 | Explore notebook data and publish an output | [Workspace exploration and publication](pipelines/workspaces.md) |
 | Navigate and register a repository pipeline | [Repository lifecycle](pipelines/repositories.md) |
 | Discover, pin and share Python libraries | [Python libraries](pipelines/python-libraries.md) |
+| Choose advanced Python compute, containers and file processing | [Advanced Python transforms](pipelines/advanced-python-transforms.md) |
+| Set Spark output column descriptions | [Spark output metadata](pipelines/spark-output-metadata.md) |
+| Plan Virtual Tables and provider pushdown | [Virtual Tables](pipelines/virtual-tables.md) |
 | Author a typed Python transform and join | [Python transforms](pipelines/python-transforms.md) |
 | Exercise logic, Preview and failing expectations | [Testing and data checks](pipelines/testing.md) |
 | Distinguish local VS Code, hosted tools and real data access | [Local development](pipelines/local-development.md) |
