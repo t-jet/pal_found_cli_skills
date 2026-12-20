@@ -28,9 +28,11 @@ transform or separate the two concerns into different transforms.
    its prepared Libraries configuration. Confirm the library is available in
    the selected repository environment before checks.
 2. Obtain each virtual table RID or Compass path, its source RID, and the
-   output table's external locator. Confirm the source allows the required
-   imports, exports, queries, egress, and writes. Provider credentials and
-   grants must already be configured for the chosen connection.
+   output table's external locator. Import the output source into the Code
+   Repository through its source sidebar before checks. Confirm the source
+   allows the required imports, exports, queries, egress, and writes.
+   Provider credentials and grants must already be configured for the chosen
+   connection.
 3. Pick a stable Compass output registration path. `TableOutput` needs that
    path, source RID, and external locator for a new table. Checks create the
    virtual-table registration. Once it exists, the output table RID can replace
