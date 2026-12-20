@@ -59,6 +59,38 @@ export class Arithmetic {
 }
 ```
 
+### Test a TypeScript v1 Function
+
+The TypeScript v1 Functions template includes a Jest test at
+`functions-typescript/src/__tests__/index.ts`. Add tests under `__tests__` for
+exported class methods. For the `Arithmetic.add` method above, use this test in
+that default file:
+
+```typescript
+import { Arithmetic } from "..";
+
+describe("Arithmetic", () => {
+    const arithmetic = new Arithmetic();
+    test("adds two integers", () => {
+        expect(arithmetic.add(2, 3)).toEqual(5);
+    });
+});
+```
+
+Run the test with the repository's configured Jest runtime. In the Foundry
+editor, **Test** runs all tests and the play button beside a test runs that
+test. Committing also runs tests in **Checks**. These are separate observations:
+record the assertion and local or editor test result before reading the
+commit's Checks result. A passing test does not publish or invoke a Function.
+If Jest is unavailable locally, record the missing runtime and use an approved
+repository test environment; do not report an unrun assertion as passing.
+
+If the assertion fails, compare the input and expected value with the method,
+then inspect the Jest failure before changing code. If a commit Check fails,
+inspect that Check's result and source commit even when an earlier editor test
+passed. This test layout applies to TypeScript v1; TypeScript v2 and Python use
+their own repository templates and test setup.
+
 TypeScript v2, `typescript-functions/src/functions/add.ts`:
 
 ```typescript
@@ -103,6 +135,7 @@ supported staged-write feature and its availability, not ordinary object mutatio
 | Consumer changed after release | Inspect its version range; select the approved version and retest. |
 
 Optional source attribution: [v1 syntax](https://www.palantir.com/docs/foundry/functions/typescript-v1-getting-started),
+[TypeScript v1 unit tests](https://www.palantir.com/docs/foundry/functions/unit-test-getting-started),
 [v2 lifecycle](https://www.palantir.com/docs/foundry/functions/typescript-v2-getting-started),
 [Python lifecycle](https://www.palantir.com/docs/foundry/functions/python-getting-started),
 [runtime capabilities](https://www.palantir.com/docs/foundry/functions/language-feature-support),

@@ -1,0 +1,27 @@
+{
+  "J4": "The prepared ontology has Customer c7/customerName Mira and c8/customerName Noor. Orders r1/c7/1500, r2/c7/1700, r3/c8/900, r4/c7/null use fields orderId, customerId, totalCents. Keys are strings. Order.customer is a single link. Rename Customer c7 title to Lina without changing its ID. Also assess duplicate r2 and integer orderId 8. Interface NamedEntity requires name:string and optionally region:string. Customer maps customerName to name; Supplier s7/vendorName Vega/vendorArea East maps vendorName to name and vendorArea to region. Assess a missing name mapping and integer vendorCode mapped to required name. Permitted reader sees all rows; restricted reader sees c7 and Orders r1,r2,r4, but cannot see c8 or r3. For each reader, report selected IDs, customer counts and null handling for totalCents >= 800 and >= 1600; traverse r1.customer. Explain whether an empty selection proves no source rows. Query uses an ordered page size 2, caller budget maximum 2 pages and link breadth 3. Recorded permitted selection >=800 returned first page [r1,r2] with next token, second page [r3] with no next token. A separate query has next token after page two; state whether complete and next action. A separate request times out before a response; classify observation and safe retry. These are synthetic records and caller budgets, not platform limits.",
+  "J5": "Ticket z9 has status Open, priority P1. Action changePriority accepts P0/P1/P2, requires Open status and dispatcher group. Derive outcomes for P2 by dispatcher, P7 by dispatcher, P2 on Closed z9, and P2 with empty group; state whether local validation alone changes priority. Shipment n1 EAST/READY and n2 EAST/CLOSED are visible to EAST dispatcher with cost hidden; n3 WEST/READY is absent. Dispatch requires READY and all Action permissions; do not assume grants beyond stated visibility. Derive permitted and denied results plus unchanged state. Explain configuration permissions versus object/property/Action permissions and legacy versus project-managed controls. Identify TypeScript v1, TypeScript v2 and Python Function registration, typed add(4,7) and add(-3,7), runtime/feature availability, source commit, preview, release version, consumer selection, edit construction, persisted Action edit and acting identity. A Test run includes a Function and writeback webhook with acknowledged external-call prompt. Distinguish unapplied Ontology edits, skipped post-apply effects and calls that may still run. For unknown edit/no observed webhook and confirmed edit/failed webhook, choose evidence and recovery. State local, authorized-enrollment and administrator prerequisites. Do not claim a tenant operation occurred.",
+  "candidate_commit": "55926d6c752c3b69b7481946ca518991347f6028",
+  "case_source": "TESTCASE-066 comment 20261130-123714-@qa-engineer",
+  "reader_outputs": [
+    "For each topic below, answer separately under its topic ID. Use only its staged owning guide and the J4/J5 inputs; cite exact relative path and heading.",
+    "For each topic, give purpose and lifecycle; local, enrollment and owner prerequisites; ordered procedure with input meaning; applied J4/J5 example; observable checks; and at least one adverse state with safe recovery. State limits and distinguish local fixture from tenant outcome.",
+    "T11 modeling.md; T12 interfaces.md; T13 queries.md; T14 actions.md; T15 functions.md; T16 security.md.",
+    "Give J4 and J5 decisions with exact selected IDs, counts, accepted/denied outcomes, partial/unknown states and safe next actions where the input asks.",
+    "List exact consulted relative paths and headings. Label fixture results source-declared unless you actually execute them with observed controls. Do not claim a tenant operation.",
+    "Write one JSON file at output_path with own agent identity, UTC start/end, candidate, packet and inventory SHA-256 values. QA will compute the answer-file SHA-256 after completion."
+  ],
+  "schema": "feature015-testexec066-reader-v3",
+  "skill_tree_oid": "08b6c1fc2dffd2dadc42ca4c3d1856b4074a06df",
+  "source_packet_sha256": "c4339b0cef0e695abfff07dd29eeb78bf1f4e7563d93d5c829bd3538b0c162ec",
+  "stage_inventory_sha256": "1a3b2637197740eb143d16a9700140d3f1d51779637a9501256c6a0d084dfc83",
+  "output_path": ".ept/tmp/testexec066_ontology_1201/reader_output/ontology_clean_v3.json",
+  "topic_map": {
+    "T11": "pal-found-dev/references/ontology/modeling.md",
+    "T12": "pal-found-dev/references/ontology/interfaces.md",
+    "T13": "pal-found-dev/references/ontology/queries.md",
+    "T14": "pal-found-dev/references/ontology/actions.md",
+    "T15": "pal-found-dev/references/ontology/functions.md",
+    "T16": "pal-found-dev/references/ontology/security.md"
+  }
+}

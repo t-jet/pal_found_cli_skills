@@ -50,6 +50,35 @@ enabled capabilities block their particular steps and have provisioning owners.
    checks. Commit and perform [tests](testing.md) and [release](releases.md)
    separately through the authorized repository workflow.
 
+### Preview and build diagnostic route
+
+For a failed preview, retain the exact transform, branch, selected inputs and
+traceback. Read the final Python exception and its source line, then use the
+prepared VS Code or Code Repositories debugger to inspect variables or
+DataFrames at the failing point. Check the preview output and schema after a
+change. A local fixture result is separate evidence from tenant preview.
+
+For a failed build after a successful preview, open the failed job in the
+build report. View its logs under Builds > Actions > View logs; VS Code also
+shows logs in Output. Compare the build's resolved inputs, dependencies,
+permissions, compute engine and branch with the preview context. If the job
+reports slow execution or out-of-memory failure, inspect Telemetry > Metrics
+for CPU and memory use over the failed interval. Record the job identity,
+failing stage, relevant log line and metric pattern before choosing a fix.
+The build report can be opened from Dataset Preview, Data Lineage or Builds.
+
+For example, a preview traceback ending in `NameError: name 'Statistics' is
+not defined` points to the named source line and the missing symbol. Inspect
+that frame before editing code. Separately, a preview of the same transform
+may succeed while an authorized build job fails with an out-of-memory error.
+Inspect that job's logs and memory graph, then compare its input volume and
+resource allocation with the preview. Neither observation proves the other
+run succeeded.
+
+If the failed job or its input context is missing, request it from the owner.
+Do not treat a successful preview or local test as proof that the build ran.
+Keep secrets and input records out of diagnostic notes and logs.
+
 ## Worked example
 
 An analyst has the prepared source, interpreter and synthetic tables for
