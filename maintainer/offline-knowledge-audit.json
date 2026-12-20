@@ -5890,8 +5890,8 @@
     },
     {
       "path": "pal-found-dev\\references\\pipelines\\advanced-python-transforms.md",
-      "sha256": "0909c4db42f03625744f75d4dfe06d5ea98fd9febd1ae05fcd0b66ef81dce956",
-      "lines": 97,
+      "sha256": "498da9c6d4b4349ba192b74fd5b6c3dca001e4a21fbe727567ef024ede8e6d89",
+      "lines": 110,
       "review_status": "inventory added; independent semantic review pending",
       "owner": "DEV-STORY-095",
       "disposition": "Current guide bytes and official URL contexts registered; independent semantic and reader review remain pending.",
@@ -5905,6 +5905,11 @@
         ],
         "pending": "Independent source, semantic and role-neutral reader review against exact candidate",
         "scope_limit": "Audit inventory only; no topic, reader or release credit."
+      },
+      "metadata_refresh": {
+        "candidate": "e1eee66",
+        "page_sha256": "498da9c6d4b4349ba192b74fd5b6c3dca001e4a21fbe727567ef024ede8e6d89",
+        "scope": "BUG-SUB-135 source-reviewed raw Parquet example added; three existing footer URL positions reanchored without a new semantic verdict."
       }
     },
     {
@@ -10493,50 +10498,50 @@
   },
   "current_url_audit": {
     "scanned_utc": "2026-10-16T12:04:51.686487+00:00",
-    "source_tree_sha256": "775bbce44622f7617c85e25ce997b86a216a3e9cbbe79ad940c5bbe3547fcfa6",
+    "source_tree_sha256": "58d173d4d711a31b8c0b08003f1029ec0ff52d96cb0552d441cc4e37dc45d543",
     "scan_scope": "HTTP URLs in unfenced Markdown prose across every distributed skill; includes external documentation and illustrative endpoints",
     "occurrences": [
       {
         "path": "pal-found-dev/references/pipelines/advanced-python-transforms.md",
-        "line": 95,
+        "line": 108,
         "url": "https://www.palantir.com/docs/foundry/transforms-python/advanced-compute/",
         "context": "- [Advanced single-node compute options](https://www.palantir.com/docs/foundry/transforms-python/advanced-compute/)",
         "skill": "pal-found-dev",
         "qa_disposition": "optional_provenance_local_page",
         "acceptance_blocking": false,
-        "qa_reason": "Compute choice, DataFusion and GPU constraints are local in sections 5–39.",
+        "qa_reason": "Compute choice, DataFusion, raw Parquet and GPU guidance is local in lines 5–52.",
         "qa_reviewer": "qa-engineer",
         "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
         "source_response_sha256": "f62f5ab580bf42ede0c0c57cb57c3d033bba04e3e194abcb32adfedaf50953a6",
-        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+        "qa_review_comment": "BUG-SUB-135 20261220-125758-@qa-engineer"
       },
       {
         "path": "pal-found-dev/references/pipelines/advanced-python-transforms.md",
-        "line": 96,
+        "line": 109,
         "url": "https://www.palantir.com/docs/foundry/transforms-python/bring-container/",
         "context": "- [Bring your own container workflows](https://www.palantir.com/docs/foundry/transforms-python/bring-container/)",
         "skill": "pal-found-dev",
         "qa_disposition": "optional_provenance_local_page",
         "acceptance_blocking": false,
-        "qa_reason": "Image, permission, with_container and build limits are local in sections 41–60.",
+        "qa_reason": "Image, permission, with_container and build limits are local in lines 54–73.",
         "qa_reviewer": "qa-engineer",
         "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
         "source_response_sha256": "124b3515d2eb1dde52b981b01aaa075717c0c2bd914f5673b46f8a4e27b37a36",
-        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+        "qa_review_comment": "BUG-SUB-135 20261220-125758-@qa-engineer"
       },
       {
         "path": "pal-found-dev/references/pipelines/advanced-python-transforms.md",
-        "line": 97,
+        "line": 110,
         "url": "https://www.palantir.com/docs/foundry/transforms-python/file-processing/",
         "context": "- [File processing workflows](https://www.palantir.com/docs/foundry/transforms-python/file-processing/)",
         "skill": "pal-found-dev",
         "qa_disposition": "optional_provenance_local_page",
         "acceptance_blocking": false,
-        "qa_reason": "Filesystem input, empty and malformed file handling are local in sections 62–91.",
+        "qa_reason": "Filesystem input, empty and malformed file handling are local in lines 75–104.",
         "qa_reviewer": "qa-engineer",
         "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
         "source_response_sha256": "5ba05058d5ae163675db832bb9e58000c1647f020c43bbe1892906e9ae1b07e9",
-        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+        "qa_review_comment": "BUG-SUB-135 20261220-125758-@qa-engineer"
       },
       {
         "path": "pal-found-dev/references/pipelines/python-libraries.md",
@@ -13201,13 +13206,13 @@
       "pal-found-third-party-applications": 1,
       "pal-found-widgets": 3
     },
-    "independent_acceptance": "pending current-candidate QA/Architect readback and separate semantic review; no topic, reader or release credit",
+    "independent_acceptance": "pending exact successor QA/technical readback and separate N03-A reader retest; no topic, tenant or release credit",
     "source_tree_hash_method": "SHA-256 of sorted POSIX path:raw-file-SHA-256 lines with final LF across all pal-found Markdown files",
-    "previous_source_tree_sha256": "230534300644ef83548b6f9a38cf8981cd017f37a324863bb4e0300bba576c5b",
+    "previous_source_tree_sha256": "775bbce44622f7617c85e25ce997b86a216a3e9cbbe79ad940c5bbe3547fcfa6",
     "preexisting_unregistered_generated_rest_urls": 14,
-    "candidate_commit": "46aa9b9d178a93b7250f4eefabcd852a88c4cd12",
-    "reanchored_utc": "2026-12-20T10:45:24.859676+00:00",
-    "reanchor_scope": "Four phase-1 pipeline guide inventories and 12 official URL contexts with bounded QA URL triage; pipelines.md current hash and three retained URLs reanchored to lines 77-79. Other dispositions unchanged."
+    "candidate_commit": "e1eee66",
+    "reanchored_utc": "2026-12-20T10:58:18.824364+00:00",
+    "reanchor_scope": "BUG-SUB-135 T39 page hash and line count plus three unchanged QA-reviewed URL contexts moved from 95-97 to 108-110; all other audit rows retained."
   },
   "independent_reviewer": "qa-engineer",
   "independent_review_counts": {
