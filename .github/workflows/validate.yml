@@ -2,7 +2,7 @@ name: Validate skills
 
 on:
   push:
-    branches: [main, feature015/release-production-068, feature015/release-compute-065, feature015/release-ontology-064, feature015/release-pipeline-062]
+    branches: [main, feature015/release-production-068, feature015/release-compute-065, feature015/release-ontology-064, feature015/release-pipeline-062, feature015/release-phase1-094-096]
   pull_request:
     branches: [main]
 
