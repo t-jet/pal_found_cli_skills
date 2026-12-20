@@ -253,6 +253,28 @@ def test_datafusion_example_writes_filtered_arrow(monkeypatch: pytest.MonkeyPatc
     assert events[2] == ("write", ["positive-row"])
 
 
+def test_datafusion_raw_parquet_uses_output_property(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Raw route writes Parquet below the property value, then commits that folder."""
+    content = (ROOT / "advanced-python-transforms.md").read_text(encoding="utf-8")
+    source = next(
+        block for block in re.findall(r"```python\n(.*?)\n```", content, flags=re.DOTALL)
+        if "folder = Path(result.path_for_write_table)" in block
+    )
+    events = []
+    parquet = types.ModuleType("pyarrow.parquet")
+    parquet.write_table = lambda table, path: events.append(("parquet", table, path))
+    monkeypatch.setitem(sys.modules, "pyarrow", types.ModuleType("pyarrow"))
+    monkeypatch.setitem(sys.modules, "pyarrow.parquet", parquet)
+    filtered = types.SimpleNamespace(to_arrow_table=lambda: ["positive-row"])
+    result = types.SimpleNamespace(
+        path_for_write_table="/prepared/output",
+        write_table=lambda path: events.append(("write", path)),
+    )
+    exec(compile(source, "advanced-python-transforms.md", "exec"), {"filtered": filtered, "result": result})
+    assert events[0] == ("parquet", ["positive-row"], Path("/prepared/output/part-000.parquet"))
+    assert events[1] == ("write", "/prepared/output")
+
+
 def test_container_example_uses_fixed_checked_command(monkeypatch: pytest.MonkeyPatch) -> None:
     """Container example invokes a fixed argv without a shell."""
     calls = []

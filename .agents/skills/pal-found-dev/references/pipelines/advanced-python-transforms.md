@@ -36,6 +36,19 @@ def filter_rows(source, result):
 
 Replace example paths with authorized datasets. Check output schema and a bounded positive-row fixture before a build. DataFusion syntax and available methods depend on the prepared package version; validate the chosen expression against that version.
 
+For the raw Parquet route, use the output object's `path_for_write_table` **property**, not a method. The property is the designated folder value. Write Parquet there and pass that folder value to `write_table`. In the same transform, replace the final Arrow-table write above with:
+
+```python
+from pathlib import Path
+import pyarrow.parquet as pq
+
+folder = Path(result.path_for_write_table)
+pq.write_table(filtered.to_arrow_table(), folder / "part-000.parquet")
+result.write_table(result.path_for_write_table)
+```
+
+Here `result` is the output parameter bound by `Output(...)`; changing its local name does not change the property. The prepared runtime supplies the folder. Check the Parquet schema and bounded rows before a build, and confirm the authorized build actually writes the output. A scratch folder or CSV cannot substitute for this raw-file route.
+
 For cuDF, request a supported GPU with `@transform.using(...).with_resources(gpu_type="NVIDIA_T4", memory_gb=32)`, declare the matching `cudf` dependency in the prepared runtime and import it inside the compute function. Convert a bounded pandas input with `cudf.from_pandas(...)`, then convert the result to a supported table format for `write_table`. For Polars GPU, declare `cudf-polars` in `conda_recipe/meta.yaml` run requirements and collect a bounded lazy query with `pl.GPUEngine()`. Confirm the enrollment has the GPU and its queue before selecting either path. CPU fallback must use a separate tested route; dropping the resource request alone does not make cuDF run on CPU.
 
 ## Bring a container
