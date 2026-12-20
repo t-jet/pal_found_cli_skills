@@ -36,6 +36,14 @@ plan access; real resource operations and effective access need enrollment check
 5. Record resource ownership and access requests. Users lacking access can select Request
    access/Request additional access and specify the approved role/group with justification.
 
+For a Data Connection plugin or JDBC driver, choose the project layout before granting
+access. A single plugin/driver Project per Organization suits one group managing all agents:
+Agent Managers then see the shared assets. Choose it only when equal access across those
+managers is acceptable. For separate access to sensitive plugin or driver types, put each
+type in its own Project and grant the relevant agent owners access to each required Project.
+Check the actual project role and mandatory controls in either layout. This is a planning
+decision; uploading or attaching an asset still needs authorized Foundry access.
+
 ## Worked example
 
 Illustrative split: Raw Logistics holds sensitive orders; Dispatch Analytics holds its
@@ -48,6 +56,12 @@ role does not grant raw-project Viewer. Conversely an inherited mandatory markin
 still deny totals despite its Viewer grant. Confirm whether the approved aggregation
 may retain or alter controls through the organization's authorized security workflow.
 Do not remove controls merely to make a preview pass.
+
+For an illustrative JDBC driver shared by one agent team, select the common Project only
+after checking every Agent Manager may see it. If two teams need different driver access,
+select separate Projects by driver type and check each agent owner's Project grant. Then
+use the [plugin and agent role decision](compute-branches.md#plugin-and-agent-role-decision)
+before planning an attachment. This example does not perform an upload or connection.
 
 ## Expected result and checks
 
@@ -66,5 +80,7 @@ folder navigation/moves/references with exact request/result/error models.
 | User can read output but not raw | Compare separate project grants; grant raw access only if authorized. |
 | New folder silently changes access | Inspect inherited controls before moving dependent resources. |
 | Access request pending | Identify project/group/marking approver and retain the existing authorized scope. |
+| Plugin Project layout exposes an asset too widely | Separate sensitive types by Project and recheck each agent owner's required access. |
 
 Optional source attribution: [project roles and references](https://www.palantir.com/docs/foundry/security/projects-and-roles).
+For Data Connection layouts, see [permissions reference](https://www.palantir.com/docs/foundry/data-connection/permissions#plugins-and-jdbc-drivers).

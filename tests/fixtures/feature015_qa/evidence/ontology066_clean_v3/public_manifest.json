@@ -1,0 +1,14 @@
+{
+  "schema": "feature015-ontology066-public-projection-v1",
+  "scope": "historical TESTEXEC-066 packet provenance; no current-pin or deployment acceptance",
+  "source_candidate": "55926d6c752c3b69b7481946ca518991347f6028",
+  "source_skill_tree": "08b6c1fc2dffd2dadc42ca4c3d1856b4074a06df",
+  "public_files": {
+    "public/task/reader_packet.json": "34fa698bde3559a2f840b0c589c3b64c1b189c9869dd18c075d52397997b6044",
+    "public/task/skill_inventory.json": "1a3b2637197740eb143d16a9700140d3f1d51779637a9501256c6a0d084dfc83"
+  },
+  "private_original_archive_manifest_sha256": "22dc0f1a7ee1417b809cae3b7122a62457f1ecfd00816bf7c26e85c22153ff59",
+  "private_archive_state": "local only; controlled durable location pending",
+  "predispatch_review": "TESTEXEC-066/20261201-012313-@tech-lead",
+  "independent_score_review": "TESTEXEC-066/20261201-012901-@tech-lead"
+}

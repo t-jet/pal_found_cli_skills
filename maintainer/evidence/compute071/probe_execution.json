@@ -1,0 +1,12 @@
+{
+  "candidate_commit": "5b308bf6f376ff04768ccd888422d3b7f5d4aaf6",
+  "recorded_utc": "2026-11-30T10:42:33.678833+00:00",
+  "command": "python -B .ept/tmp/compute071_qa_probe.py",
+  "exit_code": 0,
+  "stdout": "C01 PASS: 36; negative/Boolean ValueError; zero platform calls\nC03 PASS: null->master, demo preserved; missing/empty/nonobject ValueError; zero dispatch\nC04 PASS: GET input/master; POST output/demo twice; [8,-4]; 2 ACK; TLS CA; <=5s; 3 closes\nC05 PASS: max_records=1/max_bytes=4 ValueError before POST; elapsed budget TimeoutError before request\nC06 PASS: second POST TimeoutError visible; first write ACK only; retry decision requires inspection\nNETWORK PASS: socket.connect and requests.Session.request denied throughout\n",
+  "stderr": "D:\\app\\Python\\Lib\\site-packages\\requests\\__init__.py:113: RequestsDependencyWarning: urllib3 (2.3.0) or chardet (7.4.0.post2)/charset_normalizer (3.4.1) doesn't match a supported version!\n  warnings.warn(\n",
+  "probe_original_sha256": "32802932e63114beeb659edbd526f4a0ce037bf5566b0436a23b43c3e0c7e887",
+  "probe_published_sha256": "32802932e63114beeb659edbd526f4a0ce037bf5566b0436a23b43c3e0c7e887",
+  "reader_comment_id": "20261130-123751-@qa-engineer",
+  "review_comment_id": "20261130-124055-@tech-lead"
+}
