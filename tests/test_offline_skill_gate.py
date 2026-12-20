@@ -27,6 +27,8 @@ FORBIDDEN_DISTRIBUTION_PROSE = (
     r"(?m)^\s*(?:[`$>]\s*)?(?:(?:python(?:3)?\s+-m\s+)?pip(?:3)?|pipx|conda|mamba|micromamba|uv(?:\s+(?:pip|tool))?|poetry|pdm|npm|pnpm|yarn)\s+(?:install|add)\b",
     r"\b(?:copy|clone|sync|move|cp|rsync|robocopy|xcopy)\b[^\n]{0,120}(?:\.agents[/\\]skills|SKILL\.md|pal_found_cli_skills|skills?\s+(?:folder|directory|bundle)|bundle\s+(?:folder|directory))\b",
 )
+T38_DEPENDENCY_CLAUSE = "`meta.yaml`, but Task Runner does not install it."
+T38_GUIDE = SKILLS / "pal-found-dev/references/pipelines/python-libraries.md"
 
 # Frozen per-operation registers (grooming comments 20261003-1747xx-1749xx).
 # Map namespace skill name to the set of canonical operation keys it owns.
@@ -287,10 +289,29 @@ def test_leaf_files_respect_300_line_limit() -> None:
 def test_distributed_skills_exclude_install_and_copy_prose() -> None:
     for skill in SKILLS.rglob("*.md"):
         text = skill.read_text(encoding="utf-8")
+        if skill == T38_GUIDE:
+            assert text.count(T38_DEPENDENCY_CLAUSE) == 1
+            text = text.replace(T38_DEPENDENCY_CLAUSE, "", 1)
         for pattern in FORBIDDEN_DISTRIBUTION_PROSE:
             assert not re.search(pattern, text, re.IGNORECASE), (
                 f"{skill} contains distribution prose matching {pattern}"
             )
+
+
+def test_distribution_exception_preserves_baseline_forbidden_examples() -> None:
+    assert any(
+        re.search(pattern, T38_DEPENDENCY_CLAUSE, re.IGNORECASE)
+        for pattern in FORBIDDEN_DISTRIBUTION_PROSE
+    )
+    for text in (
+        "Install the skill bundle.",
+        "pip install pal_found_cli_skills",
+        "Copy .agents/skills/pal-found-dev into the agent workspace.",
+    ):
+        assert any(
+            re.search(pattern, text, re.IGNORECASE)
+            for pattern in FORBIDDEN_DISTRIBUTION_PROSE
+        ), text
 
 
 def test_relative_links_resolve_within_skill_folder() -> None:
