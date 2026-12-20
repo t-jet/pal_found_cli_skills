@@ -37,6 +37,19 @@ branch sharing/protection; real execution/permission checks require enrollment.
 5. Test the resource in the chosen branch context, then satisfy proposal checks/approvals.
    After delivery verify production resource effects under production execution identity.
 
+### Plugin and agent role decision
+
+For the [selected plugin/driver Project layout](platform.md#procedure), first check the
+acting user's effective Project/resource role, organizations and markings. Plugin/driver
+Viewer permits viewing and downloading that asset. Adding a plugin to an agent also
+requires Editor on the target agent; plugin Viewer alone is insufficient. Plugin/driver
+Editor inherits Viewer and can delete the asset only while no agent uses it. Owner inherits
+Editor. Check custom roles because default role names may not describe effective grants.
+If plugin Viewer or agent Editor is absent, stop and request the missing approved grant.
+If deletion is requested while assigned, stop and have an authorized owner reconcile agent
+assignments before retrying. An offline plan cannot establish actual enrollment, attach
+the plugin, connect through JDBC or prove permissions in a tenant.
+
 ## Worked example
 
 Illustrative module reads incoming/demo and writes outgoing/demo. Developer can read both,
@@ -66,7 +79,11 @@ correct configuration before executing. An unknown write requires reconciliation
 | Branch Owner cannot edit resource | Request approved resource edit rights separately. |
 | Proposal cannot merge | Resolve conflicts, required reviews and Do not merge control. |
 | Job writes wrong branch | Stop processing; reconcile effects and correct configured binding before restarting. |
+| Plugin visible but agent attachment denied | Check Editor on the target agent; plugin Viewer alone permits only view/download. |
+| Plugin deletion denied while assigned | Reconcile agent assignments through an authorized owner before deleting. |
+| Plugin or agent enrollment unavailable | Record required project, role, organization and marking checks; do not claim a live attachment or connection. |
 
 Optional source attribution: [Compute execution identity](https://www.palantir.com/docs/foundry/compute-modules/execution-modes),
 [Sources](https://www.palantir.com/docs/foundry/compute-modules/sources),
 [global branch roles](https://www.palantir.com/docs/foundry/global-branching/branch-security).
+For plugin and JDBC roles, see [Data Connection permissions](https://www.palantir.com/docs/foundry/data-connection/permissions#plugins-and-jdbc-drivers).
