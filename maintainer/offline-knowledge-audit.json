@@ -5501,33 +5501,23 @@
       "path": "pal-found-dev\\references\\ontology\\functions.md",
       "review_status": "accepted",
       "owner": "DEV-STORY-064",
-      "disposition": "T15 whole-page guidance independently reviewed at current hash.",
-      "sha256": "cfba370bb9d14be11483c49302bd34a7733be7a1f50ea9a65afadaf37897052c",
-      "lines": 109,
+      "disposition": "Independent whole-page source/local QA accepted at exact current bytes; reader, tenant, and feature-wide release checks remain separate.",
+      "sha256": "c6ff0f48520d1bc880ca5a35b487a0adeaea4472d470cb48d9aefa901417ca5e",
+      "lines": 142,
       "qa_verdict": "PASS",
       "review_evidence": {
         "reviewer": "qa-engineer",
-        "reviewer_agent": "/root/feature015_topic_t01_review",
-        "candidate": {
-          "integration_head_at_review": "336b031",
-          "corrected_isolated_head": "0bbf1c79be3a98bc94a4989768c5af869d71019e",
-          "correction_commits": [
-            "f77faa43790ca1e756a2fdc4f57a543e2ceed3de",
-            "0bbf1c79be3a98bc94a4989768c5af869d71019e"
-          ],
-          "note": "T14 and T18 PASS applies to corrected isolated page content; registered source/audit hashes must be synchronized after integration."
-        },
-        "page_sha256": "cfba370bb9d14be11483c49302bd34a7733be7a1f50ea9a65afadaf37897052c",
+        "candidate_sha": "4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21",
+        "page_sha256": "c6ff0f48520d1bc880ca5a35b487a0adeaea4472d470cb48d9aefa901417ca5e",
         "checks": [
-          "Registered root/component anchors and all page local links resolve.",
-          "Whole page correctly distinguishes TypeScript v1 class/decorator, TypeScript v2 same-name default export and path identity, Python decorator, source commit, release, consumer version, and edit staging.",
-          "Python fenced example parses with ast.parse; pure example 2+3=5 reviewed; runtime snippets are illustrative, with enrollment execution explicitly required.",
-          "Python edit construction, immutable primary keys, array reassignment and Action application align with official docs."
+          "full page and current SHA reviewed",
+          "new claims compared with transient official source bytes",
+          "unchanged accepted guidance preserved",
+          "local links and synthetic/live limits checked"
         ],
-        "evidence_file": "maintainer/development-topic-review-14-18.json",
-        "scope_limit": [
-          "No executable platform fixture for runtime publication; no live enrollment, TypeScript build, or release performed."
-        ]
+        "qa_review_comment": "FEATURE-015 20261220-142314-@qa-engineer",
+        "metadata_review_comment": "FEATURE-015 20261220-142445-@architect",
+        "scope_limit": "This page only; no reader, tenant, aggregate audit, or release acceptance."
       },
       "review_history": [
         {
@@ -5548,6 +5538,58 @@
             "url_contexts_in_current_audit": 5,
             "pending": "Independent topic and source review against task fixtures",
             "scope_limit": "Structural checks and public URL triage do not prove semantic completeness."
+          }
+        },
+        {
+          "review_status": "accepted",
+          "qa_verdict": "PASS",
+          "disposition": "T15 whole-page guidance independently reviewed at current hash.",
+          "sha256": "cfba370bb9d14be11483c49302bd34a7733be7a1f50ea9a65afadaf37897052c",
+          "lines": 109,
+          "review_evidence": {
+            "reviewer": "qa-engineer",
+            "reviewer_agent": "/root/feature015_topic_t01_review",
+            "candidate": {
+              "integration_head_at_review": "336b031",
+              "corrected_isolated_head": "0bbf1c79be3a98bc94a4989768c5af869d71019e",
+              "correction_commits": [
+                "f77faa43790ca1e756a2fdc4f57a543e2ceed3de",
+                "0bbf1c79be3a98bc94a4989768c5af869d71019e"
+              ],
+              "note": "T14 and T18 PASS applies to corrected isolated page content; registered source/audit hashes must be synchronized after integration."
+            },
+            "page_sha256": "cfba370bb9d14be11483c49302bd34a7733be7a1f50ea9a65afadaf37897052c",
+            "checks": [
+              "Registered root/component anchors and all page local links resolve.",
+              "Whole page correctly distinguishes TypeScript v1 class/decorator, TypeScript v2 same-name default export and path identity, Python decorator, source commit, release, consumer version, and edit staging.",
+              "Python fenced example parses with ast.parse; pure example 2+3=5 reviewed; runtime snippets are illustrative, with enrollment execution explicitly required.",
+              "Python edit construction, immutable primary keys, array reassignment and Action application align with official docs."
+            ],
+            "evidence_file": "maintainer/development-topic-review-14-18.json",
+            "scope_limit": [
+              "No executable platform fixture for runtime publication; no live enrollment, TypeScript build, or release performed."
+            ]
+          }
+        },
+        {
+          "path": "pal-found-dev\\references\\ontology\\functions.md",
+          "review_status": "WORK045 changed page; independent whole-page review pending",
+          "owner": "DEV-STORY-064",
+          "disposition": "Current URL contexts reviewed; topic and reader semantics require separate QA.",
+          "sha256": "c6ff0f48520d1bc880ca5a35b487a0adeaea4472d470cb48d9aefa901417ca5e",
+          "lines": 142,
+          "qa_verdict": "UNCERTAIN",
+          "review_evidence": {
+            "reviewer": "qa-engineer",
+            "candidate_sha": "4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21",
+            "page_sha256": "c6ff0f48520d1bc880ca5a35b487a0adeaea4472d470cb48d9aefa901417ca5e",
+            "checks": [
+              "affected URL/path/line inventory checked",
+              "six new source bodies reviewed transiently",
+              "23 unchanged URL dispositions retained"
+            ],
+            "scope_limit": "URL/source metadata only; independent whole-page, reader, tenant, and release review pending.",
+            "qa_review_comment": "FEATURE-015 20261220-141329-@qa-engineer"
           }
         }
       ]
@@ -5916,23 +5958,23 @@
       "path": "pal-found-dev\\references\\pipelines\\local-development.md",
       "review_status": "accepted",
       "owner": "DEV-STORY-062",
-      "disposition": "T06 local Python development guidance independently reviewed at current page hash.",
-      "sha256": "d21538f18ef0bc339d25aaf1ce74771545e92af05c52873fc411091fa6ee34c6",
-      "lines": 92,
+      "disposition": "Independent whole-page source/local QA accepted at exact current bytes; reader, tenant, and feature-wide release checks remain separate.",
+      "sha256": "110722eb6facef3a1089035f5e6519c986a022b9e4717b4715cbc4ef3b490481",
+      "lines": 121,
       "qa_verdict": "PASS",
       "review_evidence": {
         "reviewer": "qa-engineer",
-        "candidate_sha": "afb8ac303d45deddde2be253fab72692b1d48892",
-        "page_sha256": "d21538f18ef0bc339d25aaf1ce74771545e92af05c52873fc411091fa6ee34c6",
+        "candidate_sha": "4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21",
+        "page_sha256": "110722eb6facef3a1089035f5e6519c986a022b9e4717b4715cbc4ef3b490481",
         "checks": [
-          "full T06 page read",
-          "three Palantir sources compared",
-          "offline pipeline fixture passed",
-          "eight offline topic tests passed",
-          "registered heading and seven component anchors resolve",
-          "three URL contexts have nonblocking triage"
+          "full page and current SHA reviewed",
+          "new claims compared with transient official source bytes",
+          "unchanged accepted guidance preserved",
+          "local links and synthetic/live limits checked"
         ],
-        "scope_limit": "Page/T06 only; live tenant execution, other topics, journeys and release approval remain unverified."
+        "qa_review_comment": "FEATURE-015 20261220-142314-@qa-engineer",
+        "metadata_review_comment": "FEATURE-015 20261220-142445-@architect",
+        "scope_limit": "This page only; no reader, tenant, aggregate audit, or release acceptance."
       },
       "review_history": [
         {
@@ -5951,6 +5993,48 @@
             "url_contexts_in_current_audit": 3,
             "pending": "Independent topic and source review against task fixtures",
             "scope_limit": "Structural checks and public URL triage do not prove semantic completeness."
+          }
+        },
+        {
+          "review_status": "accepted",
+          "qa_verdict": "PASS",
+          "disposition": "T06 local Python development guidance independently reviewed at current page hash.",
+          "sha256": "d21538f18ef0bc339d25aaf1ce74771545e92af05c52873fc411091fa6ee34c6",
+          "lines": 92,
+          "review_evidence": {
+            "reviewer": "qa-engineer",
+            "candidate_sha": "afb8ac303d45deddde2be253fab72692b1d48892",
+            "page_sha256": "d21538f18ef0bc339d25aaf1ce74771545e92af05c52873fc411091fa6ee34c6",
+            "checks": [
+              "full T06 page read",
+              "three Palantir sources compared",
+              "offline pipeline fixture passed",
+              "eight offline topic tests passed",
+              "registered heading and seven component anchors resolve",
+              "three URL contexts have nonblocking triage"
+            ],
+            "scope_limit": "Page/T06 only; live tenant execution, other topics, journeys and release approval remain unverified."
+          }
+        },
+        {
+          "path": "pal-found-dev\\references\\pipelines\\local-development.md",
+          "review_status": "WORK045 changed page; independent whole-page review pending",
+          "owner": "DEV-STORY-062",
+          "disposition": "Current URL contexts reviewed; topic and reader semantics require separate QA.",
+          "sha256": "110722eb6facef3a1089035f5e6519c986a022b9e4717b4715cbc4ef3b490481",
+          "lines": 121,
+          "qa_verdict": "UNCERTAIN",
+          "review_evidence": {
+            "reviewer": "qa-engineer",
+            "candidate_sha": "4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21",
+            "page_sha256": "110722eb6facef3a1089035f5e6519c986a022b9e4717b4715cbc4ef3b490481",
+            "checks": [
+              "affected URL/path/line inventory checked",
+              "six new source bodies reviewed transiently",
+              "23 unchanged URL dispositions retained"
+            ],
+            "scope_limit": "URL/source metadata only; independent whole-page, reader, tenant, and release review pending.",
+            "qa_review_comment": "FEATURE-015 20261220-141329-@qa-engineer"
           }
         }
       ]
@@ -5978,24 +6062,23 @@
       "path": "pal-found-dev\\references\\pipelines\\python-transforms.md",
       "review_status": "accepted",
       "owner": "DEV-STORY-062",
-      "disposition": "T04 Python transform lifecycle and offline fixture independently reviewed at current page hash.",
-      "sha256": "b7a7209b11a18025261caac709e5d932febf4fe53ec1da039dc0d4619179aeff",
-      "lines": 108,
+      "disposition": "Independent whole-page source/local QA accepted at exact current bytes; reader, tenant, and feature-wide release checks remain separate.",
+      "sha256": "d6f625e488b7162ecd1bda4e820ca025bc157abb40732d6ff3a1b044e9ac9b77",
+      "lines": 132,
       "qa_verdict": "PASS",
       "review_evidence": {
         "reviewer": "qa-engineer",
-        "candidate_sha": "68d569c76a2a30bbc33a267ce6395d09435a97c6",
-        "page_sha256": "b7a7209b11a18025261caac709e5d932febf4fe53ec1da039dc0d4619179aeff",
+        "candidate_sha": "4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21",
+        "page_sha256": "d6f625e488b7162ecd1bda4e820ca025bc157abb40732d6ff3a1b044e9ac9b77",
         "checks": [
-          "full T04 page read",
-          "three Palantir sources compared",
-          "offline pipeline fixture executed with joins, invalid rows, incremental equivalence, rename, recompute and replay checks",
-          "four linked Python examples AST-parse",
-          "eight offline topic tests passed",
-          "registered heading and seven component anchors resolve",
-          "three URL contexts have nonblocking triage"
+          "full page and current SHA reviewed",
+          "new claims compared with transient official source bytes",
+          "unchanged accepted guidance preserved",
+          "local links and synthetic/live limits checked"
         ],
-        "scope_limit": "Page/T04 only; no real Foundry build, other topics, journeys, or release approval."
+        "qa_review_comment": "FEATURE-015 20261220-142314-@qa-engineer",
+        "metadata_review_comment": "FEATURE-015 20261220-142445-@architect",
+        "scope_limit": "This page only; no reader, tenant, aggregate audit, or release acceptance."
       },
       "review_history": [
         {
@@ -6014,6 +6097,49 @@
             "url_contexts_in_current_audit": 3,
             "pending": "Independent topic and source review against task fixtures",
             "scope_limit": "Structural checks and public URL triage do not prove semantic completeness."
+          }
+        },
+        {
+          "review_status": "accepted",
+          "qa_verdict": "PASS",
+          "disposition": "T04 Python transform lifecycle and offline fixture independently reviewed at current page hash.",
+          "sha256": "b7a7209b11a18025261caac709e5d932febf4fe53ec1da039dc0d4619179aeff",
+          "lines": 108,
+          "review_evidence": {
+            "reviewer": "qa-engineer",
+            "candidate_sha": "68d569c76a2a30bbc33a267ce6395d09435a97c6",
+            "page_sha256": "b7a7209b11a18025261caac709e5d932febf4fe53ec1da039dc0d4619179aeff",
+            "checks": [
+              "full T04 page read",
+              "three Palantir sources compared",
+              "offline pipeline fixture executed with joins, invalid rows, incremental equivalence, rename, recompute and replay checks",
+              "four linked Python examples AST-parse",
+              "eight offline topic tests passed",
+              "registered heading and seven component anchors resolve",
+              "three URL contexts have nonblocking triage"
+            ],
+            "scope_limit": "Page/T04 only; no real Foundry build, other topics, journeys, or release approval."
+          }
+        },
+        {
+          "path": "pal-found-dev\\references\\pipelines\\python-transforms.md",
+          "review_status": "WORK045 changed page; independent whole-page review pending",
+          "owner": "DEV-STORY-062",
+          "disposition": "Current URL contexts reviewed; topic and reader semantics require separate QA.",
+          "sha256": "d6f625e488b7162ecd1bda4e820ca025bc157abb40732d6ff3a1b044e9ac9b77",
+          "lines": 132,
+          "qa_verdict": "UNCERTAIN",
+          "review_evidence": {
+            "reviewer": "qa-engineer",
+            "candidate_sha": "4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21",
+            "page_sha256": "d6f625e488b7162ecd1bda4e820ca025bc157abb40732d6ff3a1b044e9ac9b77",
+            "checks": [
+              "affected URL/path/line inventory checked",
+              "six new source bodies reviewed transiently",
+              "23 unchanged URL dispositions retained"
+            ],
+            "scope_limit": "URL/source metadata only; independent whole-page, reader, tenant, and release review pending.",
+            "qa_review_comment": "FEATURE-015 20261220-141329-@qa-engineer"
           }
         }
       ]
@@ -6064,23 +6190,23 @@
       "path": "pal-found-dev\\references\\pipelines\\repositories.md",
       "review_status": "accepted",
       "owner": "DEV-STORY-062",
-      "disposition": "T03 repository authoring and review guidance independently reviewed at current page hash.",
-      "sha256": "6d9b389a7d9ea72d59fad21701cde88f604ca837c69dfe56f55d7daede0be64b",
-      "lines": 107,
+      "disposition": "Independent whole-page source/local QA accepted at exact current bytes; reader, tenant, and feature-wide release checks remain separate.",
+      "sha256": "ecd3e40cd65dc5c2daea3b06ddf5e8830c41a1bb4a6b608496256653e0b19e48",
+      "lines": 171,
       "qa_verdict": "PASS",
       "review_evidence": {
         "reviewer": "qa-engineer",
-        "candidate_sha": "c45d44563aa06af234fd7dd68eaad9a8ff6db5f4",
-        "page_sha256": "6d9b389a7d9ea72d59fad21701cde88f604ca837c69dfe56f55d7daede0be64b",
+        "candidate_sha": "4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21",
+        "page_sha256": "ecd3e40cd65dc5c2daea3b06ddf5e8830c41a1bb4a6b608496256653e0b19e48",
         "checks": [
-          "full T03 page read",
-          "four Palantir sources compared",
-          "independent repository-to-release reader trace exercised",
-          "eight offline topic tests passed",
-          "registered heading and seven component anchors resolve",
-          "four external URL contexts have nonblocking triage"
+          "full page and current SHA reviewed",
+          "new claims compared with transient official source bytes",
+          "unchanged accepted guidance preserved",
+          "local links and synthetic/live limits checked"
         ],
-        "scope_limit": "Page/T03 only; no other DEV-STORY-062 topics, live Foundry, journey acceptance, or release approval."
+        "qa_review_comment": "FEATURE-015 20261220-142314-@qa-engineer",
+        "metadata_review_comment": "FEATURE-015 20261220-142445-@architect",
+        "scope_limit": "This page only; no reader, tenant, aggregate audit, or release acceptance."
       },
       "review_history": [
         {
@@ -6099,6 +6225,48 @@
             "url_contexts_in_current_audit": 4,
             "pending": "Independent topic and source review against task fixtures",
             "scope_limit": "Structural checks and public URL triage do not prove semantic completeness."
+          }
+        },
+        {
+          "review_status": "accepted",
+          "qa_verdict": "PASS",
+          "disposition": "T03 repository authoring and review guidance independently reviewed at current page hash.",
+          "sha256": "6d9b389a7d9ea72d59fad21701cde88f604ca837c69dfe56f55d7daede0be64b",
+          "lines": 107,
+          "review_evidence": {
+            "reviewer": "qa-engineer",
+            "candidate_sha": "c45d44563aa06af234fd7dd68eaad9a8ff6db5f4",
+            "page_sha256": "6d9b389a7d9ea72d59fad21701cde88f604ca837c69dfe56f55d7daede0be64b",
+            "checks": [
+              "full T03 page read",
+              "four Palantir sources compared",
+              "independent repository-to-release reader trace exercised",
+              "eight offline topic tests passed",
+              "registered heading and seven component anchors resolve",
+              "four external URL contexts have nonblocking triage"
+            ],
+            "scope_limit": "Page/T03 only; no other DEV-STORY-062 topics, live Foundry, journey acceptance, or release approval."
+          }
+        },
+        {
+          "path": "pal-found-dev\\references\\pipelines\\repositories.md",
+          "review_status": "WORK045 changed page; independent whole-page review pending",
+          "owner": "DEV-STORY-062",
+          "disposition": "Current URL contexts reviewed; topic and reader semantics require separate QA.",
+          "sha256": "ecd3e40cd65dc5c2daea3b06ddf5e8830c41a1bb4a6b608496256653e0b19e48",
+          "lines": 171,
+          "qa_verdict": "UNCERTAIN",
+          "review_evidence": {
+            "reviewer": "qa-engineer",
+            "candidate_sha": "4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21",
+            "page_sha256": "ecd3e40cd65dc5c2daea3b06ddf5e8830c41a1bb4a6b608496256653e0b19e48",
+            "checks": [
+              "affected URL/path/line inventory checked",
+              "six new source bodies reviewed transiently",
+              "23 unchanged URL dispositions retained"
+            ],
+            "scope_limit": "URL/source metadata only; independent whole-page, reader, tenant, and release review pending.",
+            "qa_review_comment": "FEATURE-015 20261220-141329-@qa-engineer"
           }
         }
       ]
@@ -6168,21 +6336,23 @@
       "path": "pal-found-dev\\references\\pipelines\\testing.md",
       "review_status": "accepted",
       "owner": "DEV-STORY-062",
-      "disposition": "T05 testing guide wording and new build-expectation source independently reviewed at current page hash; tenant execution and full topic credit remain pending.",
-      "sha256": "5c6b7296ddc53674229eb68065ff204a3b38166624433a0130710629b1b942b3",
-      "lines": 120,
+      "disposition": "Independent whole-page source/local QA accepted at exact current bytes; reader, tenant, and feature-wide release checks remain separate.",
+      "sha256": "155c3591a3d54f89619acf48c54e1c52224d336b256d9c31434ff6931850af26",
+      "lines": 147,
       "qa_verdict": "PASS",
       "review_evidence": {
         "reviewer": "qa-engineer",
-        "candidate_sha": "b227e222bef8a27a9eebe55582c653c24236973b",
-        "page_sha256": "5c6b7296ddc53674229eb68065ff204a3b38166624433a0130710629b1b942b3",
+        "candidate_sha": "4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21",
+        "page_sha256": "155c3591a3d54f89619acf48c54e1c52224d336b256d9c31434ff6931850af26",
         "checks": [
-          "exact T05 guide source wording and citation independently reviewed: BUG-SUB-131 comments 20261216-154847-@tech-lead and 20261216-154926-@qa-engineer",
-          "canonical official response same-body review: BUG-SUB-131 comments 20261216-154544-@tech-lead and 20261216-154545-@qa-engineer",
-          "offline pipeline fixture passed",
-          "historic seven component anchors and other page content unchanged"
+          "full page and current SHA reviewed",
+          "new claims compared with transient official source bytes",
+          "unchanged accepted guidance preserved",
+          "local links and synthetic/live limits checked"
         ],
-        "scope_limit": "T05 guide/source wording only; current QA topic fixture, live Foundry checks, journeys and release approval remain unverified."
+        "qa_review_comment": "FEATURE-015 20261220-142314-@qa-engineer",
+        "metadata_review_comment": "FEATURE-015 20261220-142445-@architect",
+        "scope_limit": "This page only; no reader, tenant, aggregate audit, or release acceptance."
       },
       "review_history": [
         {
@@ -6201,6 +6371,46 @@
             "url_contexts_in_current_audit": 3,
             "pending": "Independent topic and source review against task fixtures",
             "scope_limit": "Structural checks and public URL triage do not prove semantic completeness."
+          }
+        },
+        {
+          "review_status": "accepted",
+          "qa_verdict": "PASS",
+          "disposition": "T05 testing guide wording and new build-expectation source independently reviewed at current page hash; tenant execution and full topic credit remain pending.",
+          "sha256": "5c6b7296ddc53674229eb68065ff204a3b38166624433a0130710629b1b942b3",
+          "lines": 120,
+          "review_evidence": {
+            "reviewer": "qa-engineer",
+            "candidate_sha": "b227e222bef8a27a9eebe55582c653c24236973b",
+            "page_sha256": "5c6b7296ddc53674229eb68065ff204a3b38166624433a0130710629b1b942b3",
+            "checks": [
+              "exact T05 guide source wording and citation independently reviewed: BUG-SUB-131 comments 20261216-154847-@tech-lead and 20261216-154926-@qa-engineer",
+              "canonical official response same-body review: BUG-SUB-131 comments 20261216-154544-@tech-lead and 20261216-154545-@qa-engineer",
+              "offline pipeline fixture passed",
+              "historic seven component anchors and other page content unchanged"
+            ],
+            "scope_limit": "T05 guide/source wording only; current QA topic fixture, live Foundry checks, journeys and release approval remain unverified."
+          }
+        },
+        {
+          "path": "pal-found-dev\\references\\pipelines\\testing.md",
+          "review_status": "WORK045 changed page; independent whole-page review pending",
+          "owner": "DEV-STORY-062",
+          "disposition": "Current URL contexts reviewed; topic and reader semantics require separate QA.",
+          "sha256": "155c3591a3d54f89619acf48c54e1c52224d336b256d9c31434ff6931850af26",
+          "lines": 147,
+          "qa_verdict": "UNCERTAIN",
+          "review_evidence": {
+            "reviewer": "qa-engineer",
+            "candidate_sha": "4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21",
+            "page_sha256": "155c3591a3d54f89619acf48c54e1c52224d336b256d9c31434ff6931850af26",
+            "checks": [
+              "affected URL/path/line inventory checked",
+              "six new source bodies reviewed transiently",
+              "23 unchanged URL dispositions retained"
+            ],
+            "scope_limit": "URL/source metadata only; independent whole-page, reader, tenant, and release review pending.",
+            "qa_review_comment": "FEATURE-015 20261220-141329-@qa-engineer"
           }
         }
       ]
@@ -6357,23 +6567,23 @@
       "path": "pal-found-dev\\references\\security\\compute-branches.md",
       "review_status": "accepted",
       "owner": "DEV-STORY-066",
-      "disposition": "T33 whole-page guidance independently reviewed at current hash.",
-      "sha256": "dff393c7a4cb504c4e5bd0c66ecf818ea9083f8ccc43c04aa29a6414f9c16ee4",
-      "lines": 72,
+      "disposition": "Independent whole-page source/local QA accepted at exact current bytes; reader, tenant, and feature-wide release checks remain separate.",
+      "sha256": "50f1ce8aa3449e03ccb796fbd479649e8665823bd89f41d87956080650c70e14",
+      "lines": 89,
       "qa_verdict": "PASS",
       "review_evidence": {
         "reviewer": "qa-engineer",
-        "reviewer_agent": "/root/feature015_topics24_28_independent_qa",
-        "candidate": "336b03105e142ba57d65c79da69b64017563b37f",
-        "page_sha256": "dff393c7a4cb504c4e5bd0c66ecf818ea9083f8ccc43c04aa29a6414f9c16ee4",
+        "candidate_sha": "4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21",
+        "page_sha256": "50f1ce8aa3449e03ccb796fbd479649e8665823bd89f41d87956080650c70e14",
         "checks": [
-          "Registered heading, digest and line count match",
-          "All local Markdown targets resolve",
-          "Function service identity, pipeline scoped job token/resource aliases, Source network permission, and separate branch/resource rights match official docs",
-          "python examples/compute/verify_fixture.py exited 0: synthetic compute fixture passed; local requests dependency warning did not affect assertions"
+          "full page and current SHA reviewed",
+          "new claims compared with transient official source bytes",
+          "unchanged accepted guidance preserved",
+          "local links and synthetic/live limits checked"
         ],
-        "evidence_file": "maintainer/development-topic-review-33-36.json",
-        "scope_limit": "Fixture validates local bindings only; no module authentication, network grant, branch proposal or real read/write was tested."
+        "qa_review_comment": "FEATURE-015 20261220-142314-@qa-engineer",
+        "metadata_review_comment": "FEATURE-015 20261220-142445-@architect",
+        "scope_limit": "This page only; no reader, tenant, aggregate audit, or release acceptance."
       },
       "review_history": [
         {
@@ -6395,6 +6605,48 @@
             "pending": "Independent topic and source review against task fixtures",
             "scope_limit": "Structural checks and public URL triage do not prove semantic completeness."
           }
+        },
+        {
+          "review_status": "accepted",
+          "qa_verdict": "PASS",
+          "disposition": "T33 whole-page guidance independently reviewed at current hash.",
+          "sha256": "dff393c7a4cb504c4e5bd0c66ecf818ea9083f8ccc43c04aa29a6414f9c16ee4",
+          "lines": 72,
+          "review_evidence": {
+            "reviewer": "qa-engineer",
+            "reviewer_agent": "/root/feature015_topics24_28_independent_qa",
+            "candidate": "336b03105e142ba57d65c79da69b64017563b37f",
+            "page_sha256": "dff393c7a4cb504c4e5bd0c66ecf818ea9083f8ccc43c04aa29a6414f9c16ee4",
+            "checks": [
+              "Registered heading, digest and line count match",
+              "All local Markdown targets resolve",
+              "Function service identity, pipeline scoped job token/resource aliases, Source network permission, and separate branch/resource rights match official docs",
+              "python examples/compute/verify_fixture.py exited 0: synthetic compute fixture passed; local requests dependency warning did not affect assertions"
+            ],
+            "evidence_file": "maintainer/development-topic-review-33-36.json",
+            "scope_limit": "Fixture validates local bindings only; no module authentication, network grant, branch proposal or real read/write was tested."
+          }
+        },
+        {
+          "path": "pal-found-dev\\references\\security\\compute-branches.md",
+          "review_status": "WORK045 changed page; independent whole-page review pending",
+          "owner": "DEV-STORY-066",
+          "disposition": "Current URL contexts reviewed; topic and reader semantics require separate QA.",
+          "sha256": "50f1ce8aa3449e03ccb796fbd479649e8665823bd89f41d87956080650c70e14",
+          "lines": 89,
+          "qa_verdict": "UNCERTAIN",
+          "review_evidence": {
+            "reviewer": "qa-engineer",
+            "candidate_sha": "4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21",
+            "page_sha256": "50f1ce8aa3449e03ccb796fbd479649e8665823bd89f41d87956080650c70e14",
+            "checks": [
+              "affected URL/path/line inventory checked",
+              "six new source bodies reviewed transiently",
+              "23 unchanged URL dispositions retained"
+            ],
+            "scope_limit": "URL/source metadata only; independent whole-page, reader, tenant, and release review pending.",
+            "qa_review_comment": "FEATURE-015 20261220-141329-@qa-engineer"
+          }
         }
       ]
     },
@@ -6402,23 +6654,23 @@
       "path": "pal-found-dev\\references\\security\\platform.md",
       "review_status": "accepted",
       "owner": "DEV-STORY-066",
-      "disposition": "T31 whole-page guidance independently reviewed at current hash.",
-      "sha256": "68990679bdfb8d29d4582c003699da9f2ca26a33f29f26b56e6c05a8cb84b02b",
-      "lines": 70,
+      "disposition": "Independent whole-page source/local QA accepted at exact current bytes; reader, tenant, and feature-wide release checks remain separate.",
+      "sha256": "061c0730927143fa017407c55a1cdbe78d96461e2e30bf5210d1d6e39163c3ba",
+      "lines": 86,
       "qa_verdict": "PASS",
       "review_evidence": {
         "reviewer": "qa-engineer",
-        "reviewer_agent": "/root/feature015_topics24_28_independent_qa",
-        "candidate": "336b03105e142ba57d65c79da69b64017563b37f",
-        "page_sha256": "68990679bdfb8d29d4582c003699da9f2ca26a33f29f26b56e6c05a8cb84b02b",
+        "candidate_sha": "4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21",
+        "page_sha256": "061c0730927143fa017407c55a1cdbe78d96461e2e30bf5210d1d6e39163c3ba",
         "checks": [
-          "Registered heading, digest and line count match",
-          "All local Markdown link targets resolve",
-          "Space Editor/Owner project creation, source Viewer and destination Editor reference rule, separate upstream access, customizable role operations, and inherited mandatory controls match official docs",
-          "Worked example checks output access separately from raw source and retains controls"
+          "full page and current SHA reviewed",
+          "new claims compared with transient official source bytes",
+          "unchanged accepted guidance preserved",
+          "local links and synthetic/live limits checked"
         ],
-        "evidence_file": "maintainer/development-topic-review-29-32.json",
-        "scope_limit": "No enrollment identity or effective resource access was tested."
+        "qa_review_comment": "FEATURE-015 20261220-142314-@qa-engineer",
+        "metadata_review_comment": "FEATURE-015 20261220-142445-@architect",
+        "scope_limit": "This page only; no reader, tenant, aggregate audit, or release acceptance."
       },
       "review_history": [
         {
@@ -6439,6 +6691,48 @@
             "url_contexts_in_current_audit": 1,
             "pending": "Independent topic and source review against task fixtures",
             "scope_limit": "Structural checks and public URL triage do not prove semantic completeness."
+          }
+        },
+        {
+          "review_status": "accepted",
+          "qa_verdict": "PASS",
+          "disposition": "T31 whole-page guidance independently reviewed at current hash.",
+          "sha256": "68990679bdfb8d29d4582c003699da9f2ca26a33f29f26b56e6c05a8cb84b02b",
+          "lines": 70,
+          "review_evidence": {
+            "reviewer": "qa-engineer",
+            "reviewer_agent": "/root/feature015_topics24_28_independent_qa",
+            "candidate": "336b03105e142ba57d65c79da69b64017563b37f",
+            "page_sha256": "68990679bdfb8d29d4582c003699da9f2ca26a33f29f26b56e6c05a8cb84b02b",
+            "checks": [
+              "Registered heading, digest and line count match",
+              "All local Markdown link targets resolve",
+              "Space Editor/Owner project creation, source Viewer and destination Editor reference rule, separate upstream access, customizable role operations, and inherited mandatory controls match official docs",
+              "Worked example checks output access separately from raw source and retains controls"
+            ],
+            "evidence_file": "maintainer/development-topic-review-29-32.json",
+            "scope_limit": "No enrollment identity or effective resource access was tested."
+          }
+        },
+        {
+          "path": "pal-found-dev\\references\\security\\platform.md",
+          "review_status": "WORK045 changed page; independent whole-page review pending",
+          "owner": "DEV-STORY-066",
+          "disposition": "Current URL contexts reviewed; topic and reader semantics require separate QA.",
+          "sha256": "061c0730927143fa017407c55a1cdbe78d96461e2e30bf5210d1d6e39163c3ba",
+          "lines": 86,
+          "qa_verdict": "UNCERTAIN",
+          "review_evidence": {
+            "reviewer": "qa-engineer",
+            "candidate_sha": "4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21",
+            "page_sha256": "061c0730927143fa017407c55a1cdbe78d96461e2e30bf5210d1d6e39163c3ba",
+            "checks": [
+              "affected URL/path/line inventory checked",
+              "six new source bodies reviewed transiently",
+              "23 unchanged URL dispositions retained"
+            ],
+            "scope_limit": "URL/source metadata only; independent whole-page, reader, tenant, and release review pending.",
+            "qa_review_comment": "FEATURE-015 20261220-141329-@qa-engineer"
           }
         }
       ]
@@ -10498,243 +10792,32 @@
   },
   "current_url_audit": {
     "scanned_utc": "2026-10-16T12:04:51.686487+00:00",
-    "source_tree_sha256": "58d173d4d711a31b8c0b08003f1029ec0ff52d96cb0552d441cc4e37dc45d543",
+    "source_tree_sha256": "4999a677b71d7af1aa49a0d9a9aed52bdb5e8f03fac9397334ddede08205e202",
     "scan_scope": "HTTP URLs in unfenced Markdown prose across every distributed skill; includes external documentation and illustrative endpoints",
     "occurrences": [
       {
-        "path": "pal-found-dev/references/pipelines/advanced-python-transforms.md",
-        "line": 108,
-        "url": "https://www.palantir.com/docs/foundry/transforms-python/advanced-compute/",
-        "context": "- [Advanced single-node compute options](https://www.palantir.com/docs/foundry/transforms-python/advanced-compute/)",
-        "skill": "pal-found-dev",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Compute choice, DataFusion, raw Parquet and GPU guidance is local in lines 5–52.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
-        "source_response_sha256": "f62f5ab580bf42ede0c0c57cb57c3d033bba04e3e194abcb32adfedaf50953a6",
-        "qa_review_comment": "BUG-SUB-135 20261220-125758-@qa-engineer"
-      },
-      {
-        "path": "pal-found-dev/references/pipelines/advanced-python-transforms.md",
-        "line": 109,
-        "url": "https://www.palantir.com/docs/foundry/transforms-python/bring-container/",
-        "context": "- [Bring your own container workflows](https://www.palantir.com/docs/foundry/transforms-python/bring-container/)",
-        "skill": "pal-found-dev",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Image, permission, with_container and build limits are local in lines 54–73.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
-        "source_response_sha256": "124b3515d2eb1dde52b981b01aaa075717c0c2bd914f5673b46f8a4e27b37a36",
-        "qa_review_comment": "BUG-SUB-135 20261220-125758-@qa-engineer"
-      },
-      {
-        "path": "pal-found-dev/references/pipelines/advanced-python-transforms.md",
-        "line": 110,
-        "url": "https://www.palantir.com/docs/foundry/transforms-python/file-processing/",
-        "context": "- [File processing workflows](https://www.palantir.com/docs/foundry/transforms-python/file-processing/)",
-        "skill": "pal-found-dev",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Filesystem input, empty and malformed file handling are local in lines 75–104.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
-        "source_response_sha256": "5ba05058d5ae163675db832bb9e58000c1647f020c43bbe1892906e9ae1b07e9",
-        "qa_review_comment": "BUG-SUB-135 20261220-125758-@qa-engineer"
-      },
-      {
-        "path": "pal-found-dev/references/pipelines/python-libraries.md",
-        "line": 91,
-        "url": "https://www.palantir.com/docs/foundry/transforms-python/use-python-libraries/",
-        "context": "Optional source provenance: [discover and use Python libraries](https://www.palantir.com/docs/foundry/transforms-python/use-python-libraries/),",
-        "skill": "pal-found-dev",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Dependency selection and recovery are local in sections 27–52.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
-        "source_response_sha256": "b0e72494fb778f3b13ab080ab00ecd4eee9b07172fbd5830caaabf5326fc7f08",
-        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
-      },
-      {
-        "path": "pal-found-dev/references/pipelines/python-libraries.md",
-        "line": 92,
-        "url": "https://www.palantir.com/docs/foundry/transforms-python/share-python-libraries/",
-        "context": "[share Python libraries](https://www.palantir.com/docs/foundry/transforms-python/share-python-libraries/).",
-        "skill": "pal-found-dev",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Producer tag, checks, access and consumer steps are local in sections 54–80.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
-        "source_response_sha256": "8881ad38cf76eb228a19a5e9fe543fbddc68d57ad43d5dccb4607a367e9e7927",
-        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
-      },
-      {
-        "path": "pal-found-dev/references/pipelines/spark-output-metadata.md",
-        "line": 59,
-        "url": "https://www.palantir.com/docs/foundry/transforms-python-spark/output-column-metadata/",
-        "context": "[Spark output column metadata](https://www.palantir.com/docs/foundry/transforms-python-spark/output-column-metadata/). The requested `transforms-python/output-column-metadata/` URL redirects to this Spark page; record both URLs when checking source provenance.",
-        "skill": "pal-found-dev",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Spark write_dataframe fields, limits and recovery are local in sections 5–55.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
-        "source_response_sha256": "f6bc2eefea89f9f55bc34d391c2a7c7f5a484a0a68bbd07b2d031c8133a493c0",
-        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
-      },
-      {
-        "path": "pal-found-dev/references/pipelines/virtual-tables.md",
-        "line": 189,
-        "url": "https://www.palantir.com/docs/foundry/transforms-python/tables-overview/",
-        "context": "[overview](https://www.palantir.com/docs/foundry/transforms-python/tables-overview/),",
-        "skill": "pal-found-dev",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Overview and prerequisites are local in sections 5–44.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
-        "source_response_sha256": "a387cacec50a0cab051ac3ff2695c9a42314b368bfa35a3bfc721f466135a03b",
-        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
-      },
-      {
-        "path": "pal-found-dev/references/pipelines/virtual-tables.md",
-        "line": 190,
-        "url": "https://www.palantir.com/docs/foundry/transforms-python/tables-api/",
-        "context": "[API](https://www.palantir.com/docs/foundry/transforms-python/tables-api/),",
-        "skill": "pal-found-dev",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "TableInput and TableOutput examples and registration guidance are local in sections 25–73.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
-        "source_response_sha256": "09b3fb26a2d5bd0ebe00a2912e99f367063c4e137312cd76e9bc23618d9fdc0e",
-        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
-      },
-      {
-        "path": "pal-found-dev/references/pipelines/virtual-tables.md",
-        "line": 191,
-        "url": "https://www.palantir.com/docs/foundry/transforms-python/tables-compute-pushdown/",
-        "context": "[pushdown](https://www.palantir.com/docs/foundry/transforms-python/tables-compute-pushdown/),",
-        "skill": "pal-found-dev",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Same-source pushdown rule and unsupported combinations are local in sections 5–24,177–187.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
-        "source_response_sha256": "09d0b57414ad237ecbaf24f7a35131a520f26c04a7a7476a953df556c697c5f9",
-        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
-      },
-      {
-        "path": "pal-found-dev/references/pipelines/virtual-tables.md",
-        "line": 192,
-        "url": "https://www.palantir.com/docs/foundry/transforms-python/tables-bigquery/",
-        "context": "[BigQuery](https://www.palantir.com/docs/foundry/transforms-python/tables-bigquery/),",
-        "skill": "pal-found-dev",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "BigQuery Ibis example and checks are local in sections 75–101.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
-        "source_response_sha256": "c806f56dc34626d0ef49bccf1d6ee093382bb21210bd0a4b54da0699f54fef50",
-        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
-      },
-      {
-        "path": "pal-found-dev/references/pipelines/virtual-tables.md",
-        "line": 193,
-        "url": "https://www.palantir.com/docs/foundry/transforms-python/tables-databricks/",
-        "context": "[Databricks](https://www.palantir.com/docs/foundry/transforms-python/tables-databricks/),",
-        "skill": "pal-found-dev",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Databricks Connect example and runtime limits are local in sections 103–137.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
-        "source_response_sha256": "b8eb801bdc371f342a43c5615224f3767f06fd32b5441a8997cabc68f667acc9",
-        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
-      },
-      {
-        "path": "pal-found-dev/references/pipelines/virtual-tables.md",
-        "line": 194,
-        "url": "https://www.palantir.com/docs/foundry/transforms-python/tables-snowflake/",
-        "context": "and [Snowflake](https://www.palantir.com/docs/foundry/transforms-python/tables-snowflake/).",
-        "skill": "pal-found-dev",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Snowflake example, warehouse and grants checks are local in sections 139–175.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
-        "source_response_sha256": "c6d69f6cc10a7d07aa132723d0e15d73cbcfd220f214eb69ab2857ce5f0448",
-        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
-      },
-      {
-        "path": "pal-found/references/01-platform-concepts.md",
+        "path": "pal-found-admin/SKILL.md",
         "line": 22,
-        "url": "https://www.palantir.com/docs/foundry/platform-overview/overview",
-        "context": "[platform overview](https://www.palantir.com/docs/foundry/platform-overview/overview)",
-        "skill": "pal-found",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "QA read the local capability definition and operation records; linked overview adds provenance but no required execution step.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
-      },
-      {
-        "path": "pal-found/references/02-identifiers-auth-access.md",
-        "line": 30,
-        "url": "https://pal-found.example.com`.",
-        "context": "| `FOUNDRY_HOSTNAME` | yes | Foundry instance hostname, e.g. `https://pal-found.example.com`. |",
-        "skill": "pal-found",
-        "qa_disposition": "illustrative_address",
-        "acceptance_blocking": false,
-        "qa_reason": "Synthetic hostname in local CLI configuration table; no network lookup is needed.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
-      },
-      {
-        "path": "pal-found/SKILL.md",
-        "line": 40,
-        "url": "https://www.palantir.com/docs/foundry/platform-overview/overview",
-        "context": "Optional sources: [Palantir platform overview](https://www.palantir.com/docs/foundry/platform-overview/overview)",
-        "skill": "pal-found",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
-      },
-      {
-        "path": "pal-found/SKILL.md",
-        "line": 41,
-        "url": "https://www.palantir.com/docs/foundry/data-integration/overview",
-        "context": "and [data integration overview](https://www.palantir.com/docs/foundry/data-integration/overview).",
-        "skill": "pal-found",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
-      },
-      {
-        "path": "pal-found-admin/references/01-identity-auth-users.md",
-        "line": 169,
-        "url": "https://www.palantir.com/docs/foundry/security/users-and-groups",
-        "context": "Optional sources: [Foundry users and groups](https://www.palantir.com/docs/foundry/security/users-and-groups), [administration overview](https://www.palantir.com/docs/foundry/administration/overview).",
+        "url": "https://www.palantir.com/docs/foundry/administration/overview",
+        "context": "Source: [Palantir administration](https://www.palantir.com/docs/foundry/administration/overview) and the [security model](https://www.palantir.com/docs/foundry/security/overview).",
         "skill": "pal-found-admin",
         "qa_disposition": "optional_provenance_local_page",
         "acceptance_blocking": false,
         "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
         "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence",
-        "location_history": [
-          {
-            "line": 167,
-            "context": "Optional sources: [Foundry users and groups](https://www.palantir.com/docs/foundry/security/users-and-groups), [administration overview](https://www.palantir.com/docs/foundry/administration/overview)."
-          }
-        ],
-        "location_update_scope": "Unchanged URL re-anchored to reviewed page bytes; historical whole-bundle scan unchanged."
+        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+      },
+      {
+        "path": "pal-found-admin/SKILL.md",
+        "line": 22,
+        "url": "https://www.palantir.com/docs/foundry/security/overview",
+        "context": "Source: [Palantir administration](https://www.palantir.com/docs/foundry/administration/overview) and the [security model](https://www.palantir.com/docs/foundry/security/overview).",
+        "skill": "pal-found-admin",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
       },
       {
         "path": "pal-found-admin/references/01-identity-auth-users.md",
@@ -10756,10 +10839,10 @@
         "location_update_scope": "Unchanged URL re-anchored to reviewed page bytes; historical whole-bundle scan unchanged."
       },
       {
-        "path": "pal-found-admin/references/02-identity-groups-roles.md",
-        "line": 159,
+        "path": "pal-found-admin/references/01-identity-auth-users.md",
+        "line": 169,
         "url": "https://www.palantir.com/docs/foundry/security/users-and-groups",
-        "context": "Optional sources: [Foundry users and groups](https://www.palantir.com/docs/foundry/security/users-and-groups), [projects and roles](https://www.palantir.com/docs/foundry/security/projects-and-roles).",
+        "context": "Optional sources: [Foundry users and groups](https://www.palantir.com/docs/foundry/security/users-and-groups), [administration overview](https://www.palantir.com/docs/foundry/administration/overview).",
         "skill": "pal-found-admin",
         "qa_disposition": "optional_provenance_local_page",
         "acceptance_blocking": false,
@@ -10768,8 +10851,8 @@
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence",
         "location_history": [
           {
-            "line": 151,
-            "context": "Optional sources: [Foundry users and groups](https://www.palantir.com/docs/foundry/security/users-and-groups), [projects and roles](https://www.palantir.com/docs/foundry/security/projects-and-roles)."
+            "line": 167,
+            "context": "Optional sources: [Foundry users and groups](https://www.palantir.com/docs/foundry/security/users-and-groups), [administration overview](https://www.palantir.com/docs/foundry/administration/overview)."
           }
         ],
         "location_update_scope": "Unchanged URL re-anchored to reviewed page bytes; historical whole-bundle scan unchanged."
@@ -10794,9 +10877,28 @@
         "location_update_scope": "Unchanged URL re-anchored to reviewed page bytes; historical whole-bundle scan unchanged."
       },
       {
+        "path": "pal-found-admin/references/02-identity-groups-roles.md",
+        "line": 159,
+        "url": "https://www.palantir.com/docs/foundry/security/users-and-groups",
+        "context": "Optional sources: [Foundry users and groups](https://www.palantir.com/docs/foundry/security/users-and-groups), [projects and roles](https://www.palantir.com/docs/foundry/security/projects-and-roles).",
+        "skill": "pal-found-admin",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence",
+        "location_history": [
+          {
+            "line": 151,
+            "context": "Optional sources: [Foundry users and groups](https://www.palantir.com/docs/foundry/security/users-and-groups), [projects and roles](https://www.palantir.com/docs/foundry/security/projects-and-roles)."
+          }
+        ],
+        "location_update_scope": "Unchanged URL re-anchored to reviewed page bytes; historical whole-bundle scan unchanged."
+      },
+      {
         "path": "pal-found-admin/references/03-governance.md",
         "line": 111,
-        "url": "https://www.palantir.com/docs/foundry/security/overview",
+        "url": "https://www.palantir.com/docs/foundry/platform-security-management/manage-markings",
         "context": "Optional sources: [Foundry security model](https://www.palantir.com/docs/foundry/security/overview), [CBAC](https://www.palantir.com/docs/foundry/security/classification-based-access-controls), [marking management](https://www.palantir.com/docs/foundry/platform-security-management/manage-markings).",
         "skill": "pal-found-admin",
         "qa_disposition": "optional_provenance_local_page",
@@ -10834,7 +10936,7 @@
       {
         "path": "pal-found-admin/references/03-governance.md",
         "line": 111,
-        "url": "https://www.palantir.com/docs/foundry/platform-security-management/manage-markings",
+        "url": "https://www.palantir.com/docs/foundry/security/overview",
         "context": "Optional sources: [Foundry security model](https://www.palantir.com/docs/foundry/security/overview), [CBAC](https://www.palantir.com/docs/foundry/security/classification-based-access-controls), [marking management](https://www.palantir.com/docs/foundry/platform-security-management/manage-markings).",
         "skill": "pal-found-admin",
         "qa_disposition": "optional_provenance_local_page",
@@ -10853,7 +10955,7 @@
       {
         "path": "pal-found-admin/references/04-governance-access.md",
         "line": 135,
-        "url": "https://www.palantir.com/docs/foundry/security/orgs-and-spaces",
+        "url": "https://www.palantir.com/docs/foundry/security/access-control-propagation",
         "context": "Optional sources: [organizations and spaces](https://www.palantir.com/docs/foundry/security/orgs-and-spaces), [access control propagation](https://www.palantir.com/docs/foundry/security/access-control-propagation).",
         "skill": "pal-found-admin",
         "qa_disposition": "optional_provenance_local_page",
@@ -10865,32 +10967,8 @@
       {
         "path": "pal-found-admin/references/04-governance-access.md",
         "line": 135,
-        "url": "https://www.palantir.com/docs/foundry/security/access-control-propagation",
+        "url": "https://www.palantir.com/docs/foundry/security/orgs-and-spaces",
         "context": "Optional sources: [organizations and spaces](https://www.palantir.com/docs/foundry/security/orgs-and-spaces), [access control propagation](https://www.palantir.com/docs/foundry/security/access-control-propagation).",
-        "skill": "pal-found-admin",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
-      },
-      {
-        "path": "pal-found-admin/SKILL.md",
-        "line": 22,
-        "url": "https://www.palantir.com/docs/foundry/administration/overview",
-        "context": "Source: [Palantir administration](https://www.palantir.com/docs/foundry/administration/overview) and the [security model](https://www.palantir.com/docs/foundry/security/overview).",
-        "skill": "pal-found-admin",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
-      },
-      {
-        "path": "pal-found-admin/SKILL.md",
-        "line": 22,
-        "url": "https://www.palantir.com/docs/foundry/security/overview",
-        "context": "Source: [Palantir administration](https://www.palantir.com/docs/foundry/administration/overview) and the [security model](https://www.palantir.com/docs/foundry/security/overview).",
         "skill": "pal-found-admin",
         "qa_disposition": "optional_provenance_local_page",
         "acceptance_blocking": false,
@@ -10935,18 +11013,6 @@
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
       },
       {
-        "path": "pal-found-checkpoints/references/01-record.md",
-        "line": 3,
-        "url": "https://www.palantir.com/docs/foundry/checkpoints/overview",
-        "context": "A checkpoint interrupts a sensitive Foundry interaction and asks its user for a justification. Submission creates a record with the time, acting user, checkpoint type, justification, and associated resources or objects. Users can review their own historical justifications; authorized administrators can review records across their scope. These commands retrieve records; they do not configure checkpoints or submit justifications. See the [Checkpoints overview](https://www.palantir.com/docs/foundry/checkpoints/overview).",
-        "skill": "pal-found-checkpoints",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "QA read the local capability definition and operation records; linked overview adds provenance but no required execution step.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
-      },
-      {
         "path": "pal-found-checkpoints/SKILL.md",
         "line": 18,
         "url": "https://www.palantir.com/docs/foundry/checkpoints/overview",
@@ -10959,26 +11025,14 @@
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
       },
       {
-        "path": "pal-found-connectivity/references/01-connection.md",
-        "line": 9,
-        "url": "https://www.palantir.com/docs/foundry/data-connection/core-concepts",
-        "context": "documentation](https://www.palantir.com/docs/foundry/data-connection/core-concepts). The behavior",
-        "skill": "pal-found-connectivity",
+        "path": "pal-found-checkpoints/references/01-record.md",
+        "line": 3,
+        "url": "https://www.palantir.com/docs/foundry/checkpoints/overview",
+        "context": "A checkpoint interrupts a sensitive Foundry interaction and asks its user for a justification. Submission creates a record with the time, acting user, checkpoint type, justification, and associated resources or objects. Users can review their own historical justifications; authorized administrators can review records across their scope. These commands retrieve records; they do not configure checkpoints or submit justifications. See the [Checkpoints overview](https://www.palantir.com/docs/foundry/checkpoints/overview).",
+        "skill": "pal-found-checkpoints",
         "qa_disposition": "optional_provenance_local_page",
         "acceptance_blocking": false,
-        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
-      },
-      {
-        "path": "pal-found-connectivity/references/02-imports.md",
-        "line": 9,
-        "url": "https://www.palantir.com/docs/foundry/data-connection/core-concepts",
-        "context": "documentation](https://www.palantir.com/docs/foundry/data-connection/core-concepts). The behavior",
-        "skill": "pal-found-connectivity",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
+        "qa_reason": "QA read the local capability definition and operation records; linked overview adds provenance but no required execution step.",
         "qa_reviewer": "qa-engineer",
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
       },
@@ -11019,14 +11073,50 @@
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
       },
       {
-        "path": "pal-found-data-health/references/01-check-report.md",
-        "line": 3,
-        "url": "https://www.palantir.com/docs/foundry/health-checks/overview",
-        "context": "Data Health monitors individual resources with checks for status, freshness, size, content, and schema. For example, a build status check asks whether the most recent build of a dataset succeeded. A check is the saved rule; each evaluation produces a check report with a result and a snapshot of the rule at that time. Time-based checks can evaluate on dataset updates, at configured thresholds, or on a regular schedule. Creation alone need not produce a report, so `get-latest` may return an empty collection until evaluation occurs. A failed check reports unhealthy data, while an API failure means the request itself could not complete. See [Health checks](https://www.palantir.com/docs/foundry/health-checks/overview), [check evaluation](https://www.palantir.com/docs/foundry/health-checks/check-evaluation), the [checks reference](https://www.palantir.com/docs/foundry/health-checks/checks-reference).",
+        "path": "pal-found-connectivity/references/01-connection.md",
+        "line": 9,
+        "url": "https://www.palantir.com/docs/foundry/data-connection/core-concepts",
+        "context": "documentation](https://www.palantir.com/docs/foundry/data-connection/core-concepts). The behavior",
+        "skill": "pal-found-connectivity",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+      },
+      {
+        "path": "pal-found-connectivity/references/02-imports.md",
+        "line": 9,
+        "url": "https://www.palantir.com/docs/foundry/data-connection/core-concepts",
+        "context": "documentation](https://www.palantir.com/docs/foundry/data-connection/core-concepts). The behavior",
+        "skill": "pal-found-connectivity",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+      },
+      {
+        "path": "pal-found-data-health/SKILL.md",
+        "line": 23,
+        "url": "https://www.palantir.com/docs/foundry/health-checks/check-evaluation",
+        "context": "Source: the [Data Health overview](https://www.palantir.com/docs/foundry/observability/data-health) and [check evaluation](https://www.palantir.com/docs/foundry/health-checks/check-evaluation).",
         "skill": "pal-found-data-health",
         "qa_disposition": "optional_provenance_local_page",
         "acceptance_blocking": false,
-        "qa_reason": "QA read the local capability definition and operation records; linked overview adds provenance but no required execution step.",
+        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+      },
+      {
+        "path": "pal-found-data-health/SKILL.md",
+        "line": 23,
+        "url": "https://www.palantir.com/docs/foundry/observability/data-health",
+        "context": "Source: the [Data Health overview](https://www.palantir.com/docs/foundry/observability/data-health) and [check evaluation](https://www.palantir.com/docs/foundry/health-checks/check-evaluation).",
+        "skill": "pal-found-data-health",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
         "qa_reviewer": "qa-engineer",
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
       },
@@ -11055,11 +11145,23 @@
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
       },
       {
-        "path": "pal-found-data-health/SKILL.md",
-        "line": 23,
-        "url": "https://www.palantir.com/docs/foundry/observability/data-health",
-        "context": "Source: the [Data Health overview](https://www.palantir.com/docs/foundry/observability/data-health) and [check evaluation](https://www.palantir.com/docs/foundry/health-checks/check-evaluation).",
+        "path": "pal-found-data-health/references/01-check-report.md",
+        "line": 3,
+        "url": "https://www.palantir.com/docs/foundry/health-checks/overview",
+        "context": "Data Health monitors individual resources with checks for status, freshness, size, content, and schema. For example, a build status check asks whether the most recent build of a dataset succeeded. A check is the saved rule; each evaluation produces a check report with a result and a snapshot of the rule at that time. Time-based checks can evaluate on dataset updates, at configured thresholds, or on a regular schedule. Creation alone need not produce a report, so `get-latest` may return an empty collection until evaluation occurs. A failed check reports unhealthy data, while an API failure means the request itself could not complete. See [Health checks](https://www.palantir.com/docs/foundry/health-checks/overview), [check evaluation](https://www.palantir.com/docs/foundry/health-checks/check-evaluation), the [checks reference](https://www.palantir.com/docs/foundry/health-checks/checks-reference).",
         "skill": "pal-found-data-health",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "QA read the local capability definition and operation records; linked overview adds provenance but no required execution step.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+      },
+      {
+        "path": "pal-found-datasets/SKILL.md",
+        "line": 31,
+        "url": "https://www.palantir.com/docs/foundry/data-integration/datasets",
+        "context": "Optional sources: [dataset concepts](https://www.palantir.com/docs/foundry/data-integration/datasets),",
+        "skill": "pal-found-datasets",
         "qa_disposition": "optional_provenance_local_page",
         "acceptance_blocking": false,
         "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
@@ -11067,11 +11169,23 @@
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
       },
       {
-        "path": "pal-found-data-health/SKILL.md",
-        "line": 23,
-        "url": "https://www.palantir.com/docs/foundry/health-checks/check-evaluation",
-        "context": "Source: the [Data Health overview](https://www.palantir.com/docs/foundry/observability/data-health) and [check evaluation](https://www.palantir.com/docs/foundry/health-checks/check-evaluation).",
-        "skill": "pal-found-data-health",
+        "path": "pal-found-datasets/SKILL.md",
+        "line": 32,
+        "url": "https://www.palantir.com/docs/foundry/data-integration/branching",
+        "context": "[branching](https://www.palantir.com/docs/foundry/data-integration/branching),",
+        "skill": "pal-found-datasets",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+      },
+      {
+        "path": "pal-found-datasets/SKILL.md",
+        "line": 33,
+        "url": "https://www.palantir.com/docs/foundry/data-integration/views",
+        "context": "and [Views](https://www.palantir.com/docs/foundry/data-integration/views).",
+        "skill": "pal-found-datasets",
         "qa_disposition": "optional_provenance_local_page",
         "acceptance_blocking": false,
         "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
@@ -11138,42 +11252,6 @@
         "line": 9,
         "url": "https://www.palantir.com/docs/foundry/data-integration/datasets",
         "context": "documentation](https://www.palantir.com/docs/foundry/data-integration/datasets). The behavior below",
-        "skill": "pal-found-datasets",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
-      },
-      {
-        "path": "pal-found-datasets/SKILL.md",
-        "line": 31,
-        "url": "https://www.palantir.com/docs/foundry/data-integration/datasets",
-        "context": "Optional sources: [dataset concepts](https://www.palantir.com/docs/foundry/data-integration/datasets),",
-        "skill": "pal-found-datasets",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
-      },
-      {
-        "path": "pal-found-datasets/SKILL.md",
-        "line": 32,
-        "url": "https://www.palantir.com/docs/foundry/data-integration/branching",
-        "context": "[branching](https://www.palantir.com/docs/foundry/data-integration/branching),",
-        "skill": "pal-found-datasets",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
-      },
-      {
-        "path": "pal-found-datasets/SKILL.md",
-        "line": 33,
-        "url": "https://www.palantir.com/docs/foundry/data-integration/views",
-        "context": "and [Views](https://www.palantir.com/docs/foundry/data-integration/views).",
         "skill": "pal-found-datasets",
         "qa_disposition": "optional_provenance_local_page",
         "acceptance_blocking": false,
@@ -11797,7 +11875,7 @@
       },
       {
         "path": "pal-found-dev/references/ontology/functions.md",
-        "line": 105,
+        "line": 137,
         "url": "https://www.palantir.com/docs/foundry/functions/typescript-v1-getting-started",
         "context": "Optional source attribution: [v1 syntax](https://www.palantir.com/docs/foundry/functions/typescript-v1-getting-started),",
         "skill": "pal-found-dev",
@@ -11809,7 +11887,21 @@
       },
       {
         "path": "pal-found-dev/references/ontology/functions.md",
-        "line": 106,
+        "line": 138,
+        "url": "https://www.palantir.com/docs/foundry/functions/unit-test-getting-started",
+        "context": "[TypeScript v1 unit tests](https://www.palantir.com/docs/foundry/functions/unit-test-getting-started),",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Official TSv1 source supports local Jest execution and the distinct Foundry Commit Checks decision in current guide.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "Affected URL dependency and same-body source review only; whole-page and reader acceptance separate.",
+        "source_response_sha256": "70dea737c9e7893ca53e96ea814bcf3b62f54e5c8aab0e33a31c6ab898fe7f1e",
+        "qa_review_comment": "FEATURE-015 20261220-141329-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/ontology/functions.md",
+        "line": 139,
         "url": "https://www.palantir.com/docs/foundry/functions/typescript-v2-getting-started",
         "context": "[v2 lifecycle](https://www.palantir.com/docs/foundry/functions/typescript-v2-getting-started),",
         "skill": "pal-found-dev",
@@ -11821,7 +11913,7 @@
       },
       {
         "path": "pal-found-dev/references/ontology/functions.md",
-        "line": 107,
+        "line": 140,
         "url": "https://www.palantir.com/docs/foundry/functions/python-getting-started",
         "context": "[Python lifecycle](https://www.palantir.com/docs/foundry/functions/python-getting-started),",
         "skill": "pal-found-dev",
@@ -11833,7 +11925,7 @@
       },
       {
         "path": "pal-found-dev/references/ontology/functions.md",
-        "line": 108,
+        "line": 141,
         "url": "https://www.palantir.com/docs/foundry/functions/language-feature-support",
         "context": "[runtime capabilities](https://www.palantir.com/docs/foundry/functions/language-feature-support),",
         "skill": "pal-found-dev",
@@ -11845,7 +11937,7 @@
       },
       {
         "path": "pal-found-dev/references/ontology/functions.md",
-        "line": 109,
+        "line": 142,
         "url": "https://www.palantir.com/docs/foundry/functions/python-ontology-edits",
         "context": "[Python edit behavior](https://www.palantir.com/docs/foundry/functions/python-ontology-edits).",
         "skill": "pal-found-dev",
@@ -12183,8 +12275,86 @@
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
       },
       {
+        "path": "pal-found-dev/references/pipelines.md",
+        "line": 77,
+        "url": "https://www.palantir.com/docs/foundry/building-pipelines/pipeline-types",
+        "context": "Optional provenance: [pipeline types](https://www.palantir.com/docs/foundry/building-pipelines/pipeline-types),",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "BUG-SUB-121 official source and URL triage carried from exact guide bytes; current candidate review pending; reader and whole-page semantics separate"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines.md",
+        "line": 78,
+        "url": "https://www.palantir.com/docs/foundry/pipeline-builder/core-concepts",
+        "context": "[Pipeline Builder concepts](https://www.palantir.com/docs/foundry/pipeline-builder/core-concepts),",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines.md",
+        "line": 79,
+        "url": "https://www.palantir.com/docs/foundry/building-pipelines/considerations-pb-cr",
+        "context": "[tool comparison](https://www.palantir.com/docs/foundry/building-pipelines/considerations-pb-cr).",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/advanced-python-transforms.md",
+        "line": 108,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/advanced-compute/",
+        "context": "- [Advanced single-node compute options](https://www.palantir.com/docs/foundry/transforms-python/advanced-compute/)",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Compute choice, DataFusion, raw Parquet and GPU guidance is local in lines 5–52.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "f62f5ab580bf42ede0c0c57cb57c3d033bba04e3e194abcb32adfedaf50953a6",
+        "qa_review_comment": "BUG-SUB-135 20261220-125758-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/advanced-python-transforms.md",
+        "line": 109,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/bring-container/",
+        "context": "- [Bring your own container workflows](https://www.palantir.com/docs/foundry/transforms-python/bring-container/)",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Image, permission, with_container and build limits are local in lines 54–73.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "124b3515d2eb1dde52b981b01aaa075717c0c2bd914f5673b46f8a4e27b37a36",
+        "qa_review_comment": "BUG-SUB-135 20261220-125758-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/advanced-python-transforms.md",
+        "line": 110,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/file-processing/",
+        "context": "- [File processing workflows](https://www.palantir.com/docs/foundry/transforms-python/file-processing/)",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Filesystem input, empty and malformed file handling are local in lines 75–104.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "5ba05058d5ae163675db832bb9e58000c1647f020c43bbe1892906e9ae1b07e9",
+        "qa_review_comment": "BUG-SUB-135 20261220-125758-@qa-engineer"
+      },
+      {
         "path": "pal-found-dev/references/pipelines/local-development.md",
-        "line": 90,
+        "line": 119,
         "url": "https://www.palantir.com/docs/foundry/transforms-python/local-development",
         "context": "Optional sources: [local Python development](https://www.palantir.com/docs/foundry/transforms-python/local-development),",
         "skill": "pal-found-dev",
@@ -12196,7 +12366,7 @@
       },
       {
         "path": "pal-found-dev/references/pipelines/local-development.md",
-        "line": 91,
+        "line": 120,
         "url": "https://www.palantir.com/docs/foundry/vs-code/local-vs-workspace-guide",
         "context": "[local versus hosted VS Code](https://www.palantir.com/docs/foundry/vs-code/local-vs-workspace-guide),",
         "skill": "pal-found-dev",
@@ -12208,7 +12378,7 @@
       },
       {
         "path": "pal-found-dev/references/pipelines/local-development.md",
-        "line": 92,
+        "line": 121,
         "url": "https://www.palantir.com/docs/foundry/code-repositories/preview-transforms",
         "context": "[repository Preview](https://www.palantir.com/docs/foundry/code-repositories/preview-transforms).",
         "skill": "pal-found-dev",
@@ -12219,8 +12389,36 @@
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
       },
       {
+        "path": "pal-found-dev/references/pipelines/python-libraries.md",
+        "line": 91,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/use-python-libraries/",
+        "context": "Optional source provenance: [discover and use Python libraries](https://www.palantir.com/docs/foundry/transforms-python/use-python-libraries/),",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Dependency selection and recovery are local in sections 27–52.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "b0e72494fb778f3b13ab080ab00ecd4eee9b07172fbd5830caaabf5326fc7f08",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/python-libraries.md",
+        "line": 92,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/share-python-libraries/",
+        "context": "[share Python libraries](https://www.palantir.com/docs/foundry/transforms-python/share-python-libraries/).",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Producer tag, checks, access and consumer steps are local in sections 54–80.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "8881ad38cf76eb228a19a5e9fe543fbddc68d57ad43d5dccb4607a367e9e7927",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+      },
+      {
         "path": "pal-found-dev/references/pipelines/python-transforms.md",
-        "line": 106,
+        "line": 130,
         "url": "https://www.palantir.com/docs/foundry/transforms-python/transforms",
         "context": "Optional sources: [transforms](https://www.palantir.com/docs/foundry/transforms-python/transforms),",
         "skill": "pal-found-dev",
@@ -12232,7 +12430,7 @@
       },
       {
         "path": "pal-found-dev/references/pipelines/python-transforms.md",
-        "line": 107,
+        "line": 131,
         "url": "https://www.palantir.com/docs/foundry/transforms-python/compute-engines",
         "context": "[compute engines](https://www.palantir.com/docs/foundry/transforms-python/compute-engines),",
         "skill": "pal-found-dev",
@@ -12244,7 +12442,7 @@
       },
       {
         "path": "pal-found-dev/references/pipelines/python-transforms.md",
-        "line": 108,
+        "line": 132,
         "url": "https://www.palantir.com/docs/foundry/transforms-python/data-expectations-getting-started",
         "context": "[data expectations](https://www.palantir.com/docs/foundry/transforms-python/data-expectations-getting-started).",
         "skill": "pal-found-dev",
@@ -12316,7 +12514,49 @@
       },
       {
         "path": "pal-found-dev/references/pipelines/repositories.md",
-        "line": 104,
+        "line": 64,
+        "url": "https://www.palantir.com/docs/foundry/code-repositories/custom-ci#file-reference",
+        "context": "running. See the [Custom CI file reference](https://www.palantir.com/docs/foundry/code-repositories/custom-ci#file-reference).",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Official Custom CI source supports ci.additions.yml job fields, order, and failure handling documented locally.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "Affected URL dependency and same-body source review only; whole-page and reader acceptance separate.",
+        "source_response_sha256": "ac7a8ba91db167458898e4f84ac85add88330308f81298d50a5bd915c03e96e5",
+        "qa_review_comment": "FEATURE-015 20261220-141329-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/repositories.md",
+        "line": 76,
+        "url": "https://www.palantir.com/docs/foundry/code-repositories/custom-ci#use-sources-in-jobs",
+        "context": "policy before running the job. See [source setup and access](https://www.palantir.com/docs/foundry/code-repositories/custom-ci#use-sources-in-jobs).",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Official Custom CI source supports declared/imported source and access/egress prerequisites; local guide keeps secrets out of logs.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "Affected URL dependency and same-body source review only; whole-page and reader acceptance separate.",
+        "source_response_sha256": "ac7a8ba91db167458898e4f84ac85add88330308f81298d50a5bd915c03e96e5",
+        "qa_review_comment": "FEATURE-015 20261220-141329-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/repositories.md",
+        "line": 101,
+        "url": "https://www.palantir.com/docs/foundry/code-repositories/faq",
+        "context": "Use the [Code Repositories FAQ](https://www.palantir.com/docs/foundry/code-repositories/faq)",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Official Code Repositories FAQ supports the local preview/build, dependency, and repository recovery crosswalk.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "Affected URL dependency and same-body source review only; whole-page and reader acceptance separate.",
+        "source_response_sha256": "29e1b94d315bdb6d186078ecbc333b33d2058841f7661840903710ec5bb83e2d",
+        "qa_review_comment": "FEATURE-015 20261220-141329-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/repositories.md",
+        "line": 168,
         "url": "https://www.palantir.com/docs/foundry/code-repositories/navigation",
         "context": "Optional sources: [repository navigation](https://www.palantir.com/docs/foundry/code-repositories/navigation),",
         "skill": "pal-found-dev",
@@ -12328,7 +12568,7 @@
       },
       {
         "path": "pal-found-dev/references/pipelines/repositories.md",
-        "line": 105,
+        "line": 169,
         "url": "https://www.palantir.com/docs/foundry/transforms-python/pipelines",
         "context": "[pipeline registration](https://www.palantir.com/docs/foundry/transforms-python/pipelines),",
         "skill": "pal-found-dev",
@@ -12340,7 +12580,7 @@
       },
       {
         "path": "pal-found-dev/references/pipelines/repositories.md",
-        "line": 106,
+        "line": 170,
         "url": "https://www.palantir.com/docs/foundry/code-repositories/branch-settings",
         "context": "[branch settings](https://www.palantir.com/docs/foundry/code-repositories/branch-settings),",
         "skill": "pal-found-dev",
@@ -12352,7 +12592,7 @@
       },
       {
         "path": "pal-found-dev/references/pipelines/repositories.md",
-        "line": 107,
+        "line": 171,
         "url": "https://www.palantir.com/docs/foundry/code-repositories/preview-transforms",
         "context": "[transform preview](https://www.palantir.com/docs/foundry/code-repositories/preview-transforms).",
         "skill": "pal-found-dev",
@@ -12361,6 +12601,20 @@
         "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
         "qa_reviewer": "qa-engineer",
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/spark-output-metadata.md",
+        "line": 59,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python-spark/output-column-metadata/",
+        "context": "[Spark output column metadata](https://www.palantir.com/docs/foundry/transforms-python-spark/output-column-metadata/). The requested `transforms-python/output-column-metadata/` URL redirects to this Spark page; record both URLs when checking source provenance.",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Spark write_dataframe fields, limits and recovery are local in sections 5–55.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "f6bc2eefea89f9f55bc34d391c2a7c7f5a484a0a68bbd07b2d031c8133a493c0",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
       },
       {
         "path": "pal-found-dev/references/pipelines/sql.md",
@@ -12400,7 +12654,7 @@
       },
       {
         "path": "pal-found-dev/references/pipelines/testing.md",
-        "line": 117,
+        "line": 144,
         "url": "https://www.palantir.com/docs/foundry/transforms-python/unit-tests",
         "context": "Optional sources: [Python unit tests](https://www.palantir.com/docs/foundry/transforms-python/unit-tests),",
         "skill": "pal-found-dev",
@@ -12412,7 +12666,7 @@
       },
       {
         "path": "pal-found-dev/references/pipelines/testing.md",
-        "line": 118,
+        "line": 145,
         "url": "https://www.palantir.com/docs/foundry/transforms-python/data-expectations-getting-started",
         "context": "[expectations](https://www.palantir.com/docs/foundry/transforms-python/data-expectations-getting-started),",
         "skill": "pal-found-dev",
@@ -12424,7 +12678,7 @@
       },
       {
         "path": "pal-found-dev/references/pipelines/testing.md",
-        "line": 119,
+        "line": 146,
         "url": "https://www.palantir.com/docs/foundry/code-repositories/preview-transforms",
         "context": "[preview behavior](https://www.palantir.com/docs/foundry/code-repositories/preview-transforms),",
         "skill": "pal-found-dev",
@@ -12436,7 +12690,7 @@
       },
       {
         "path": "pal-found-dev/references/pipelines/testing.md",
-        "line": 120,
+        "line": 147,
         "url": "https://www.palantir.com/docs/foundry/maintaining-pipelines/define-data-expectations",
         "context": "[build expectation results](https://www.palantir.com/docs/foundry/maintaining-pipelines/define-data-expectations).",
         "skill": "pal-found-dev",
@@ -12495,6 +12749,90 @@
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
       },
       {
+        "path": "pal-found-dev/references/pipelines/virtual-tables.md",
+        "line": 189,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/tables-overview/",
+        "context": "[overview](https://www.palantir.com/docs/foundry/transforms-python/tables-overview/),",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Overview and prerequisites are local in sections 5–44.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "a387cacec50a0cab051ac3ff2695c9a42314b368bfa35a3bfc721f466135a03b",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/virtual-tables.md",
+        "line": 190,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/tables-api/",
+        "context": "[API](https://www.palantir.com/docs/foundry/transforms-python/tables-api/),",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "TableInput and TableOutput examples and registration guidance are local in sections 25–73.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "09b3fb26a2d5bd0ebe00a2912e99f367063c4e137312cd76e9bc23618d9fdc0e",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/virtual-tables.md",
+        "line": 191,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/tables-compute-pushdown/",
+        "context": "[pushdown](https://www.palantir.com/docs/foundry/transforms-python/tables-compute-pushdown/),",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Same-source pushdown rule and unsupported combinations are local in sections 5–24,177–187.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "09d0b57414ad237ecbaf24f7a35131a520f26c04a7a7476a953df556c697c5f9",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/virtual-tables.md",
+        "line": 192,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/tables-bigquery/",
+        "context": "[BigQuery](https://www.palantir.com/docs/foundry/transforms-python/tables-bigquery/),",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "BigQuery Ibis example and checks are local in sections 75–101.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "c806f56dc34626d0ef49bccf1d6ee093382bb21210bd0a4b54da0699f54fef50",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/virtual-tables.md",
+        "line": 193,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/tables-databricks/",
+        "context": "[Databricks](https://www.palantir.com/docs/foundry/transforms-python/tables-databricks/),",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Databricks Connect example and runtime limits are local in sections 103–137.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "b8eb801bdc371f342a43c5615224f3767f06fd32b5441a8997cabc68f667acc9",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+      },
+      {
+        "path": "pal-found-dev/references/pipelines/virtual-tables.md",
+        "line": 194,
+        "url": "https://www.palantir.com/docs/foundry/transforms-python/tables-snowflake/",
+        "context": "and [Snowflake](https://www.palantir.com/docs/foundry/transforms-python/tables-snowflake/).",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Snowflake example, warehouse and grants checks are local in sections 139–175.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency/context triage only; semantic task and tenant execution remain separate.",
+        "source_response_sha256": "c6d69f6cc10a7d07aa132723d0e15d73cbcfd220f214eb69ab2857ce5f0448",
+        "qa_review_comment": "BUG-SUB-133 20261220-124418-@qa-engineer"
+      },
+      {
         "path": "pal-found-dev/references/pipelines/workspaces.md",
         "line": 114,
         "url": "https://www.palantir.com/docs/foundry/code-workspaces/getting-started/index.html",
@@ -12531,22 +12869,10 @@
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
       },
       {
-        "path": "pal-found-dev/references/pipelines.md",
-        "line": 77,
-        "url": "https://www.palantir.com/docs/foundry/building-pipelines/pipeline-types",
-        "context": "Optional provenance: [pipeline types](https://www.palantir.com/docs/foundry/building-pipelines/pipeline-types),",
-        "skill": "pal-found-dev",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "BUG-SUB-121 official source and URL triage carried from exact guide bytes; current candidate review pending; reader and whole-page semantics separate"
-      },
-      {
-        "path": "pal-found-dev/references/pipelines.md",
-        "line": 78,
-        "url": "https://www.palantir.com/docs/foundry/pipeline-builder/core-concepts",
-        "context": "[Pipeline Builder concepts](https://www.palantir.com/docs/foundry/pipeline-builder/core-concepts),",
+        "path": "pal-found-dev/references/rest-api.md",
+        "line": 117,
+        "url": "https://www.palantir.com/docs/foundry/api/",
+        "context": "Optional attribution: [API overview](https://www.palantir.com/docs/foundry/api/)",
         "skill": "pal-found-dev",
         "qa_disposition": "optional_provenance_local_page",
         "acceptance_blocking": false,
@@ -12555,10 +12881,10 @@
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
       },
       {
-        "path": "pal-found-dev/references/pipelines.md",
-        "line": 79,
-        "url": "https://www.palantir.com/docs/foundry/building-pipelines/considerations-pb-cr",
-        "context": "[tool comparison](https://www.palantir.com/docs/foundry/building-pipelines/considerations-pb-cr).",
+        "path": "pal-found-dev/references/rest-api.md",
+        "line": 118,
+        "url": "https://github.com/palantir/foundry-platform-python/releases/tag/1.101.0",
+        "context": "and [official SDK release](https://github.com/palantir/foundry-platform-python/releases/tag/1.101.0).",
         "skill": "pal-found-dev",
         "qa_disposition": "optional_provenance_local_page",
         "acceptance_blocking": false,
@@ -12639,30 +12965,6 @@
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
       },
       {
-        "path": "pal-found-dev/references/rest-api.md",
-        "line": 117,
-        "url": "https://www.palantir.com/docs/foundry/api/",
-        "context": "Optional attribution: [API overview](https://www.palantir.com/docs/foundry/api/)",
-        "skill": "pal-found-dev",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
-      },
-      {
-        "path": "pal-found-dev/references/rest-api.md",
-        "line": 118,
-        "url": "https://github.com/palantir/foundry-platform-python/releases/tag/1.101.0",
-        "context": "and [official SDK release](https://github.com/palantir/foundry-platform-python/releases/tag/1.101.0).",
-        "skill": "pal-found-dev",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
-      },
-      {
         "path": "pal-found-dev/references/security/applications.md",
         "line": 72,
         "url": "https://www.palantir.com/docs/foundry/developer-console/application-restrictions",
@@ -12688,7 +12990,7 @@
       },
       {
         "path": "pal-found-dev/references/security/compute-branches.md",
-        "line": 70,
+        "line": 86,
         "url": "https://www.palantir.com/docs/foundry/compute-modules/execution-modes",
         "context": "Optional source attribution: [Compute execution identity](https://www.palantir.com/docs/foundry/compute-modules/execution-modes),",
         "skill": "pal-found-dev",
@@ -12700,7 +13002,7 @@
       },
       {
         "path": "pal-found-dev/references/security/compute-branches.md",
-        "line": 71,
+        "line": 87,
         "url": "https://www.palantir.com/docs/foundry/compute-modules/sources",
         "context": "[Sources](https://www.palantir.com/docs/foundry/compute-modules/sources),",
         "skill": "pal-found-dev",
@@ -12712,7 +13014,7 @@
       },
       {
         "path": "pal-found-dev/references/security/compute-branches.md",
-        "line": 72,
+        "line": 88,
         "url": "https://www.palantir.com/docs/foundry/global-branching/branch-security",
         "context": "[global branch roles](https://www.palantir.com/docs/foundry/global-branching/branch-security).",
         "skill": "pal-found-dev",
@@ -12723,8 +13025,22 @@
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
       },
       {
+        "path": "pal-found-dev/references/security/compute-branches.md",
+        "line": 89,
+        "url": "https://www.palantir.com/docs/foundry/data-connection/permissions#plugins-and-jdbc-drivers",
+        "context": "For plugin and JDBC roles, see [Data Connection permissions](https://www.palantir.com/docs/foundry/data-connection/permissions#plugins-and-jdbc-drivers).",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Official permissions source supports the local role matrix and both plugin/JDBC project layouts.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "Affected URL dependency and same-body source review only; whole-page and reader acceptance separate.",
+        "source_response_sha256": "1f4aa58aac611c9c474a2d1888908395e51d1d0730544a54e2c930e100adb7c3",
+        "qa_review_comment": "FEATURE-015 20261220-141329-@qa-engineer"
+      },
+      {
         "path": "pal-found-dev/references/security/platform.md",
-        "line": 70,
+        "line": 85,
         "url": "https://www.palantir.com/docs/foundry/security/projects-and-roles",
         "context": "Optional source attribution: [project roles and references](https://www.palantir.com/docs/foundry/security/projects-and-roles).",
         "skill": "pal-found-dev",
@@ -12733,6 +13049,20 @@
         "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
         "qa_reviewer": "qa-engineer",
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+      },
+      {
+        "path": "pal-found-dev/references/security/platform.md",
+        "line": 86,
+        "url": "https://www.palantir.com/docs/foundry/data-connection/permissions#plugins-and-jdbc-drivers",
+        "context": "For Data Connection layouts, see [permissions reference](https://www.palantir.com/docs/foundry/data-connection/permissions#plugins-and-jdbc-drivers).",
+        "skill": "pal-found-dev",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Official permissions source supports the local two-layout and access decisions.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "Affected URL dependency and same-body source review only; whole-page and reader acceptance separate.",
+        "source_response_sha256": "1f4aa58aac611c9c474a2d1888908395e51d1d0730544a54e2c930e100adb7c3",
+        "qa_review_comment": "FEATURE-015 20261220-141329-@qa-engineer"
       },
       {
         "path": "pal-found-dev/references/widgets/distribution.md",
@@ -12843,42 +13173,6 @@
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
       },
       {
-        "path": "pal-found-filesystem/references/01-folder-project.md",
-        "line": 10,
-        "url": "https://www.palantir.com/docs/foundry/getting-started/projects-and-resources",
-        "context": "documentation](https://www.palantir.com/docs/foundry/getting-started/projects-and-resources). The",
-        "skill": "pal-found-filesystem",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
-      },
-      {
-        "path": "pal-found-filesystem/references/02-resource.md",
-        "line": 10,
-        "url": "https://www.palantir.com/docs/foundry/getting-started/projects-and-resources",
-        "context": "documentation](https://www.palantir.com/docs/foundry/getting-started/projects-and-resources). The",
-        "skill": "pal-found-filesystem",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
-      },
-      {
-        "path": "pal-found-filesystem/references/03-resource-role-space.md",
-        "line": 10,
-        "url": "https://www.palantir.com/docs/foundry/getting-started/projects-and-resources",
-        "context": "documentation](https://www.palantir.com/docs/foundry/getting-started/projects-and-resources). The",
-        "skill": "pal-found-filesystem",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
-      },
-      {
         "path": "pal-found-filesystem/SKILL.md",
         "line": 28,
         "url": "https://www.palantir.com/docs/foundry/getting-started/projects-and-resources",
@@ -12907,6 +13201,42 @@
         "line": 30,
         "url": "https://www.palantir.com/docs/foundry/platform-security-management/manage-orgs-and-spaces",
         "context": "and [spaces](https://www.palantir.com/docs/foundry/platform-security-management/manage-orgs-and-spaces).",
+        "skill": "pal-found-filesystem",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+      },
+      {
+        "path": "pal-found-filesystem/references/01-folder-project.md",
+        "line": 10,
+        "url": "https://www.palantir.com/docs/foundry/getting-started/projects-and-resources",
+        "context": "documentation](https://www.palantir.com/docs/foundry/getting-started/projects-and-resources). The",
+        "skill": "pal-found-filesystem",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+      },
+      {
+        "path": "pal-found-filesystem/references/02-resource.md",
+        "line": 10,
+        "url": "https://www.palantir.com/docs/foundry/getting-started/projects-and-resources",
+        "context": "documentation](https://www.palantir.com/docs/foundry/getting-started/projects-and-resources). The",
+        "skill": "pal-found-filesystem",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+      },
+      {
+        "path": "pal-found-filesystem/references/03-resource-role-space.md",
+        "line": 10,
+        "url": "https://www.palantir.com/docs/foundry/getting-started/projects-and-resources",
+        "context": "documentation](https://www.palantir.com/docs/foundry/getting-started/projects-and-resources). The",
         "skill": "pal-found-filesystem",
         "qa_disposition": "optional_provenance_local_page",
         "acceptance_blocking": false,
@@ -13047,30 +13377,6 @@
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
       },
       {
-        "path": "pal-found-orchestration/references/01-build-job.md",
-        "line": 9,
-        "url": "https://www.palantir.com/docs/foundry/data-integration/schedules",
-        "context": "documentation](https://www.palantir.com/docs/foundry/data-integration/schedules). The behavior below",
-        "skill": "pal-found-orchestration",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
-      },
-      {
-        "path": "pal-found-orchestration/references/02-schedule.md",
-        "line": 9,
-        "url": "https://www.palantir.com/docs/foundry/data-integration/schedules",
-        "context": "documentation](https://www.palantir.com/docs/foundry/data-integration/schedules). The behavior below",
-        "skill": "pal-found-orchestration",
-        "qa_disposition": "optional_provenance_local_page",
-        "acceptance_blocking": false,
-        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
-        "qa_reviewer": "qa-engineer",
-        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
-      },
-      {
         "path": "pal-found-orchestration/SKILL.md",
         "line": 27,
         "url": "https://www.palantir.com/docs/foundry/data-integration/builds",
@@ -13095,11 +13401,23 @@
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
       },
       {
-        "path": "pal-found-sql-queries/references/01-query.md",
-        "line": 47,
-        "url": "https://www.palantir.com/docs/foundry/analytics-connectivity/odbc-jdbc-drivers/#use-sql-to-query-foundry-datasets",
-        "context": "Optional source: [Foundry dataset SQL and identifier syntax](https://www.palantir.com/docs/foundry/analytics-connectivity/odbc-jdbc-drivers/#use-sql-to-query-foundry-datasets).",
-        "skill": "pal-found-sql-queries",
+        "path": "pal-found-orchestration/references/01-build-job.md",
+        "line": 9,
+        "url": "https://www.palantir.com/docs/foundry/data-integration/schedules",
+        "context": "documentation](https://www.palantir.com/docs/foundry/data-integration/schedules). The behavior below",
+        "skill": "pal-found-orchestration",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+      },
+      {
+        "path": "pal-found-orchestration/references/02-schedule.md",
+        "line": 9,
+        "url": "https://www.palantir.com/docs/foundry/data-integration/schedules",
+        "context": "documentation](https://www.palantir.com/docs/foundry/data-integration/schedules). The behavior below",
+        "skill": "pal-found-orchestration",
         "qa_disposition": "optional_provenance_local_page",
         "acceptance_blocking": false,
         "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
@@ -13111,6 +13429,18 @@
         "line": 16,
         "url": "https://www.palantir.com/docs/foundry/analytics-connectivity/odbc-jdbc-drivers/#use-sql-to-query-foundry-datasets",
         "context": "Source: [Palantir SQL access to Foundry datasets](https://www.palantir.com/docs/foundry/analytics-connectivity/odbc-jdbc-drivers/#use-sql-to-query-foundry-datasets).",
+        "skill": "pal-found-sql-queries",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+      },
+      {
+        "path": "pal-found-sql-queries/references/01-query.md",
+        "line": 47,
+        "url": "https://www.palantir.com/docs/foundry/analytics-connectivity/odbc-jdbc-drivers/#use-sql-to-query-foundry-datasets",
+        "context": "Optional source: [Foundry dataset SQL and identifier syntax](https://www.palantir.com/docs/foundry/analytics-connectivity/odbc-jdbc-drivers/#use-sql-to-query-foundry-datasets).",
         "skill": "pal-found-sql-queries",
         "qa_disposition": "optional_provenance_local_page",
         "acceptance_blocking": false,
@@ -13177,12 +13507,60 @@
         "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
         "qa_reviewer": "qa-engineer",
         "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+      },
+      {
+        "path": "pal-found/SKILL.md",
+        "line": 40,
+        "url": "https://www.palantir.com/docs/foundry/platform-overview/overview",
+        "context": "Optional sources: [Palantir platform overview](https://www.palantir.com/docs/foundry/platform-overview/overview)",
+        "skill": "pal-found",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+      },
+      {
+        "path": "pal-found/SKILL.md",
+        "line": 41,
+        "url": "https://www.palantir.com/docs/foundry/data-integration/overview",
+        "context": "and [data integration overview](https://www.palantir.com/docs/foundry/data-integration/overview).",
+        "skill": "pal-found",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "Attribution is explicitly optional; local page supplies the task guidance. Semantic task review remains separate.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+      },
+      {
+        "path": "pal-found/references/01-platform-concepts.md",
+        "line": 22,
+        "url": "https://www.palantir.com/docs/foundry/platform-overview/overview",
+        "context": "[platform overview](https://www.palantir.com/docs/foundry/platform-overview/overview)",
+        "skill": "pal-found",
+        "qa_disposition": "optional_provenance_local_page",
+        "acceptance_blocking": false,
+        "qa_reason": "QA read the local capability definition and operation records; linked overview adds provenance but no required execution step.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
+      },
+      {
+        "path": "pal-found/references/02-identifiers-auth-access.md",
+        "line": 30,
+        "url": "https://pal-found.example.com`.",
+        "context": "| `FOUNDRY_HOSTNAME` | yes | Foundry instance hostname, e.g. `https://pal-found.example.com`. |",
+        "skill": "pal-found",
+        "qa_disposition": "illustrative_address",
+        "acceptance_blocking": false,
+        "qa_reason": "Synthetic hostname in local CLI configuration table; no network lookup is needed.",
+        "qa_reviewer": "qa-engineer",
+        "review_scope": "URL dependency triage only; source and reader-task semantics require separate evidence"
       }
     ],
     "disposition_counts": {
       "documented_service_endpoint": 1,
       "illustrative_address": 7,
-      "optional_provenance_local_page": 207
+      "optional_provenance_local_page": 213
     },
     "skill_counts": {
       "pal-found": 4,
@@ -13193,7 +13571,7 @@
       "pal-found-connectivity": 5,
       "pal-found-data-health": 5,
       "pal-found-datasets": 8,
-      "pal-found-dev": 149,
+      "pal-found-dev": 155,
       "pal-found-filesystem": 6,
       "pal-found-functions": 2,
       "pal-found-language-models": 2,
@@ -13206,13 +13584,13 @@
       "pal-found-third-party-applications": 1,
       "pal-found-widgets": 3
     },
-    "independent_acceptance": "pending exact successor QA/technical readback and separate N03-A reader retest; no topic, tenant or release credit",
+    "independent_acceptance": "Affected URL source/context and seven changed whole-page source/local QA passed at exact current bytes; separate reader, tenant, G7, and release acceptance pending.",
     "source_tree_hash_method": "SHA-256 of sorted POSIX path:raw-file-SHA-256 lines with final LF across all pal-found Markdown files",
-    "previous_source_tree_sha256": "775bbce44622f7617c85e25ce997b86a216a3e9cbbe79ad940c5bbe3547fcfa6",
+    "previous_source_tree_sha256": "58d173d4d711a31b8c0b08003f1029ec0ff52d96cb0552d441cc4e37dc45d543",
     "preexisting_unregistered_generated_rest_urls": 14,
-    "candidate_commit": "e1eee66",
-    "reanchored_utc": "2026-12-20T10:58:18.824364+00:00",
-    "reanchor_scope": "BUG-SUB-135 T39 page hash and line count plus three unchanged QA-reviewed URL contexts moved from 95-97 to 108-110; all other audit rows retained."
+    "candidate_commit": "4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21",
+    "reanchored_utc": "2026-12-20T12:16:45.274621+00:00",
+    "reanchor_scope": "WORK045 seven changed guide hashes/lines; 23 old URL contexts moved without verdict changes; six QA-reviewed official URL contexts added. Seven whole-page source/local verdicts accepted by independent QA 20261220-142314."
   },
   "independent_reviewer": "qa-engineer",
   "independent_review_counts": {

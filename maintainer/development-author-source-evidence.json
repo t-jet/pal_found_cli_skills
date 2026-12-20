@@ -50,16 +50,40 @@
       "owner": "P",
       "authored": true,
       "acceptance": "accepted",
-      "sha256": "6d9b389a7d9ea72d59fad21701cde88f604ca837c69dfe56f55d7daede0be64b",
-      "lines": 107,
+      "sha256": "ecd3e40cd65dc5c2daea3b06ddf5e8830c41a1bb4a6b608496256653e0b19e48",
+      "lines": 171,
       "heading_matches": true,
       "source_urls": [
         "https://www.palantir.com/docs/foundry/code-repositories/branch-settings",
+        "https://www.palantir.com/docs/foundry/code-repositories/custom-ci#file-reference",
+        "https://www.palantir.com/docs/foundry/code-repositories/custom-ci#use-sources-in-jobs",
+        "https://www.palantir.com/docs/foundry/code-repositories/faq",
         "https://www.palantir.com/docs/foundry/code-repositories/navigation",
         "https://www.palantir.com/docs/foundry/code-repositories/preview-transforms",
         "https://www.palantir.com/docs/foundry/transforms-python/pipelines"
       ],
-      "review_evidence": "2026-10-18 qa-engineer review at skills c45d445, T03 only: page SHA-256 6d9b389a7d9ea72d59fad21701cde88f604ca837c69dfe56f55d7daede0be64b; repository heading and seven component anchors resolve; eight offline topic tests pass. Manual reader trace covers authoring, Pipeline.discover_transforms, preview, exact revision, checks, protected PR, release and build distinction; preview does not commit or materialize. Four recorded Palantir sources match these behaviors. No live Foundry operation, other T04 topics, journey acceptance, or release approval claimed."
+      "review_evidence": "Independent full-page source/local PASS at candidate 4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21, page SHA-256 ecd3e40cd65dc5c2daea3b06ddf5e8830c41a1bb4a6b608496256653e0b19e48, FEATURE-015 20261220-142314-@qa-engineer; shared metadata review FEATURE-015 20261220-142445-@architect. Scope: current page only; reader, tenant, and release separate.",
+      "review_history": [
+        {
+          "topic": "T03",
+          "customer_topic": "2.1 Code Repositories: authoring, Git and SDLC",
+          "registered_path": "references/pipelines/repositories.md",
+          "registered_heading": "Repository authoring and review",
+          "owner": "P",
+          "authored": true,
+          "acceptance": "accepted",
+          "sha256": "6d9b389a7d9ea72d59fad21701cde88f604ca837c69dfe56f55d7daede0be64b",
+          "lines": 107,
+          "heading_matches": true,
+          "source_urls": [
+            "https://www.palantir.com/docs/foundry/code-repositories/branch-settings",
+            "https://www.palantir.com/docs/foundry/code-repositories/navigation",
+            "https://www.palantir.com/docs/foundry/code-repositories/preview-transforms",
+            "https://www.palantir.com/docs/foundry/transforms-python/pipelines"
+          ],
+          "review_evidence": "2026-10-18 qa-engineer review at skills c45d445, T03 only: page SHA-256 6d9b389a7d9ea72d59fad21701cde88f604ca837c69dfe56f55d7daede0be64b; repository heading and seven component anchors resolve; eight offline topic tests pass. Manual reader trace covers authoring, Pipeline.discover_transforms, preview, exact revision, checks, protected PR, release and build distinction; preview does not commit or materialize. Four recorded Palantir sources match these behaviors. No live Foundry operation, other T04 topics, journey acceptance, or release approval claimed."
+        }
+      ]
     },
     {
       "topic": "T04",
@@ -69,15 +93,35 @@
       "owner": "P",
       "authored": true,
       "acceptance": "accepted",
-      "sha256": "b7a7209b11a18025261caac709e5d932febf4fe53ec1da039dc0d4619179aeff",
-      "lines": 108,
+      "sha256": "d6f625e488b7162ecd1bda4e820ca025bc157abb40732d6ff3a1b044e9ac9b77",
+      "lines": 132,
       "heading_matches": true,
       "source_urls": [
         "https://www.palantir.com/docs/foundry/transforms-python/compute-engines",
         "https://www.palantir.com/docs/foundry/transforms-python/data-expectations-getting-started",
         "https://www.palantir.com/docs/foundry/transforms-python/transforms"
       ],
-      "review_evidence": "2026-10-18 qa-engineer review at skills 68d569c, T04 only: page SHA-256 b7a7209b11a18025261caac709e5d932febf4fe53ec1da039dc0d4619179aeff; root heading and seven component anchors resolve; eight offline topic tests pass. Documented python -B examples/pipelines/fixture_run.py passes joined-row, empty-input, four rejected-input, incremental-equivalence, rename, recompute and replay checks. Four linked Python examples AST-parse. Single-node and Spark choices, transform.using versions, and expectation checks match three recorded Palantir sources. No real Foundry build, other topics, journeys, or release approval claimed."
+      "review_evidence": "Independent full-page source/local PASS at candidate 4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21, page SHA-256 d6f625e488b7162ecd1bda4e820ca025bc157abb40732d6ff3a1b044e9ac9b77, FEATURE-015 20261220-142314-@qa-engineer; shared metadata review FEATURE-015 20261220-142445-@architect. Scope: current page only; reader, tenant, and release separate.",
+      "review_history": [
+        {
+          "topic": "T04",
+          "customer_topic": "2.2 Python Transforms",
+          "registered_path": "references/pipelines/python-transforms.md",
+          "registered_heading": "Python transform lifecycle",
+          "owner": "P",
+          "authored": true,
+          "acceptance": "accepted",
+          "sha256": "b7a7209b11a18025261caac709e5d932febf4fe53ec1da039dc0d4619179aeff",
+          "lines": 108,
+          "heading_matches": true,
+          "source_urls": [
+            "https://www.palantir.com/docs/foundry/transforms-python/compute-engines",
+            "https://www.palantir.com/docs/foundry/transforms-python/data-expectations-getting-started",
+            "https://www.palantir.com/docs/foundry/transforms-python/transforms"
+          ],
+          "review_evidence": "2026-10-18 qa-engineer review at skills 68d569c, T04 only: page SHA-256 b7a7209b11a18025261caac709e5d932febf4fe53ec1da039dc0d4619179aeff; root heading and seven component anchors resolve; eight offline topic tests pass. Documented python -B examples/pipelines/fixture_run.py passes joined-row, empty-input, four rejected-input, incremental-equivalence, rename, recompute and replay checks. Four linked Python examples AST-parse. Single-node and Spark choices, transform.using versions, and expectation checks match three recorded Palantir sources. No real Foundry build, other topics, journeys, or release approval claimed."
+        }
+      ]
     },
     {
       "topic": "T05",
@@ -87,8 +131,8 @@
       "owner": "P",
       "authored": true,
       "acceptance": "accepted",
-      "sha256": "5c6b7296ddc53674229eb68065ff204a3b38166624433a0130710629b1b942b3",
-      "lines": 120,
+      "sha256": "155c3591a3d54f89619acf48c54e1c52224d336b256d9c31434ff6931850af26",
+      "lines": 147,
       "heading_matches": true,
       "source_urls": [
         "https://www.palantir.com/docs/foundry/code-repositories/preview-transforms",
@@ -96,7 +140,28 @@
         "https://www.palantir.com/docs/foundry/transforms-python/data-expectations-getting-started",
         "https://www.palantir.com/docs/foundry/transforms-python/unit-tests"
       ],
-      "review_evidence": "2026-12-16 scoped T05 guide review at skills b227e22: page SHA-256 5c6b7296ddc53674229eb68065ff204a3b38166624433a0130710629b1b942b3; canonical source QA 20261216-154545-@qa-engineer and Tech Lead 20261216-154544-@tech-lead, guide QA 20261216-154926-@qa-engineer and Tech Lead 20261216-154847-@tech-lead. Builds and Job timeline result wording supported; no tenant build, current QA fixture approval, full T05 verdict or release approval claimed. Historical 2026-10-18 page review remains in tracker evidence."
+      "review_evidence": "Independent full-page source/local PASS at candidate 4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21, page SHA-256 155c3591a3d54f89619acf48c54e1c52224d336b256d9c31434ff6931850af26, FEATURE-015 20261220-142314-@qa-engineer; shared metadata review FEATURE-015 20261220-142445-@architect. Scope: current page only; reader, tenant, and release separate.",
+      "review_history": [
+        {
+          "topic": "T05",
+          "customer_topic": "2.3 Testing and data quality",
+          "registered_path": "references/pipelines/testing.md",
+          "registered_heading": "Tests and expectations",
+          "owner": "P",
+          "authored": true,
+          "acceptance": "accepted",
+          "sha256": "5c6b7296ddc53674229eb68065ff204a3b38166624433a0130710629b1b942b3",
+          "lines": 120,
+          "heading_matches": true,
+          "source_urls": [
+            "https://www.palantir.com/docs/foundry/code-repositories/preview-transforms",
+            "https://www.palantir.com/docs/foundry/maintaining-pipelines/define-data-expectations",
+            "https://www.palantir.com/docs/foundry/transforms-python/data-expectations-getting-started",
+            "https://www.palantir.com/docs/foundry/transforms-python/unit-tests"
+          ],
+          "review_evidence": "2026-12-16 scoped T05 guide review at skills b227e22: page SHA-256 5c6b7296ddc53674229eb68065ff204a3b38166624433a0130710629b1b942b3; canonical source QA 20261216-154545-@qa-engineer and Tech Lead 20261216-154544-@tech-lead, guide QA 20261216-154926-@qa-engineer and Tech Lead 20261216-154847-@tech-lead. Builds and Job timeline result wording supported; no tenant build, current QA fixture approval, full T05 verdict or release approval claimed. Historical 2026-10-18 page review remains in tracker evidence."
+        }
+      ]
     },
     {
       "topic": "T06",
@@ -106,15 +171,35 @@
       "owner": "P",
       "authored": true,
       "acceptance": "accepted",
-      "sha256": "d21538f18ef0bc339d25aaf1ce74771545e92af05c52873fc411091fa6ee34c6",
-      "lines": 92,
+      "sha256": "110722eb6facef3a1089035f5e6519c986a022b9e4717b4715cbc4ef3b490481",
+      "lines": 121,
       "heading_matches": true,
       "source_urls": [
         "https://www.palantir.com/docs/foundry/code-repositories/preview-transforms",
         "https://www.palantir.com/docs/foundry/transforms-python/local-development",
         "https://www.palantir.com/docs/foundry/vs-code/local-vs-workspace-guide"
       ],
-      "review_evidence": "2026-10-18 qa-engineer review at skills afb8ac3, T06 only: page SHA-256 d21538f18ef0bc339d25aaf1ce74771545e92af05c52873fc411091fa6ee34c6; root heading and seven component anchors resolve; eight offline topic tests and python -B examples/pipelines/fixture_run.py pass. Three recorded Palantir sources support the local development, hosted workspace and preview guidance. Live tenant execution, other topics, journeys and release approval remain unverified."
+      "review_evidence": "Independent full-page source/local PASS at candidate 4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21, page SHA-256 110722eb6facef3a1089035f5e6519c986a022b9e4717b4715cbc4ef3b490481, FEATURE-015 20261220-142314-@qa-engineer; shared metadata review FEATURE-015 20261220-142445-@architect. Scope: current page only; reader, tenant, and release separate.",
+      "review_history": [
+        {
+          "topic": "T06",
+          "customer_topic": "2.4 Local Python / VS Code development",
+          "registered_path": "references/pipelines/local-development.md",
+          "registered_heading": "Local Python development",
+          "owner": "P",
+          "authored": true,
+          "acceptance": "accepted",
+          "sha256": "d21538f18ef0bc339d25aaf1ce74771545e92af05c52873fc411091fa6ee34c6",
+          "lines": 92,
+          "heading_matches": true,
+          "source_urls": [
+            "https://www.palantir.com/docs/foundry/code-repositories/preview-transforms",
+            "https://www.palantir.com/docs/foundry/transforms-python/local-development",
+            "https://www.palantir.com/docs/foundry/vs-code/local-vs-workspace-guide"
+          ],
+          "review_evidence": "2026-10-18 qa-engineer review at skills afb8ac3, T06 only: page SHA-256 d21538f18ef0bc339d25aaf1ce74771545e92af05c52873fc411091fa6ee34c6; root heading and seven component anchors resolve; eight offline topic tests and python -B examples/pipelines/fixture_run.py pass. Three recorded Palantir sources support the local development, hosted workspace and preview guidance. Live tenant execution, other topics, journeys and release approval remain unverified."
+        }
+      ]
     },
     {
       "topic": "T07",
@@ -272,17 +357,40 @@
       "owner": "O",
       "authored": true,
       "acceptance": "accepted",
-      "sha256": "cfba370bb9d14be11483c49302bd34a7733be7a1f50ea9a65afadaf37897052c",
-      "lines": 109,
+      "sha256": "c6ff0f48520d1bc880ca5a35b487a0adeaea4472d470cb48d9aefa901417ca5e",
+      "lines": 142,
       "heading_matches": true,
       "source_urls": [
         "https://www.palantir.com/docs/foundry/functions/language-feature-support",
         "https://www.palantir.com/docs/foundry/functions/python-getting-started",
         "https://www.palantir.com/docs/foundry/functions/python-ontology-edits",
         "https://www.palantir.com/docs/foundry/functions/typescript-v1-getting-started",
-        "https://www.palantir.com/docs/foundry/functions/typescript-v2-getting-started"
+        "https://www.palantir.com/docs/foundry/functions/typescript-v2-getting-started",
+        "https://www.palantir.com/docs/foundry/functions/unit-test-getting-started"
       ],
-      "review_evidence": "Independent whole-page source/semantic review by /root/feature015_topic_t01_review; PASS at SHA-256 cfba370bb9d14be11483c49302bd34a7733be7a1f50ea9a65afadaf37897052c. Per-page checks, reviewed candidate, official sources and limits: maintainer/development-topic-review-14-18.json. Current integrated page bytes match the independently reviewed bytes. No live tenant execution or release approval."
+      "review_evidence": "Independent full-page source/local PASS at candidate 4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21, page SHA-256 c6ff0f48520d1bc880ca5a35b487a0adeaea4472d470cb48d9aefa901417ca5e, FEATURE-015 20261220-142314-@qa-engineer; shared metadata review FEATURE-015 20261220-142445-@architect. Scope: current page only; reader, tenant, and release separate.",
+      "review_history": [
+        {
+          "topic": "T15",
+          "customer_topic": "3.5 Functions",
+          "registered_path": "references/ontology/functions.md",
+          "registered_heading": "Function runtimes and publication",
+          "owner": "O",
+          "authored": true,
+          "acceptance": "accepted",
+          "sha256": "cfba370bb9d14be11483c49302bd34a7733be7a1f50ea9a65afadaf37897052c",
+          "lines": 109,
+          "heading_matches": true,
+          "source_urls": [
+            "https://www.palantir.com/docs/foundry/functions/language-feature-support",
+            "https://www.palantir.com/docs/foundry/functions/python-getting-started",
+            "https://www.palantir.com/docs/foundry/functions/python-ontology-edits",
+            "https://www.palantir.com/docs/foundry/functions/typescript-v1-getting-started",
+            "https://www.palantir.com/docs/foundry/functions/typescript-v2-getting-started"
+          ],
+          "review_evidence": "Independent whole-page source/semantic review by /root/feature015_topic_t01_review; PASS at SHA-256 cfba370bb9d14be11483c49302bd34a7733be7a1f50ea9a65afadaf37897052c. Per-page checks, reviewed candidate, official sources and limits: maintainer/development-topic-review-14-18.json. Current integrated page bytes match the independently reviewed bytes. No live tenant execution or release approval."
+        }
+      ]
     },
     {
       "topic": "T16",
@@ -564,13 +672,32 @@
       "owner": "B",
       "authored": true,
       "acceptance": "accepted",
-      "sha256": "68990679bdfb8d29d4582c003699da9f2ca26a33f29f26b56e6c05a8cb84b02b",
-      "lines": 70,
+      "sha256": "061c0730927143fa017407c55a1cdbe78d96461e2e30bf5210d1d6e39163c3ba",
+      "lines": 86,
       "heading_matches": true,
       "source_urls": [
+        "https://www.palantir.com/docs/foundry/data-connection/permissions#plugins-and-jdbc-drivers",
         "https://www.palantir.com/docs/foundry/security/projects-and-roles"
       ],
-      "review_evidence": "Independent whole-page source/semantic review by /root/feature015_topics24_28_independent_qa; PASS at SHA-256 68990679bdfb8d29d4582c003699da9f2ca26a33f29f26b56e6c05a8cb84b02b. Per-page checks, reviewed candidate, official sources and limits: maintainer/development-topic-review-29-32.json. Current integrated page bytes match the independently reviewed bytes. No live tenant execution or release approval."
+      "review_evidence": "Independent full-page source/local PASS at candidate 4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21, page SHA-256 061c0730927143fa017407c55a1cdbe78d96461e2e30bf5210d1d6e39163c3ba, FEATURE-015 20261220-142314-@qa-engineer; shared metadata review FEATURE-015 20261220-142445-@architect. Scope: current page only; reader, tenant, and release separate.",
+      "review_history": [
+        {
+          "topic": "T31",
+          "customer_topic": "Foundry platform security",
+          "registered_path": "references/security/platform.md",
+          "registered_heading": "Projects and resource boundaries",
+          "owner": "B",
+          "authored": true,
+          "acceptance": "accepted",
+          "sha256": "68990679bdfb8d29d4582c003699da9f2ca26a33f29f26b56e6c05a8cb84b02b",
+          "lines": 70,
+          "heading_matches": true,
+          "source_urls": [
+            "https://www.palantir.com/docs/foundry/security/projects-and-roles"
+          ],
+          "review_evidence": "Independent whole-page source/semantic review by /root/feature015_topics24_28_independent_qa; PASS at SHA-256 68990679bdfb8d29d4582c003699da9f2ca26a33f29f26b56e6c05a8cb84b02b. Per-page checks, reviewed candidate, official sources and limits: maintainer/development-topic-review-29-32.json. Current integrated page bytes match the independently reviewed bytes. No live tenant execution or release approval."
+        }
+      ]
     },
     {
       "topic": "T32",
@@ -597,15 +724,36 @@
       "owner": "B",
       "authored": true,
       "acceptance": "accepted",
-      "sha256": "dff393c7a4cb504c4e5bd0c66ecf818ea9083f8ccc43c04aa29a6414f9c16ee4",
-      "lines": 72,
+      "sha256": "50f1ce8aa3449e03ccb796fbd479649e8665823bd89f41d87956080650c70e14",
+      "lines": 89,
       "heading_matches": true,
       "source_urls": [
         "https://www.palantir.com/docs/foundry/compute-modules/execution-modes",
         "https://www.palantir.com/docs/foundry/compute-modules/sources",
+        "https://www.palantir.com/docs/foundry/data-connection/permissions#plugins-and-jdbc-drivers",
         "https://www.palantir.com/docs/foundry/global-branching/branch-security"
       ],
-      "review_evidence": "Independent whole-page source/semantic review by /root/feature015_topics24_28_independent_qa; PASS at SHA-256 dff393c7a4cb504c4e5bd0c66ecf818ea9083f8ccc43c04aa29a6414f9c16ee4. Per-page checks, reviewed candidate, official sources and limits: maintainer/development-topic-review-33-36.json. Current integrated page bytes match the independently reviewed bytes. No live tenant execution or release approval."
+      "review_evidence": "Independent full-page source/local PASS at candidate 4c3e60fdba3ce6c1a2718c48f80ba81e2f275b21, page SHA-256 50f1ce8aa3449e03ccb796fbd479649e8665823bd89f41d87956080650c70e14, FEATURE-015 20261220-142314-@qa-engineer; shared metadata review FEATURE-015 20261220-142445-@architect. Scope: current page only; reader, tenant, and release separate.",
+      "review_history": [
+        {
+          "topic": "T33",
+          "customer_topic": "Compute and branch security",
+          "registered_path": "references/security/compute-branches.md",
+          "registered_heading": "Execution identity and branch authorization",
+          "owner": "B",
+          "authored": true,
+          "acceptance": "accepted",
+          "sha256": "dff393c7a4cb504c4e5bd0c66ecf818ea9083f8ccc43c04aa29a6414f9c16ee4",
+          "lines": 72,
+          "heading_matches": true,
+          "source_urls": [
+            "https://www.palantir.com/docs/foundry/compute-modules/execution-modes",
+            "https://www.palantir.com/docs/foundry/compute-modules/sources",
+            "https://www.palantir.com/docs/foundry/global-branching/branch-security"
+          ],
+          "review_evidence": "Independent whole-page source/semantic review by /root/feature015_topics24_28_independent_qa; PASS at SHA-256 dff393c7a4cb504c4e5bd0c66ecf818ea9083f8ccc43c04aa29a6414f9c16ee4. Per-page checks, reviewed candidate, official sources and limits: maintainer/development-topic-review-33-36.json. Current integrated page bytes match the independently reviewed bytes. No live tenant execution or release approval."
+        }
+      ]
     },
     {
       "topic": "T34",
