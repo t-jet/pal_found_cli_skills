@@ -12,6 +12,7 @@ import io
 import json
 import runpy
 import socket
+import time
 import textwrap
 import zipfile
 from contextlib import asynccontextmanager, contextmanager
@@ -64,7 +65,15 @@ def example(key):
     path = BASE / service / resource / (method + '.py')
     if (resource, method) == ('Project', 'create'):
         path = path.with_name('invoke_create.py')
+    if key == 'v2.third_party_applications.Version.upload':
+        return upload_example()
     return runpy.run_path(str(path))
+
+
+@lru_cache(maxsize=1)
+def upload_example():
+    """Keep one synthetic upload body across independent source and wire checks."""
+    return runpy.run_path(str(BASE / 'third_party_applications/Version/upload.py'))
 
 
 def inputs(key):
@@ -549,6 +558,30 @@ def test_upload_is_binary_zip_and_version_matches_response(offline_event_loop):
         assert archive.namelist() == ['index.html']
         assert archive.read('index.html').startswith(b'<!doctype html>')
     assert arguments['version'] == example(key)['SUCCESS']['version']
+
+
+def test_upload_wire_bytes_stay_fixed_across_clock_boundary(offline_event_loop):
+    key = 'v2.third_party_applications.Version.upload'
+    before = time.struct_time((2026, 12, 20, 16, 4, 0, 6, 354, -1))
+    after = time.struct_time((2026, 12, 20, 16, 4, 2, 6, 354, -1))
+    upload_example.cache_clear()
+    try:
+        with patch('zipfile.time.localtime', return_value=before):
+            source = source_contract(key)
+        with patch('zipfile.time.localtime', return_value=after):
+            arguments = inputs(key)
+            assert arguments['body'] == source['body']
+
+            def handler(request):
+                check_wire(source, request)
+                return response_for(example(key)['SUCCESS'])
+
+            exercise(key, 'ordinary', False, handler, offline_event_loop, arguments)
+        with zipfile.ZipFile(io.BytesIO(arguments['body'])) as archive:
+            assert archive.namelist() == ['index.html']
+            assert archive.read('index.html') == b'<!doctype html><title>Offline application</title>'
+    finally:
+        upload_example.cache_clear()
 
 
 @pytest.mark.parametrize('mode', ('ordinary', 'raw', 'stream'))
