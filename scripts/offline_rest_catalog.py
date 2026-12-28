@@ -208,6 +208,12 @@ def references(node, module: str, aliases: dict[str, str], symbols: dict) -> set
                     qualified = matches[0]
             if qualified in symbols:
                 result.add(qualified)
+            elif (strict and isinstance(item, ast.Attribute)
+                  and isinstance(item.value, ast.Name)
+                  and item.attr[:1].isupper()
+                  and (alias_module := aliases.get(item.value.id))
+                  and (alias_module == module or alias_module.endswith((".models", ".errors")))):
+                raise ValueError(f"Unresolved model definition: {qualified}")
             elif (strict and isinstance(item, ast.Name) and item.id[:1].isupper()
                   and item.id not in aliases
                   and not (isinstance(parent, ast.Subscript) and parent.value is item)
