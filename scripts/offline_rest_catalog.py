@@ -174,12 +174,31 @@ def declarations(tree: ast.Module):
 def references(node, module: str, aliases: dict[str, str], symbols: dict) -> set[str]:
     result = set()
 
-    def inspect(candidate):
-        for item in ast.walk(candidate):
+    def is_literal(item):
+        return isinstance(item, ast.Subscript) and (
+            isinstance(item.value, ast.Name) and item.value.id == "Literal"
+            or isinstance(item.value, ast.Attribute) and item.value.attr == "Literal"
+        )
+
+    def type_nodes(candidate):
+        stack = [candidate]
+        while stack:
+            item = stack.pop()
+            if is_literal(item):
+                continue
+            yield item
+            stack.extend(ast.iter_child_nodes(item))
+
+    def inspect(candidate, *, strict: bool = False):
+        def visit(item, parent=None):
+            if is_literal(item):
+                return
             qualified = None
             if isinstance(item, ast.Attribute) and isinstance(item.value, ast.Name):
                 qualified = f"{aliases.get(item.value.id, '')}.{item.attr}"
-            elif isinstance(item, ast.Name):
+            elif isinstance(item, ast.Name) and not (
+                isinstance(parent, ast.Attribute) and parent.value is item
+            ):
                 qualified = aliases.get(item.id, f"{module}.{item.id}")
             if qualified and qualified.startswith("foundry_sdk._core.") and qualified not in symbols:
                 exported = qualified.rsplit(".", 1)[1]
@@ -189,15 +208,46 @@ def references(node, module: str, aliases: dict[str, str], symbols: dict) -> set
                     qualified = matches[0]
             if qualified in symbols:
                 result.add(qualified)
+            elif (strict and isinstance(item, ast.Attribute)
+                  and isinstance(item.value, ast.Name)
+                  and item.attr[:1].isupper()
+                  and (alias_module := aliases.get(item.value.id))
+                  and (alias_module == module or alias_module.endswith((".models", ".errors")))):
+                raise ValueError(f"Unresolved model definition: {qualified}")
+            elif (strict and isinstance(item, ast.Name) and item.id[:1].isupper()
+                  and item.id not in aliases
+                  and not (isinstance(parent, ast.Subscript) and parent.value is item)
+                  and not (isinstance(parent, ast.Attribute) and parent.value is item)):
+                raise ValueError(f"Unresolved model definition: {item.id}")
+            for child in ast.iter_child_nodes(item):
+                visit(child, item)
 
-    inspect(node)
-    for item in ast.walk(node):
+        visit(candidate)
+
+    inspect(node, strict=isinstance(node, ast.Expression))
+    annotations = [
+        item.annotation for item in ast.walk(node)
+        if isinstance(item, (ast.AnnAssign, ast.arg)) and item.annotation is not None
+    ] + [
+        item.returns for item in ast.walk(node)
+        if isinstance(item, (ast.FunctionDef, ast.AsyncFunctionDef)) and item.returns is not None
+    ]
+    for annotation in annotations:
+        inspect(annotation, strict=True)
+    typed_strings = {
+        id(item)
+        for annotation in annotations
+        for item in type_nodes(annotation)
+        if isinstance(item, ast.Constant) and isinstance(item.value, str)
+    }
+    for item in type_nodes(node):
         if isinstance(item, ast.Constant) and isinstance(item.value, str):
             # Forward references may be compound expressions, not single names.
             try:
-                inspect(ast.parse(item.value, mode="eval"))
+                expression = ast.parse(item.value, mode="eval")
             except (SyntaxError, ValueError):
-                pass
+                continue
+            inspect(expression, strict=isinstance(node, ast.Expression) or id(item) in typed_strings)
     return result
 
 
